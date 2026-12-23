@@ -16,7 +16,9 @@ def payload(root=ROOT):
    if not p.is_file() or p.is_symlink() or p.suffix in {'.pyc','.o','.so','.a'} or r.as_posix()==SEAL:continue
    yield p
 def inspect(root=ROOT):
- files=list(payload(root));errors=[];sources=json.loads((root/'provenance/SOURCE_MANIFEST.json').read_text())['files']
+ files=list(payload(root));errors=[];source_manifest=json.loads((root/'provenance/SOURCE_MANIFEST.json').read_text());sources=source_manifest['files']
+ for row in source_manifest.get('excluded_files',[]):
+  if (root/row['public_path']).exists():errors.append('Excluded source reintroduced: '+row['public_path'])
  for name in ['SOURCE_MANIFEST','INPUT_MANIFEST']:
   for row in json.loads((root/'provenance'/(name+'.json')).read_text())['files']:
    p=root/row['public_path']

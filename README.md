@@ -2,7 +2,7 @@
 
 Selective source and data package for **Confinement-controlled collective pinning in a model of smectic-A order**. The study uses a classical, zero-temperature Frenkel–Kontorova chain, physical-density spectra, harmonic mode character and actual nonlinear C trajectories.
 
-The complete scientific archive is retained separately. This package preserves all **773 original source/build-file paths**, including historical variants, and supplies compact inputs and published values. Large generated trajectories, minimization databases, complete mode libraries, duplicate review collections and archive bundles are regenerated locally.
+The complete scientific archive is retained separately. This package preserves **771 selected original source/build-file paths**, including historical variants, and supplies compact inputs and published values. Large generated trajectories, minimization databases, complete mode libraries, duplicate review collections and archive bundles are regenerated locally.
 
 - [Main article](paper/EPL_Main.pdf) and [standalone supplement](paper/EPL_Supplementary.pdf): latest retained EPL author-review revision, 11 November 2026.
 - [Main figures](figures/main), [supplementary figures](figures/supplement), and [unrounded plotting tables](paper/evidence/figure_data).

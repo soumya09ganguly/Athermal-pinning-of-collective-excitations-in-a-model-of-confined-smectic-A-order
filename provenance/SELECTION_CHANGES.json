@@ -1,0 +1,29 @@
+{
+  "author_instruction": "Remove the unnecessary fluid3d_Original.c reference programme from the publication package.",
+  "base_github_commit": "6d500b1437152fe829354185f86d79cf3aaa4e2d",
+  "original_archive_modified": false,
+  "removed_files": [
+    {
+      "archive_path": "Codes/fluid3d_Original.c",
+      "bytes": 20059,
+      "public_path": "research/Codes/fluid3d_Original.c",
+      "role": "original_source",
+      "sha256": "99cb37e798fd1ed0eb16c83201fec513be8b2fc2e23c83ee635a0053bca471f3"
+    },
+    {
+      "archive_path": "Research_Collection/Review_Snapshot_2026-10-17/04_Preparatory_Archive/reference_codes/fluid3d_Original.c",
+      "bytes": 20059,
+      "public_path": "research/Research_Collection/Review_Snapshot_2026-10-17/04_Preparatory_Archive/reference_codes/fluid3d_Original.c",
+      "role": "original_source",
+      "sha256": "99cb37e798fd1ed0eb16c83201fec513be8b2fc2e23c83ee635a0053bca471f3"
+    }
+  ],
+  "schema_version": 1,
+  "scientific_kernels_or_inputs_changed": false,
+  "source_manifest_after_sha256": "982114bdd330cb565a6c460fd6a0d1a60be7bcc698bcc0f09ecfa6bad77aff62",
+  "source_manifest_before_sha256": "6cc60ef04b0159ec67de44aa0772d5120f3706367bf1e46f24ba5a0ac64f2c84",
+  "source_paths_after": 771,
+  "source_paths_before": 773,
+  "updated_utc": "2026-12-23T04:50:52.093700+00:00",
+  "validation_note": "The full production validation record retains its original source-manifest hash. This selection revision removes two unused reference copies; all remaining original sources and all simulation inputs keep their original hashes. Package checks and CI validate the revised selection."
+}

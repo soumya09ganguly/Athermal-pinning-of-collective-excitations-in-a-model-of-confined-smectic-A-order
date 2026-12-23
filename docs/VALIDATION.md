@@ -1,6 +1,6 @@
 # Completed validation scope
 
-CPU validation completed on 23 December 2026 with Python 3.14.4, GCC 15.2 and the pinned CPU environment. All 773 distributed original scientific source/build paths retain their original bytes. New public drivers create isolated output and new provenance.
+CPU validation completed on 23 December 2026 with Python 3.14.4, GCC 15.2 and the pinned CPU environment. All 771 retained original scientific source/build paths retain their original bytes. New public drivers create isolated output and new provenance.
 
 | Validation | Completed result |
 |---|---|
@@ -37,3 +37,5 @@ The selected files were checked in a separate Git checkout without depending on 
 The dense/banded FP64 CPU comparison covers N=128,643,2701 and retains original residual/orthogonality checks. Its dedicated invocation and observed timings are in the machine-readable validation record. One solve per case/backend, including first-use setup, does not establish a universal speedup or an entire-campaign memory bound.
 
 The original report templates may retain their historical footer dates; new run times are in their provenance. The optional manuscript TeX build was not exercised: original author-review PDFs, editable TeX and supplied support files are retained. Research GPU execution was not validated; the optional CUDA test was skipped. No tolerance, signed-mode classification, global-minimum limitation or unresolved numerical interpretation was relaxed.
+
+The release selection was revised after the author requested removal of the unused fluid reference programme and its duplicate. The full production validation record retains its original source-manifest hash; `provenance/SELECTION_CHANGES.json` links it to the revised 771-path selection. The scientific kernels, configurations and numerical inputs are unchanged. Current package checks and CI verify the revised release.

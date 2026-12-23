@@ -1,5 +1,23 @@
 {
   "derived_reference_note": "Compact motion arrays have source NPZ identities in reference_data/motion/TRACKS.json; reconstruct with tools/compact_motion_reference.py.",
+  "excluded_source_files": [
+    {
+      "archive_path": "Codes/fluid3d_Original.c",
+      "bytes": 20059,
+      "public_path": "research/Codes/fluid3d_Original.c",
+      "reason": "Author requested omission of the unused fluid reference programme from the publication package.",
+      "role": "original_source",
+      "sha256": "99cb37e798fd1ed0eb16c83201fec513be8b2fc2e23c83ee635a0053bca471f3"
+    },
+    {
+      "archive_path": "Research_Collection/Review_Snapshot_2026-10-17/04_Preparatory_Archive/reference_codes/fluid3d_Original.c",
+      "bytes": 20059,
+      "public_path": "research/Research_Collection/Review_Snapshot_2026-10-17/04_Preparatory_Archive/reference_codes/fluid3d_Original.c",
+      "reason": "Author requested omission of the unused fluid reference programme from the publication package.",
+      "role": "original_source",
+      "sha256": "99cb37e798fd1ed0eb16c83201fec513be8b2fc2e23c83ee635a0053bca471f3"
+    }
+  ],
   "files": [
     {
       "archive_path": "Codes/N_Coupled_Duffing_Oscillators.c",
@@ -14,13 +32,6 @@
       "public_path": "research/Codes/Dynamics_Spins_Lattice.c",
       "role": "original_source",
       "sha256": "9f347f7a87f7d563bb399a83d79e7a0a1bc500846c8be73f92254edb081809a8"
-    },
-    {
-      "archive_path": "Codes/fluid3d_Original.c",
-      "bytes": 20059,
-      "public_path": "research/Codes/fluid3d_Original.c",
-      "role": "original_source",
-      "sha256": "99cb37e798fd1ed0eb16c83201fec513be8b2fc2e23c83ee635a0053bca471f3"
     },
     {
       "archive_path": "Codes/Coupled_Duffing_Oscillators_RK4.c",
@@ -4627,13 +4638,6 @@
       "public_path": "research/Research_Collection/Review_Snapshot_2026-10-17/01_Source_Repository/include/fk.h",
       "role": "original_source",
       "sha256": "047212037c03344312175d2896bdc05bc0ae35097709cb25224e7e7c96951b81"
-    },
-    {
-      "archive_path": "Research_Collection/Review_Snapshot_2026-10-17/04_Preparatory_Archive/reference_codes/fluid3d_Original.c",
-      "bytes": 20059,
-      "public_path": "research/Research_Collection/Review_Snapshot_2026-10-17/04_Preparatory_Archive/reference_codes/fluid3d_Original.c",
-      "role": "original_source",
-      "sha256": "99cb37e798fd1ed0eb16c83201fec513be8b2fc2e23c83ee635a0053bca471f3"
     },
     {
       "archive_path": "Research_Collection/Review_Snapshot_2026-10-17/02_Selected_Results/Data/FK_Chain/runs/stage02_dynamics/qa/audit_dynamics_source.py",
@@ -9609,5 +9613,5 @@
   "original_archive_modified": false,
   "scope": "Selected source, protocols, fixed inputs, derived values and publication assets; bulk generated arrays and archive bundles omitted.",
   "selection_finalized": "2026-12-23",
-  "selection_records": 1372
+  "selection_records": 1370
 }

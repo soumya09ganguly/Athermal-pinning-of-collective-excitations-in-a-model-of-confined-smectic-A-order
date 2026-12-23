@@ -1,4 +1,22 @@
 {
+  "excluded_files": [
+    {
+      "archive_path": "Codes/fluid3d_Original.c",
+      "bytes": 20059,
+      "public_path": "research/Codes/fluid3d_Original.c",
+      "reason": "Author requested omission of the unused fluid reference programme from the publication package.",
+      "role": "original_source",
+      "sha256": "99cb37e798fd1ed0eb16c83201fec513be8b2fc2e23c83ee635a0053bca471f3"
+    },
+    {
+      "archive_path": "Research_Collection/Review_Snapshot_2026-10-17/04_Preparatory_Archive/reference_codes/fluid3d_Original.c",
+      "bytes": 20059,
+      "public_path": "research/Research_Collection/Review_Snapshot_2026-10-17/04_Preparatory_Archive/reference_codes/fluid3d_Original.c",
+      "reason": "Author requested omission of the unused fluid reference programme from the publication package.",
+      "role": "original_source",
+      "sha256": "99cb37e798fd1ed0eb16c83201fec513be8b2fc2e23c83ee635a0053bca471f3"
+    }
+  ],
   "files": [
     {
       "archive_path": "Codes/N_Coupled_Duffing_Oscillators.c",
@@ -13,13 +31,6 @@
       "public_path": "research/Codes/Dynamics_Spins_Lattice.c",
       "role": "original_source",
       "sha256": "9f347f7a87f7d563bb399a83d79e7a0a1bc500846c8be73f92254edb081809a8"
-    },
-    {
-      "archive_path": "Codes/fluid3d_Original.c",
-      "bytes": 20059,
-      "public_path": "research/Codes/fluid3d_Original.c",
-      "role": "original_source",
-      "sha256": "99cb37e798fd1ed0eb16c83201fec513be8b2fc2e23c83ee635a0053bca471f3"
     },
     {
       "archive_path": "Codes/Coupled_Duffing_Oscillators_RK4.c",
@@ -4628,13 +4639,6 @@
       "sha256": "047212037c03344312175d2896bdc05bc0ae35097709cb25224e7e7c96951b81"
     },
     {
-      "archive_path": "Research_Collection/Review_Snapshot_2026-10-17/04_Preparatory_Archive/reference_codes/fluid3d_Original.c",
-      "bytes": 20059,
-      "public_path": "research/Research_Collection/Review_Snapshot_2026-10-17/04_Preparatory_Archive/reference_codes/fluid3d_Original.c",
-      "role": "original_source",
-      "sha256": "99cb37e798fd1ed0eb16c83201fec513be8b2fc2e23c83ee635a0053bca471f3"
-    },
-    {
       "archive_path": "Research_Collection/Review_Snapshot_2026-10-17/02_Selected_Results/Data/FK_Chain/runs/stage02_dynamics/qa/audit_dynamics_source.py",
       "bytes": 15660,
       "public_path": "research/Research_Collection/Review_Snapshot_2026-10-17/02_Selected_Results/Data/FK_Chain/runs/stage02_dynamics/qa/audit_dynamics_source.py",
@@ -5412,6 +5416,7 @@
       "sha256": "16aac5b7f5a7f33b9c67ef20b51a8800a681cf62651ab38df7b449bf7a600c5a"
     }
   ],
-  "policy": "Preserve every original scientific source/build path byte-identically, including historical source snapshots.",
-  "source_paths": 773
+  "original_archive_source_paths": 773,
+  "policy": "Preserve the selected original source/build paths byte-identically, including historical snapshots and all FK simulation/analysis code. The unused supplied fluid reference and its duplicate are excluded at the author's request.",
+  "source_paths": 771
 }

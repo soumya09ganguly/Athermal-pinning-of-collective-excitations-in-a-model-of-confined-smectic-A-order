@@ -7,7 +7,7 @@ from audit_release import inspect,payload,verify_seal
 from support import fresh
 class Package(unittest.TestCase):
  def test_selected_original_sources_and_inputs_keep_their_bytes(self):
-  result=inspect(ROOT);self.assertEqual(result['errors'],[]);self.assertEqual(result['source_paths'],773)
+  result=inspect(ROOT);self.assertEqual(result['errors'],[]);self.assertEqual(result['source_paths'],771)
  def test_output_roots_cannot_replace_sources_inputs_or_ancestors(self):
   for target in [ROOT,ROOT.parent,ROOT/'paper',ROOT/'experiments',ROOT/'research',ROOT/'docs']:
    env=dict(os.environ,SMECTIC_OUTPUT=str(target),PYTHONDONTWRITEBYTECODE='1')

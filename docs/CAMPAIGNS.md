@@ -16,7 +16,7 @@ Paths below are relative to `research/Codes/FK_Chain/`. Original start-here file
 | Movies | `analysis/animate_multisoliton.py`, `audit_multisoliton.py`, `visualize_phase_motion.py`; `MULTISOLITON_MOVIE_START_HERE.md` |
 | Final paper figures | `research/Write-Up/EPL-Template/reproducibility/build_epl_figures.py`; latest paper's evidence/claim tables |
 
-All 773 original computational/build-file paths are preserved. They contain 130 distinct byte contents; many paths are identical snapshots, while some are scientifically distinct revisions. Names alone are not used to substitute a version. Original phase guards, numerical tolerances and archival-hash checks remain in those supplied files.
+The 771 selected original computational/build-file paths are preserved. They contain 129 distinct byte contents; many paths are identical snapshots, while some are scientifically distinct revisions. Names alone are not used to substitute a version. Original phase guards, numerical tolerances and archival-hash checks remain in those supplied files.
 
 The classical T=0 reference model supplies evidence for coupling-dependent collective pinning in the sampled finite cells. The archive distinguishes harmonic gap resolution, mode character, structural peaks, constrained static response and finite-energy travel. It does not claim a calibrated smectic material, a new universality class, an exact thermodynamic critical coupling, a dc depinning force or a lifetime measurement.
 
