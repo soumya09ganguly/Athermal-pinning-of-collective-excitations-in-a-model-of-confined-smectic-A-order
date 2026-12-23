@@ -1,0 +1,400 @@
+{
+  "sources": [
+    {
+      "path": "/mnt/c/Smectic-A-Soliton/Codes/FK_Chain/runs/stage04_phason_pinning/results.json",
+      "sha256": "4d2b120a52ad86a8d3a73ac559f100ba4e5234b95a4d99370d0937c055522621"
+    },
+    {
+      "path": "/mnt/c/Smectic-A-Soliton/Codes/FK_Chain/runs/stage04_phason_pinning/equilibria.json",
+      "sha256": "12f494374c3beebac132f12ca0d86c577119f909c6f5d203a19ac5d7ce1a6753"
+    },
+    {
+      "path": "/mnt/c/Smectic-A-Soliton/Codes/FK_Chain/runs/stage04_motion_pilot/motion_results.json",
+      "sha256": "fea9b741b5ab3ed0e46526cddf436f157f3aa3338f2189b12f101ba1cb4e21c1"
+    }
+  ],
+  "state_count": 28,
+  "g_values": [
+    0.0001,
+    0.001,
+    0.001333521432163324,
+    0.001778279410038923,
+    0.002371373705661655,
+    0.0031622776601683794,
+    0.01
+  ],
+  "pairs": [
+    [
+      643,
+      5
+    ],
+    [
+      1029,
+      8
+    ],
+    [
+      1672,
+      13
+    ],
+    [
+      2701,
+      21
+    ]
+  ],
+  "attempt_count": 324,
+  "converged_attempts": 296,
+  "iteration_limit_attempts": 28,
+  "states": [
+    {
+      "id": "N643_jp5_g0d0001",
+      "N": 643,
+      "j": 5,
+      "L": 648,
+      "g": 0.0001,
+      "lambda0": 1.59065146870437e-15,
+      "lambda_resolution": 7.622090892472899e-13,
+      "gap_status": "unresolved_near_zero",
+      "omega0": null,
+      "low_band_phase_overlap": 0.9999998418945584
+    },
+    {
+      "id": "N1029_jp8_g0d0001",
+      "N": 1029,
+      "j": 8,
+      "L": 1037,
+      "g": 0.0001,
+      "lambda0": 3.574313483125146e-14,
+      "lambda_resolution": 2.0334862266269127e-13,
+      "gap_status": "unresolved_near_zero",
+      "omega0": null,
+      "low_band_phase_overlap": 0.9999998418995114
+    },
+    {
+      "id": "N1672_jp13_g0d0001",
+      "N": 1672,
+      "j": 13,
+      "L": 1685,
+      "g": 0.0001,
+      "lambda0": 1.17776619759055e-14,
+      "lambda_resolution": 2.7847515959855684e-13,
+      "gap_status": "unresolved_near_zero",
+      "omega0": null,
+      "low_band_phase_overlap": 0.9999998418976055
+    },
+    {
+      "id": "N2701_jp21_g0d0001",
+      "N": 2701,
+      "j": 21,
+      "L": 2722,
+      "g": 0.0001,
+      "lambda0": 2.7416691497899416e-14,
+      "lambda_resolution": 3.032377951170395e-13,
+      "gap_status": "unresolved_near_zero",
+      "omega0": null,
+      "low_band_phase_overlap": 0.9999998418983305
+    },
+    {
+      "id": "N643_jp5_g0d001",
+      "N": 643,
+      "j": 5,
+      "L": 648,
+      "g": 0.001,
+      "lambda0": -3.0835289315532706e-14,
+      "lambda_resolution": 4.0432587833372224e-13,
+      "gap_status": "unresolved_near_zero",
+      "omega0": null,
+      "low_band_phase_overlap": 0.9999843998698882
+    },
+    {
+      "id": "N1029_jp8_g0d001",
+      "N": 1029,
+      "j": 8,
+      "L": 1037,
+      "g": 0.001,
+      "lambda0": -8.143805202297881e-15,
+      "lambda_resolution": 4.436798151097321e-13,
+      "gap_status": "unresolved_near_zero",
+      "omega0": null,
+      "low_band_phase_overlap": 0.9999843998698901
+    },
+    {
+      "id": "N1672_jp13_g0d001",
+      "N": 1672,
+      "j": 13,
+      "L": 1685,
+      "g": 0.001,
+      "lambda0": 6.228158355648342e-14,
+      "lambda_resolution": 6.679535397013936e-13,
+      "gap_status": "unresolved_near_zero",
+      "omega0": null,
+      "low_band_phase_overlap": 0.9999843998698971
+    },
+    {
+      "id": "N2701_jp21_g0d001",
+      "N": 2701,
+      "j": 21,
+      "L": 2722,
+      "g": 0.001,
+      "lambda0": -1.3646513430014058e-14,
+      "lambda_resolution": 4.626472815960625e-13,
+      "gap_status": "unresolved_near_zero",
+      "omega0": null,
+      "low_band_phase_overlap": 0.9999843998698879
+    },
+    {
+      "id": "N643_jp5_g0d01",
+      "N": 643,
+      "j": 5,
+      "L": 648,
+      "g": 0.01,
+      "lambda0": 0.0003240826147026816,
+      "lambda_resolution": 6.531343174631665e-10,
+      "gap_status": "resolved_positive",
+      "omega0": 0.018002294706583426,
+      "low_band_phase_overlap": 0.9983156771430697
+    },
+    {
+      "id": "N1029_jp8_g0d01",
+      "N": 1029,
+      "j": 8,
+      "L": 1037,
+      "g": 0.01,
+      "lambda0": 0.0003240826147036251,
+      "lambda_resolution": 7.762963258328703e-10,
+      "gap_status": "resolved_positive",
+      "omega0": 0.01800229470660963,
+      "low_band_phase_overlap": 0.9983156771430692
+    },
+    {
+      "id": "N1672_jp13_g0d01",
+      "N": 1672,
+      "j": 13,
+      "L": 1685,
+      "g": 0.01,
+      "lambda0": 0.0003240826146648343,
+      "lambda_resolution": 2.8726203360474045e-09,
+      "gap_status": "resolved_positive",
+      "omega0": 0.018002294705532246,
+      "low_band_phase_overlap": 0.998315677143071
+    },
+    {
+      "id": "N2701_jp21_g0d01",
+      "N": 2701,
+      "j": 21,
+      "L": 2722,
+      "g": 0.01,
+      "lambda0": 0.0003240826147142321,
+      "lambda_resolution": 4.520721116896276e-09,
+      "gap_status": "resolved_positive",
+      "omega0": 0.01800229470690423,
+      "low_band_phase_overlap": 0.9983156771430697
+    },
+    {
+      "id": "N643_jp5_g0d00316227766017",
+      "N": 643,
+      "j": 5,
+      "L": 648,
+      "g": 0.0031622776601683794,
+      "lambda0": 3.1732836018284297e-09,
+      "lambda_resolution": 3.6394359748115335e-12,
+      "gap_status": "resolved_positive",
+      "omega0": 5.633190571806026e-05,
+      "low_band_phase_overlap": 0.9998392580597353
+    },
+    {
+      "id": "N1029_jp8_g0d00316227766017",
+      "N": 1029,
+      "j": 8,
+      "L": 1037,
+      "g": 0.0031622776601683794,
+      "lambda0": 3.1732829522217374e-09,
+      "lambda_resolution": 3.632517897589338e-12,
+      "gap_status": "resolved_positive",
+      "omega0": 5.633189995217397e-05,
+      "low_band_phase_overlap": 0.9998392580597345
+    },
+    {
+      "id": "N1672_jp13_g0d00316227766017",
+      "N": 1672,
+      "j": 13,
+      "L": 1685,
+      "g": 0.0031622776601683794,
+      "lambda0": 3.173257873688929e-09,
+      "lambda_resolution": 2.9479474417115625e-12,
+      "gap_status": "resolved_positive",
+      "omega0": 5.63316773555424e-05,
+      "low_band_phase_overlap": 0.9998392580597341
+    },
+    {
+      "id": "N2701_jp21_g0d00316227766017",
+      "N": 2701,
+      "j": 21,
+      "L": 2722,
+      "g": 0.0031622776601683794,
+      "lambda0": 3.1732822780279206e-09,
+      "lambda_resolution": 3.6375416567757668e-12,
+      "gap_status": "resolved_positive",
+      "omega0": 5.63318939680526e-05,
+      "low_band_phase_overlap": 0.9998392580597348
+    },
+    {
+      "id": "N643_jp5_g0d00177827941004",
+      "N": 643,
+      "j": 5,
+      "L": 648,
+      "g": 0.001778279410038923,
+      "lambda0": 3.9170330077600197e-13,
+      "lambda_resolution": 5.25138960094651e-13,
+      "gap_status": "unresolved_near_zero",
+      "omega0": null,
+      "low_band_phase_overlap": 0.9999501420908934
+    },
+    {
+      "id": "N1029_jp8_g0d00177827941004",
+      "N": 1029,
+      "j": 8,
+      "L": 1037,
+      "g": 0.001778279410038923,
+      "lambda0": 4.1688231744602106e-13,
+      "lambda_resolution": 4.2612788297979876e-13,
+      "gap_status": "unresolved_near_zero",
+      "omega0": null,
+      "low_band_phase_overlap": 0.9999501420909045
+    },
+    {
+      "id": "N1672_jp13_g0d00177827941004",
+      "N": 1672,
+      "j": 13,
+      "L": 1685,
+      "g": 0.001778279410038923,
+      "lambda0": 4.1459953329579674e-13,
+      "lambda_resolution": 4.45556785910739e-13,
+      "gap_status": "unresolved_near_zero",
+      "omega0": null,
+      "low_band_phase_overlap": 0.999950142090903
+    },
+    {
+      "id": "N2701_jp21_g0d00177827941004",
+      "N": 2701,
+      "j": 21,
+      "L": 2722,
+      "g": 0.001778279410038923,
+      "lambda0": 4.1439369698352644e-13,
+      "lambda_resolution": 4.3617973816134636e-13,
+      "gap_status": "unresolved_near_zero",
+      "omega0": null,
+      "low_band_phase_overlap": 0.9999501420909032
+    },
+    {
+      "id": "N643_jp5_g0d00133352143216",
+      "N": 643,
+      "j": 5,
+      "L": 648,
+      "g": 0.001333521432163324,
+      "lambda0": 1.667791667056189e-14,
+      "lambda_resolution": 7.377501387573204e-13,
+      "gap_status": "unresolved_near_zero",
+      "omega0": null,
+      "low_band_phase_overlap": 0.9999721328762134
+    },
+    {
+      "id": "N1029_jp8_g0d00133352143216",
+      "N": 1029,
+      "j": 8,
+      "L": 1037,
+      "g": 0.001333521432163324,
+      "lambda0": 1.0389841351699614e-14,
+      "lambda_resolution": 8.831928244301679e-13,
+      "gap_status": "unresolved_near_zero",
+      "omega0": null,
+      "low_band_phase_overlap": 0.9999721328762065
+    },
+    {
+      "id": "N1672_jp13_g0d00133352143216",
+      "N": 1672,
+      "j": 13,
+      "L": 1685,
+      "g": 0.001333521432163324,
+      "lambda0": 1.2854373783738655e-14,
+      "lambda_resolution": 7.692801473960231e-13,
+      "gap_status": "unresolved_near_zero",
+      "omega0": null,
+      "low_band_phase_overlap": 0.999972132876214
+    },
+    {
+      "id": "N2701_jp21_g0d00133352143216",
+      "N": 2701,
+      "j": 21,
+      "L": 2722,
+      "g": 0.001333521432163324,
+      "lambda0": 5.1499102418707804e-14,
+      "lambda_resolution": 8.274691695731029e-13,
+      "gap_status": "unresolved_near_zero",
+      "omega0": null,
+      "low_band_phase_overlap": 0.9999721328762105
+    },
+    {
+      "id": "N643_jp5_g0d00237137370566",
+      "N": 643,
+      "j": 5,
+      "L": 648,
+      "g": 0.002371373705661655,
+      "lambda0": 4.95306271192309e-11,
+      "lambda_resolution": 2.764281858969042e-13,
+      "gap_status": "resolved_positive",
+      "omega0": 7.037799877748081e-06,
+      "low_band_phase_overlap": 0.9999106078580782
+    },
+    {
+      "id": "N1029_jp8_g0d00237137370566",
+      "N": 1029,
+      "j": 8,
+      "L": 1037,
+      "g": 0.002371373705661655,
+      "lambda0": 4.946617252809614e-11,
+      "lambda_resolution": 1.1851838954690663e-12,
+      "gap_status": "resolved_positive",
+      "omega0": 7.033219215131585e-06,
+      "low_band_phase_overlap": 0.9999106078580735
+    },
+    {
+      "id": "N1672_jp13_g0d00237137370566",
+      "N": 1672,
+      "j": 13,
+      "L": 1685,
+      "g": 0.002371373705661655,
+      "lambda0": 4.946389185526851e-11,
+      "lambda_resolution": 1.179965847253328e-12,
+      "gap_status": "resolved_positive",
+      "omega0": 7.033057077492583e-06,
+      "low_band_phase_overlap": 0.9999106078580734
+    },
+    {
+      "id": "N2701_jp21_g0d00237137370566",
+      "N": 2701,
+      "j": 21,
+      "L": 2722,
+      "g": 0.002371373705661655,
+      "lambda0": 4.947755018694768e-11,
+      "lambda_resolution": 1.2095532908595885e-12,
+      "gap_status": "resolved_positive",
+      "omega0": 7.034028020057048e-06,
+      "low_band_phase_overlap": 0.9999106078580756
+    }
+  ],
+  "trajectory_count": 14,
+  "frequency_fit": {
+    "cases": [
+      "N643_jp5_g0d01_eighth_kick",
+      "N643_jp5_g0d01_quarter_kick",
+      "N643_jp5_g0d01_half_kick"
+    ],
+    "variable": "initial core speed squared",
+    "intercept": 0.01800338196710199,
+    "slope": -152.71625694631666,
+    "hessian_omega": 0.018002294706583426,
+    "relative_intercept_difference": 6.039566268012386e-05,
+    "interpretation": "Amplitude-to-zero extrapolation within this fixed finite cell; not thermodynamic extrapolation"
+  },
+  "interpretation": "Extract of accepted saved results; no simulations rerun."
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "n": 256,
+  "g": 0.01,
+  "delta": 0.0,
+  "amplitude": 0.001,
+  "dt": 0.04,
+  "refined_dt": 0.02,
+  "duration_periods": 3,
+  "force_tolerance": 1e-12,
+  "cases": [
+    {"name": "control", "title": "Commensurate standing-wave control", "j": 0, "wave_number_index": 4, "save_interval": 0.2, "source": null},
+    {"name": "single_kink", "title": "Pinned single-soliton oscillation", "j": 1, "save_interval": 1.0, "source": "runs/stage02_equilibrium/attempts/N256_jp1_g0d01__001_escape/final.csv"},
+    {"name": "kink_array", "title": "Collective oscillation of eight pinned solitons", "j": 8, "save_interval": 1.0, "source": "runs/stage02_equilibrium/attempts/N256_jp8_g0d01__005_even/final.csv"}
+  ]
+}

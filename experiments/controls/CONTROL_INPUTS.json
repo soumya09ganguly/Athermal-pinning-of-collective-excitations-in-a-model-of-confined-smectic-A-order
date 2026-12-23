@@ -1,0 +1,33 @@
+{
+  "files": [
+    {
+      "archive_path": "Codes/FK_Chain/runs/stage03_transition/analysis_summary.json",
+      "bytes": 28112992,
+      "key": "file_0",
+      "path": "analysis_summary.json",
+      "sha256": "fa4c1aa5c8f2bca2391ce8f33149474958a5b63c1a91a00a1bb82362a7bcab04"
+    },
+    {
+      "archive_path": "Codes/FK_Chain/runs/stage03_transition/provenance.json",
+      "bytes": 6645909,
+      "key": "file_1",
+      "path": "provenance.json",
+      "sha256": "e1204e815959d4975c5207f5a7095c309a392d97606029e2854f31cb921cfc03"
+    },
+    {
+      "archive_path": "Codes/FK_Chain/runs/stage03_transition/equilibrium_extensions/attempts/N2048_jp16_g0d0001__101_refine/final.csv",
+      "bytes": 266426,
+      "key": "file_2",
+      "path": "equilibrium_extensions/attempts/N2048_jp16_g0d0001__101_refine/final.csv",
+      "sha256": "3d814962bf56544e27c3c1b1abd8fdc378adc563e72e32d57f109299758164e5"
+    },
+    {
+      "archive_path": "Codes/FK_Chain/runs/stage03_transition/spatial_profiles/N2048_jp16_g0d0001.npz",
+      "bytes": 48853,
+      "key": "file_3",
+      "path": "spatial_profiles/N2048_jp16_g0d0001.npz",
+      "sha256": "5ae093d5589f0d4baa18283c961c0eb0f402e33a9736a45cb340815cbb21cf64"
+    }
+  ],
+  "scope": "Exact immutable historical inputs required by the original saved-reference control; compressed bytes, not a new historical certificate."
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "description": "FP64 signed Hessian backend verification and timing; frozen states only, no relaxation or dynamics.",
+  "backends": ["dense_cpu", "sparse_cpu", "gpu_all", "gpu_selected"],
+  "control_sizes": [128, 256, 512, 1024, 2048],
+  "control_strength": 0.001,
+  "saved_eigenpairs": 8,
+  "guard_eigenpairs": 4,
+  "warmup_repetitions": 1,
+  "timed_repetitions": 3,
+  "solver_tolerance": 1e-12,
+  "thresholds": {
+    "scaled_residual": 1e-9,
+    "orthogonality": 1e-9,
+    "eigenvalue_absolute": 5e-10,
+    "projector_distance": 0.0001,
+    "cluster_absolute": 1e-9
+  },
+  "frozen_states": [
+    {"id": "frozen_soft_N128", "table": "runs/stage02_review/tables/best_found.csv", "selector": {"N": "128", "j": "1", "g": "0.0001"}},
+    {"id": "frozen_pinned_N256", "table": "runs/stage02_review/tables/best_found.csv", "selector": {"N": "256", "j": "1", "g": "0.01"}},
+    {"id": "frozen_unstable_N256", "table": "runs/stage02_review/tables/attempts.csv", "selector": {"attempt_id": "N256_jp1_g0d01__000_site_saddle"}},
+    {"id": "frozen_soft_N512", "table": "runs/stage02_review/tables/best_found.csv", "selector": {"N": "512", "j": "1", "g": "0.0001"}},
+    {"id": "frozen_array_N512", "table": "runs/stage02_review/tables/best_found.csv", "selector": {"N": "512", "j": "8", "g": "0.01"}},
+    {"id": "frozen_soft_N1024", "table": "runs/stage02_review/tables/best_found.csv", "selector": {"N": "1024", "j": "1", "g": "0.0001"}}
+  ]
+}

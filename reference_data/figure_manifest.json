@@ -1,0 +1,108 @@
+{
+  "fig02_bond_density.csv": {
+    "source": "/mnt/c/Smectic-A-Soliton/Write-Up/Phase1_Full_Manuscript_2026-10-27/figures/data/fig02_bond_density.csv",
+    "sha256": "c793ade0d5f6cc68b81825153ea6998d896025e20479786c22b33b04fd1e74d9",
+    "rows": 1286
+  },
+  "fig02_soliton_structure_factor.csv": {
+    "source": "/mnt/c/Smectic-A-Soliton/Write-Up/Phase1_Full_Manuscript_2026-10-27/figures/data/fig02_soliton_structure_factor.csv",
+    "sha256": "6d2d764613a7163241776043bc7cd48387e23e949640cbadd43573595fa025b1",
+    "rows": 40
+  },
+  "fig02_particle_structure_factor.csv": {
+    "source": "/mnt/c/Smectic-A-Soliton/Write-Up/Phase1_Full_Manuscript_2026-10-27/figures/data/fig02_particle_structure_factor.csv",
+    "sha256": "c65b311e75615170242f03e4fdf59107efa6903633383f5e1deb25e50f568c16",
+    "rows": 62
+  },
+  "fig1_structure": {
+    "inputs": [
+      "fig02_bond_density.csv",
+      "fig02_soliton_structure_factor.csv",
+      "fig02_particle_structure_factor.csv"
+    ],
+    "kind": "presentation-only replot",
+    "coordinate_data_changed": false
+  },
+  "fig03_gap_resolution.csv": {
+    "source": "/mnt/c/Smectic-A-Soliton/Write-Up/Phase1_Full_Manuscript_2026-10-27/figures/data/fig03_gap_resolution.csv",
+    "sha256": "8f19007cc8bb25cbe0be581f3f7b66865f4bf9c55de60f34948319ccedb4daa7",
+    "rows": 28
+  },
+  "fig03_weak_dispersion.csv": {
+    "source": "/mnt/c/Smectic-A-Soliton/Write-Up/Phase1_Full_Manuscript_2026-10-27/figures/data/fig03_weak_dispersion.csv",
+    "sha256": "6cc70eaed7dbbc4def54aafdb9cbe668f1bba6c7d188ab82cfb8cb031ff421ca",
+    "rows": 20
+  },
+  "fig2_spectrum": {
+    "inputs": [
+      "fig03_gap_resolution.csv",
+      "fig03_weak_dispersion.csv"
+    ],
+    "kind": "presentation-only replot",
+    "coordinate_data_changed": false
+  },
+  "fig05_recorded_core_tracks.csv": {
+    "source": "/mnt/c/Smectic-A-Soliton/Write-Up/Phase1_Full_Manuscript_2026-10-27/figures/data/fig05_recorded_core_tracks.csv",
+    "sha256": "4a2fbde62df39faeda4aae81383a0b213ec3d460eedfe608d483ecfe0f04684d",
+    "rows": 1602
+  },
+  "fig05_space_time.csv": {
+    "source": "/mnt/c/Smectic-A-Soliton/Write-Up/Phase1_Full_Manuscript_2026-10-27/figures/data/fig05_space_time.csv",
+    "sha256": "0b07ac1d6b77258870da776f8dca9850f4319de7d3f9096a5b198edda669c6a9",
+    "rows": 35244
+  },
+  "fig05_amplitude_frequency.csv": {
+    "source": "/mnt/c/Smectic-A-Soliton/Write-Up/Phase1_Full_Manuscript_2026-10-27/figures/data/fig05_amplitude_frequency.csv",
+    "sha256": "2278506bca8da8c8e25f34929632e95922b471581ab65d9701afbd2c1b510726",
+    "rows": 4
+  },
+  "fig3_motion": {
+    "inputs": [
+      "fig05_recorded_core_tracks.csv",
+      "fig05_space_time.csv",
+      "fig05_amplitude_frequency.csv"
+    ],
+    "kind": "presentation-only replot",
+    "coordinate_data_changed": false
+  },
+  "figS1_registry.pdf": {
+    "source": "/mnt/c/Smectic-A-Soliton/Write-Up/Phase1_Full_Manuscript_2026-10-27/figures/fig01_concept.pdf",
+    "kind": "unchanged vector figure",
+    "sha256": "a0123c1d2da9c5cb0fab79f3970fc6d0cd8acf7fd80b777fd11fa1ce2e30fe60"
+  },
+  "figS2_modes.pdf": {
+    "source": "/mnt/c/Smectic-A-Soliton/Write-Up/Phase1_Full_Manuscript_2026-10-27/figures/fig04_modes.pdf",
+    "kind": "unchanged vector figure",
+    "sha256": "6606ab182d31f45c8974e4a2fde39b4cc6d0e3f3ef40687e52c75844a0af0a7e"
+  },
+  "figS3_controls.pdf": {
+    "source": "/mnt/c/Smectic-A-Soliton/Write-Up/Phase1_Full_Manuscript_2026-10-27/figures/figS01_controls.pdf",
+    "kind": "unchanged vector figure",
+    "sha256": "2db15d2e5dfddd3410de96790eb468bca6d72ce98c66e1dd8a98b2352b3721fd"
+  },
+  "fig04_mode_profiles.csv": {
+    "source": "/mnt/c/Smectic-A-Soliton/Write-Up/Phase1_Full_Manuscript_2026-10-27/figures/data/fig04_mode_profiles.csv",
+    "sha256": "1d0dd78aaf7487534f0846c4dc52a668ee91ce570740738cd10ec90923f4a4a8",
+    "rows": 1286
+  },
+  "fig04_low_band.csv": {
+    "source": "/mnt/c/Smectic-A-Soliton/Write-Up/Phase1_Full_Manuscript_2026-10-27/figures/data/fig04_low_band.csv",
+    "sha256": "f29c759029ee6ca4ec02019b764af40f8d84315dac1f2c8fcbcfb0215e05ed16",
+    "rows": 10
+  },
+  "fig04_overlap_vs_g.csv": {
+    "source": "/mnt/c/Smectic-A-Soliton/Write-Up/Phase1_Full_Manuscript_2026-10-27/figures/data/fig04_overlap_vs_g.csv",
+    "sha256": "8c2d35f1e745b284f6bf7a105130ac2334d15103c5acd014156fc86da4736fba",
+    "rows": 7
+  },
+  "figS01_numerical_controls.csv": {
+    "source": "/mnt/c/Smectic-A-Soliton/Write-Up/Phase1_Full_Manuscript_2026-10-27/figures/data/figS01_numerical_controls.csv",
+    "sha256": "0b190aeb1ac85af0767d8cd1ed4290fbcc1d3ad62e628c6b7e860742fbd5f847",
+    "rows": 2403
+  },
+  "figS01_strong_space_time.csv": {
+    "source": "/mnt/c/Smectic-A-Soliton/Write-Up/Phase1_Full_Manuscript_2026-10-27/figures/data/figS01_strong_space_time.csv",
+    "sha256": "cf371145a7965ff594f9bcee727051761f210f9ef1fd1ab593b5ed47aad04b1e",
+    "rows": 7209
+  }
+}

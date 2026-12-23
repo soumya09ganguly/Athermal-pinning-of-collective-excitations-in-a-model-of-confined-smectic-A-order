@@ -1,0 +1,673 @@
+% Standalone consolidated supplement for the EPL revision, 11 November 2026.
+\documentclass[11pt]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{amsmath,amssymb,bm,mathrsfs,graphicx,array}
+\usepackage[numbers,round]{natbib}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\setcitestyle{numbers,round,comma}
+\graphicspath{{figures/}}
+\pdfmapfile{+rsfs.map}
+\setlength{\emergencystretch}{1em}
+\hyphenation{dis-com-men-su-ra-tion dis-com-men-su-ra-tions}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\bibnumfmt}[1]{#1.}
+\renewcommand{\theequation}{S\arabic{equation}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thetable}{S\arabic{table}}
+\title{Supplementary Material\\[0.4em]\large Confinement-controlled collective pinning in a model of smectic-A order}
+\author{Soumya Kanti Ganguly$^{1,2}$ and Prabir K. Mukherjee$^{3}$\\[0.4em]
+\small $^1$Ongil Private Limited, Chennai 600113, India\\
+\small $^2$Materials Research Center, Indian Institute of Science, Bangalore 560012, India\\
+\small $^3$Department of Physics, Government College of Engineering and Textile Technology,\\
+\small 12 William Carey Road, Serampore, Hooghly 712201, India\\
+\small Correspondence: \href{mailto:pkmuk1966@gmail.com}{pkmuk1966@gmail.com}}
+\date{EPL revision --- 11 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+This standalone supplement records the assumptions, derivations, algorithms,
+numerical controls, and evidence behind the collective-pinning study.
+It consolidates existing model and numerical reports without rerunning the
+simulations. The registry model, physical and label-space coordinates,
+mode-selection procedure, empirical gap sensitivity, density transforms,
+and nonlinear preparation are defined explicitly. Additional figures and
+descriptions of two actual-state movies support the physical interpretation.
+Failed optimisation attempts, roundoff-level reproduction differences, and
+unresolved thermodynamic and materials questions are retained. The final
+section maps the supporting material to the archived calculations.
+\end{abstract}
+
+\section{Physical question and domain of validity}
+The calculation asks whether coherent confinement can lock collective
+displacement of an organised discommensuration pattern in a smectic-A-motivated
+longitudinal model. Spatial organisation, local restoring curvature, and
+finite-energy motion are separate observables. Their joint interpretation is
+essential: neither a structural peak nor a moving core after a finite kick
+establishes an exactly gapless collective mode.
+
+Smectic-A order has a density modulation along the mean molecular orientation,
+with different compression and bending costs \cite{degennes,martin}.
+Smectic networks motivate registration relative to a matrix
+\cite{Olmsted,AdamsWarner2005}. Mechanical changes of layer dimensions
+\cite{Stannarius2006} and photoswitchable smectic elastomers
+\cite{BeyerZentel2005} motivate possible adjustable constraints.
+Random liquid-crystal--aerosil confinement and random crosslinks introduce
+additional disorder \cite{Leheny2003,Lambreva2004,Radzihovsky}.
+Those systems are physical precedents for constraints, not microscopic
+realisations of the precise coherent model below.
+Likewise, anchoring and micropillar control of focal-conic textures
+\cite{GuoBahr2009,Honglawan2013} concern spatial scales distinct from a
+template resonant with molecular layering.
+
+The model retains a scalar longitudinal registration, a fixed smectic
+amplitude, harmonic elasticity, and the leading periodic locking harmonic.
+It omits director motion, layer bending, fluid flow, dissipation, thermal
+fluctuations, and quenched random preferred phases. The spring-chain inertia
+represents the chosen coarse-grained patch; it is not a calibrated molecular
+mass. Thus conservative frequencies describe the specified mechanical model,
+not an experimental liquid-crystal line shape. The nonlinear pinning
+mechanism is placed within established FK/Aubry physics
+\cite{Braun,AubryLeDaeron1983,PeyrardAubry1983,Cepas2024}.
+Substrate-induced structural depinning in a two-dimensional liquid-crystalline
+model supplies a related, distinct precedent \cite{BhartiDeb2022}.
+
+\section{Coherent locking, units, and winding ensemble}
+Write the number density as
+\begin{equation}
+ \rho(\boldsymbol r)=\rho_0+\rho_1\cos[q_{\rm Sm}z-\varphi(\boldsymbol r)],
+ \qquad q_{\rm Sm}=2\pi/d_{\rm Sm}.
+ \label{eq:S_density}
+\end{equation}
+The layer displacement is $\varphi/q_{\rm Sm}$. Coupling a potential per
+mesogen $V_{\rm ext}=-V_p\cos(Q_s z)$ through
+$F_{\rm int}=\int \mathrm d^3r\,V_{\rm ext}\rho$ gives a sum-frequency and a
+difference-frequency cosine. Near resonance, dropping the rapidly oscillating
+sum term yields
+\begin{equation}
+ F_{\rm lock}\simeq-\frac{V_p\rho_1}{2}\int \mathrm d^3r\,
+ \cos[(q_{\rm Sm}-Q_s)z-\varphi(\boldsymbol r)].
+ \label{eq:S_locking}
+\end{equation}
+This is a phase-locking motivation. A random matrix can be locally periodic
+in displacement while having a spatially varying preferred phase. Uniform
+strength and a coherent reference phase are imposed here, not obtained by
+averaging that randomness.
+
+For scalar layer-registration markers $Z_n$, use
+\begin{equation}
+ \mathcal E=\sum_n\left\{\frac K2(Z_{n+1}-Z_n-a_0)^2+
+ V_0[1-\cos(2\pi Z_n/b)]\right\}.
+\end{equation}
+In the layer-marker interpretation $a_0$ represents the intrinsic layer period;
+$b=2\pi/Q_s$ is the independent constraint period. Defining
+\begin{equation}
+ x_n=Z_n/b=n+u_n,\quad g=V_0/(Kb^2),\quad
+ \delta=a_0/b-1,\quad \tau=t\sqrt{K/m},\quad
+ \Omega=\omega\sqrt{m/K}
+ \label{eq:S_units}
+\end{equation}
+gives the reduced Hamiltonian
+\begin{equation}
+ \mathcal H=\frac12\sum_n v_n^2+E_\delta,\qquad
+ E_\delta=\sum_n\left\{\frac12(u_{n+1}-u_n-\delta)^2+
+ g[1-\cos(2\pi u_n)]\right\}.
+ \label{eq:S_energy}
+\end{equation}
+Here $V_0$ is half the substrate barrier height. Length, energy, and time units
+are $b$, $Kb^2$, and $\sqrt{m/K}$. No numerical material conversion is assumed.
+
+The unwrapped boundary condition is
+\begin{equation}
+ u_{n+N}=u_n+j,\quad x_{n+N}=x_n+L,\quad L=N+j.
+ \label{eq:S_twist}
+\end{equation}
+There are $N$ markers in a ring of physical length $Lb$ spanning $L$ substrate
+periods. The signed winding is $j$; the positive monotone states considered
+contain $j$ positive cores. Marker filling $N/L$, excess spacing $j/N$, and
+physical core density $j/(Lb)$ must not be interchanged.
+Endpoint access uses $u_N=u_0+j$ and $u_{-1}=u_{N-1}-j$.
+Velocities and zero-phase infinitesimal displacements are ordinarily periodic:
+the winding is a fixed coordinate offset, not an additional velocity.
+
+Telescoping $\sum_n(u_{n+1}-u_n)=j$ gives the exact identity
+\begin{equation}
+ E_\delta=E_0-\delta j+\frac N2\delta^2.
+ \label{eq:S_reweight}
+\end{equation}
+Consequently coordinates, forces, and the Hessian are independent of mismatch
+within one fixed sector. The present confinement scan prescribes defect
+density. Equilibrium selection of $j$ as mismatch changes is a separate
+mechanical ensemble and is not analysed here.
+
+\section{Continuum reference and the meaning of a phase mode}
+Interpolate the marker label by a continuous coordinate $y$, without
+identifying it with physical distance. At fixed winding the mismatch terms
+are constants, leaving
+\begin{equation}
+ E_{\rm cont}=\int \mathrm dy\,
+ \left[\frac12 u_y^2+g(1-\cos2\pi u)\right].
+\end{equation}
+The stationary equation $u_{yy}=2\pi g\sin2\pi u$ admits an isolated kink
+\begin{equation}
+ u(y)=\frac2\pi\tan^{-1}\exp[(y-a)/\ell],\qquad
+ \ell=(2\pi\sqrt g)^{-1}.
+ \label{eq:S_kink}
+\end{equation}
+Its first integral is $u_y^2/2=g(1-\cos2\pi u)$, giving
+$E_{\rm kink}=4\sqrt g/\pi$ \cite{Dauxois}. The width $\ell$ is measured in
+site labels, not a thermodynamic correlation length. It decreases from
+approximately $15.9$ at $g=10^{-4}$ to $1.59$ at $g=10^{-2}$.
+The simulated states are discrete equilibria rather than imposed continuum
+profiles.
+
+Differentiating the stationary equation shows that
+$[-\partial_y^2+4\pi^2g\cos(2\pi u)]u_y=0$. This zero mode follows from
+continuous translation of the continuum kink centre $a$. It does not imply
+an exact zero eigenvalue of the discrete chain, whose substrate can lock
+that collective coordinate. The smectic density phase $\varphi$ and the
+displacement $a$ of its emergent discommensuration pattern are distinct.
+The conceptual registry comparisons in Fig.~\ref{fig:S_registry} illustrate
+that distinction.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=.88\textwidth]{figS1_registry.pdf}
+\caption{Smectic registration and computed reference profiles.
+The smectic density panel is a schematic motivation.
+The commensurate and positive/negative-winding chain panels are saved
+equilibria at $N=128$, $g=0.01$.
+Graphical heights and layer markers are projections, not calculated
+transverse displacements or director orientations. The periodic physical
+length is $L=N+j$.}
+\label{fig:S_registry}
+\end{figure}
+
+For slowly varying collective displacements, the interpretive effective
+Lagrangian
+\begin{equation}
+ \begin{aligned}
+ {\mathscr L}_a&=\int \mathrm dx\left[
+ \frac{\mu_a}2(\partial_\tau a)^2-\frac{B_a}2(\partial_x a)^2
+ -\frac{\kappa_a}2a^2\right],\\
+ \Omega^2(q)&\simeq\Delta^2+c^2q^2,\quad
+ \Delta^2=\kappa_a/\mu_a,\quad c^2=B_a/\mu_a
+ \end{aligned}
+ \label{eq:S_effective}
+\end{equation}
+explains why a gap diagnoses local locking and the slope diagnoses
+nonuniform phase motion. These are not independently determined constitutive
+coefficients of a real material.
+
+\section{Sampling, relaxation, and retained unsuccessful attempts}
+The four coprime cells in Table~\ref{tab:S_cells} approach
+$s_\infty=[128+(\sqrt5-1)/2]^{-1}=0.007774959459320216$.
+Increasing a coprime denominator differs from repeating one rational cell.
+
+\begin{table}[h]
+\centering
+\caption{Actual cells. $L$ is reduced physical length; $s=j/N$ is excess
+spacing per marker.}
+\label{tab:S_cells}
+\begin{tabular}{rrrrr}
+\hline
+$N$ & $j$ & $L$ & $s$ & $s-s_\infty$\\
+\hline
+643 &5 &648 &0.0077760497667 &$+1.0903074\times10^{-6}$\\
+1029 &8 &1037 &0.0077745383868 &$-4.2107254\times10^{-7}$\\
+1672 &13 &1685 &0.0077751196172 &$+1.6015790\times10^{-7}$\\
+2701 &21 &2722 &0.0077748981859 &$-6.1273463\times10^{-8}$\\
+\hline
+\end{tabular}
+\end{table}
+
+The seven actual couplings are
+\begin{equation}
+ \begin{aligned}
+ g\in\{&0.0001,\ 0.001,\ 0.001333521432163324,\\
+       &0.001778279410038923,\ 0.002371373705661655,\\
+       &0.0031622776601683794,\ 0.01\}.
+ \end{aligned}
+ \label{eq:S_g}
+\end{equation}
+The original three-coupling configuration and the subsequent adaptive
+requests are retained separately. The final results contain all 28 states.
+
+Limited-memory BFGS \cite{LiuNocedal1989} uses history 12 and a maximum of
+60000 iterations per attempt. Eight deterministic cold starts comprise
+three core registrations, three uniform phases, an uneven core arrangement,
+and a seeded perturbation (campaign seed 20261025). Available
+neighbouring-coupling continuations supplement them.
+Four CPU workers handle independent relaxations. The initial maximum-force
+tolerance is $10^{-12}$; refinements use $2\times10^{-13}$ and $10^{-13}$.
+All saved coordinates remain binary64. Independently reevaluated
+long-double energies reduce evaluation/summation error without increasing
+coordinate precision. Positive bonds, winding, force residuals, and monotone
+hull ordering accompany energy comparisons.
+
+The retained attempt inventory has 324 records: 268 at tolerance
+$10^{-12}$, 28 at $2\times10^{-13}$, and 28 at $10^{-13}$.
+Of these, 296 record convergence and 28 reach the iteration limit.
+These counts were recalculated from the archived attempt metadata during
+the EPL revision. Iteration-limited attempts are retained, not silently
+reclassified as successful minima; each selected production state satisfies
+its recorded force criteria. Competing converged states and tighter
+refinements remain archived. This multistart procedure finds robust
+low-energy candidates but does not certify global minimisation. The starts
+are numerical robustness trials, not independent thermal samples.
+
+\section{Hessian, Bloch sampling, and efficient matrix structure}
+Differentiating Eq.~\ref{eq:S_energy} gives the conservative force
+\begin{equation}
+ F_n=u_{n+1}-2u_n+u_{n-1}-2\pi g\sin(2\pi u_n).
+ \label{eq:S_force}
+\end{equation}
+At a stationary configuration $u^\star$, the Hessian acts as
+\begin{equation}
+ (H\boldsymbol\eta)_n=
+ [2+4\pi^2g\cos(2\pi u_n^\star)]\eta_n-\eta_{n-1}-\eta_{n+1},
+ \qquad H\boldsymbol e_\alpha=\lambda_\alpha\boldsymbol e_\alpha,\quad
+ \lambda_\alpha=\Omega_\alpha^2.
+ \label{eq:S_H}
+\end{equation}
+The quadratic form independently checks the stencil:
+\begin{equation}
+ \boldsymbol\eta^\dagger H\boldsymbol\eta
+ =\sum_n|\eta_{n+1}-\eta_n|^2+
+ 4\pi^2g\sum_n\cos(2\pi u_n^\star)|\eta_n|^2.
+\end{equation}
+A resolved negative $\lambda$ indicates instability. A small force residual
+alone cannot establish local stability.
+
+Perturbations obey
+\begin{equation}
+ \eta_{n+N}=\exp(\mathrm i\theta)\eta_n,\qquad
+ \theta\in\{0,0.25,0.5,1,\pi\},\qquad q=\theta/L.
+ \label{eq:S_Bloch}
+\end{equation}
+The Bloch phase describes changes between copies of the relaxed cell; it
+is distinct from the coordinate winding $j$. Since $\theta$ is already a
+phase, no further $2\pi$ multiplies $q$. The alternative $\theta/N$ is a
+label-space wavevector. In the boundary-only gauge,
+$H_{0,N-1}=-\exp(-\mathrm i\theta)$ and
+$H_{N-1,0}=-\exp(\mathrm i\theta)$.
+
+The nearest-neighbour cycle can be reordered as
+$0,1,N-1,2,N-2,\ldots$. Every edge then connects indices at most two apart.
+The permuted matrix has half-bandwidth two, with three stored lower-band
+rows. Matrix input storage is therefore $O(N)$. Selected low-eigenpair
+calculations use SciPy/LAPACK \cite{SciPy2020,Anderson1999}; at least the
+lowest $j+4$ modes are retained. Nonzero phases use a complex Hermitian CPU
+band solver, while the real zero-phase calculation uses a binary64 cuSOLVER
+GPU backend \cite{cuSolver} with one serialized GPU owner.
+The eigenvector solver can still require quadratic workspace; compact input
+storage is not a claim of linear total eigensolution cost.
+Residuals are checked against the original cyclic operator rather than
+against the permuted storage alone.
+
+For the free chain the exact label-wavevector spectrum is
+$\lambda(p)=4\sin^2(p/2)$. A fully registered commensurate chain gives
+\begin{equation}
+ \lambda(p)=4\sin^2(p/2)+4\pi^2g.
+ \label{eq:S_controls}
+\end{equation}
+These controls check spring normalisation, frequency units, and boundaries.
+For $N=2$ both neighbour contributions connect the same two coordinates
+and must add; the implemented small-system controls explicitly test that
+case. General Bloch controls, Hermiticity, orthogonality, and cyclic-stencil
+residuals supplement these exact limits.
+
+\section{Translation character and spectral sensitivity}
+Using the unwrapped neighbours from Eq.~\ref{eq:S_twist}, define
+\begin{equation}
+ t_n(\theta)=
+ \frac{-(u_{n+1}^\star-u_{n-1}^\star)\exp(\mathrm i\theta n/N)/2}
+ {\left[\sum_m|(u_{m+1}^\star-u_{m-1}^\star)/2|^2\right]^{1/2}}.
+ \label{eq:S_proxy}
+\end{equation}
+This unit vector approximates displacement of the profile through marker
+labels, not a rigid shift of every marker. It is not the derivative of a
+proven continuous family of discrete minima. For
+$\mathcal B=\{0,\ldots,j-1\}$,
+\begin{equation}
+ \Pi_{\mathcal B}=\sum_{\alpha\in\mathcal B}
+ \boldsymbol e_\alpha\boldsymbol e_\alpha^\dagger,\qquad
+ P_{\mathcal B}=\boldsymbol t^\dagger\Pi_{\mathcal B}\boldsymbol t.
+ \label{eq:S_projector}
+\end{equation}
+Unitary rotation within the band leaves this weight invariant. A single-mode
+overlap need not remain invariant near degeneracy. Guard modes and direct
+band-separation checks protect against truncating the low-frequency group.
+
+For the representative $N=643$, $j=5$, $\theta=0$ states,
+$P_{\mathcal B}=0.9999998419$ at $g=10^{-4}$ and $0.9983156771$ at $g=10^{-2}$.
+The ratios $\lambda_5/\lambda_4$ are approximately 228.65 and 1218.19.
+These two separation ratios are not asserted for all phases or states.
+Figure~\ref{fig:S_modes} shows the whole-band comparison and the
+individual-vector ambiguity. The lower band edge measures local locking,
+whereas $\lambda_{j-1}-\lambda_0$ measures the splitting of relative core
+translations.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=.88\textwidth]{figS2_modes.pdf}
+\caption{Translation-band identification at $N=643$, $j=5$, $\theta=0$.
+(a,b) Translation proxy, projected proxy, and a phase-aligned lowest vector.
+(c) Band and single-mode weights.
+(d) Lowest five frequencies. The weak lowest frequency is unresolved and
+displayed at its empirical resolution scale. Individual vectors can rotate
+within a nearly degenerate band without changing its subspace character.}
+\label{fig:S_modes}
+\end{figure}
+
+For each normalised eigenvector, measure
+$r_\alpha=\|H\boldsymbol e_\alpha-\lambda_\alpha\boldsymbol e_\alpha\|_2$.
+The recorded empirical sensitivity is
+\begin{equation}
+ \epsilon_\lambda=\max\{10r_{\max},
+ 64\epsilon_{\rm mach}\|H\|_{\rm bound},\epsilon_{\rm ref}\},\quad
+ r_{\max}=\max_\alpha r_\alpha,\quad
+ \epsilon_{\rm ref}=\max_n|\Delta H_{nn}|_{\rm ref}.
+ \label{eq:S_resolution}
+\end{equation}
+The norm uses a row-sum bound, and the last term measures the observed change
+under tighter equilibrium refinement. Classify $\lambda_0>\epsilon_\lambda$
+as resolved positive, $\lambda_0<-\epsilon_\lambda$ as resolved negative, and
+the interval between as unresolved. Signed small negative values are retained.
+The plotted $\sqrt{\epsilon_\lambda}$ is neither a statistical confidence
+interval nor a rigorous bound relative to an unknown exact ground state.
+
+Across all four cells, the first four couplings in Eq.~\ref{eq:S_g} are
+unresolved and the last three are resolved positive. At $g=10^{-2}$ the
+smallest and largest gaps are
+\begin{equation}
+ \Delta_{\min}=0.018002294705532246,\qquad
+ \Delta_{\max}=0.01800229470690423.
+\end{equation}
+At weak confinement, free-intercept fits over $0<\theta\leq1$ give, in
+increasing order of denominator,
+\begin{equation}
+ c\simeq0.28262024,\ 0.28274305,\ 0.28291949,\ 0.28293839.
+\end{equation}
+The archived fit table retains full precision. These fits do not replace the direct
+zero-phase eigenvalue or establish an exact irrational-limit gap.
+
+\section{Structure factors, visibility, and hull diagnostics}
+For reduced physical positions $x_n=n+u_n$, define
+\begin{equation}
+ S_x(Q)=\frac1N\left|\sum_n\exp(-\mathrm iQx_n)\right|^2,\qquad
+ Q=2\pi k/L.
+ \label{eq:S_Sx}
+\end{equation}
+This deterministic pair-density transform includes elastic peaks and the
+forward intensity $S_x(0)=N$; it is not a thermal connected susceptibility.
+For a monotone profile, linear interpolation of
+$u(c_a)=\ell_a+1/2$ defines a core label $c_a$ and physical position
+$X_a=c_a+\ell_a+1/2\pmod L$. The centre intensity is
+\begin{equation}
+ S_{\rm sol}(Q)=\frac1j\left|\sum_{a=1}^{j}
+ \exp(-\mathrm iQX_a)\right|^2,\qquad G_{\rm sol}=2\pi j/L.
+\end{equation}
+The label-space bond density $\rho_n=u_{n+1}-u_n$ has total weight $j$.
+Its FFT axis is $2\pi k/N$, not the physical axis $2\pi k/L$.
+Removing its mean eliminates the fixed zero-winding component; this cannot
+produce a fluctuating susceptibility.
+
+Direct-coordinate sums for $0\leq k\leq2L$ supply the reference.
+Cloud-in-cell deposition assigns each marker to its two neighbouring sites
+on a uniform physical grid. For spacing $\Delta x$ the leading window is
+\begin{equation}
+ A_{\rm CIC}(Q)=\left[\frac{\sin(Q\Delta x/2)}{Q\Delta x/2}\right]^2.
+\end{equation}
+Window correction removes the leading attenuation, not every sampling alias.
+Grid factors $16,32,64,128$ multiply a power-of-two base covering the ring.
+Both complex-amplitude and power discrepancies are retained. The largest
+final normalised complex-amplitude error across the campaign is
+$8.59\times10^{-5}$. Weak features require comparison with their own
+direct-sum intensity and refinement dependence.
+
+At $N=643$, $j=5$, the normalised centre peak at $G_{\rm sol}$ is approximately
+$1-5\times10^{-12}$ for $g=10^{-4}$ and $0.999812$ for $g=10^{-2}$.
+The normalised substrate intensity $S_x(2\pi)/N$ changes from $0.25944$ to
+$0.90508$. Neither observation establishes sliding.
+
+Linearising the physical density about equilibrium gives the harmonic
+visibility
+\begin{equation}
+ W_\alpha(Q)=\frac{Q^2}{N}
+ \left|\sum_n\exp(-\mathrm iQx_n^\star)e_{\alpha n}\right|^2,
+ \qquad Q=G+q.
+ \label{eq:S_visibility}
+\end{equation}
+The condition $QL=\theta+2\pi k$ follows from summing repeated Bloch cells;
+$G$ is a reciprocal vector of that repeated equilibrium.
+The weight identifies where density probes can couple to a mode, without
+specifying thermal occupation or linewidth. Number conservation gives
+$W_\alpha(0)=0$ even for a soft mode.
+
+For the hull diagnostic use $a_n=(nj\bmod N)/N$ and
+$h(a_n)=u_n-\lfloor nj/N\rfloor$, with lifted endpoint
+$h(a+1)=h(a)+1$. The largest sampled step decreases roughly as $1/N$ at
+$g\leq0.00133352$, but remains nearly constant at $g\geq0.00177828$.
+The first such coupling still has an unresolved gap. This supports a
+candidate change of hull regularity while illustrating differing structural
+and spectral sensitivity. Four denominators and finite precision do not
+certify a thermodynamic threshold or critical exponent.
+
+\section{Static response and why corrugation is not a migration barrier}
+At a resolved positive minimum, a uniform force gives
+$H\boldsymbol\eta=f\boldsymbol1$. Thus
+\begin{equation}
+ \chi_{\rm mean}=\frac{\boldsymbol1^T H^{-1}\boldsymbol1}{N},
+ \qquad \kappa_{\rm mean}=
+ \frac{N}{\boldsymbol1^T H^{-1}\boldsymbol1}.
+ \label{eq:S_compliance}
+\end{equation}
+The second quantity is the curvature of relaxed energy per marker versus
+mean displacement, not a mode frequency. No inertia is assigned in a
+static inverse-action response. Unresolved soft Hessians are not inverted.
+Sparse inverse-action calculations and local constrained-force probes agree
+in the strong-coupling case. Softer probes failing the force-resolution
+heuristic are retained as inconclusive, rather than counted as validation.
+
+For coprime cells, cyclic relabelling and an integer substrate shift imply
+the exact mean-displacement period $T_m=1/N$ in constrained scans.
+Raw corrugation can therefore shrink with size despite finite local
+stiffness. The recorded comparison uses
+$[E(m+tT_m)-E_{\min}]/(NT_m^2)$. The lowest observed constrained branch is
+neither a certified global envelope nor a minimum-energy migration path.
+The 588 fixed-mean phase points and 36 local curvature endpoints are
+static diagnostics; no Peierls--Nabarro barrier, static depinning force,
+or lifetime is extracted.
+
+\section{Nonlinear preparation, integration, and core tracking}
+Project the zero-phase translation proxy into the low band,
+$\widetilde{\boldsymbol b}=\Pi_{\mathcal B}\boldsymbol t(0)$.
+For a core $c_a=i+f_a$ in bond $[i,i+1]$, differentiating its interpolated
+crossing condition gives
+\begin{equation}
+ \dot c_a=-\frac{(1-f_a)v_i+f_av_{i+1}}{u_{i+1}-u_i}.
+ \label{eq:S_core_speed}
+\end{equation}
+Rescale the real projection to a vector $\boldsymbol b$ with mean initial
+root speed one. Set $\boldsymbol u(0)=\boldsymbol u^\star$ and
+$\boldsymbol v(0)=V\boldsymbol b$. The injected kinetic energy is
+$V^2\sum_n b_n^2/2$. Matching core speed across couplings therefore does
+not match injected energy or collective inertia. Periodic root matching
+unwraps trajectories; while the crossing level retains its identity,
+physical and label-centre displacements coincide.
+
+Velocity Verlet \cite{Swope1982} integrates the full nonlinear force
+in Eq.~\ref{eq:S_force}:
+\begin{align}
+ \boldsymbol v_{k+1/2}&=\boldsymbol v_k+\tfrac h2\boldsymbol F(\boldsymbol u_k),\\
+ \boldsymbol u_{k+1}&=\boldsymbol u_k+h\boldsymbol v_{k+1/2},\\
+ \boldsymbol v_{k+1}&=\boldsymbol v_{k+1/2}
+ +\tfrac h2\boldsymbol F(\boldsymbol u_{k+1}).
+\end{align}
+There is no thermostat, damping, imposed force, or ramp of $g$.
+The three trajectory couplings are $g=10^{-4}$, $g=0.0023713737$
+(rounded here; full value in Eq.~\ref{eq:S_g}), and $g=10^{-2}$.
+Each primary
+$N=643$, $j=5$ trajectory uses $V=0.003$, $h=0.1$, duration 4000, and saved
+interval 5 (801 frames). Half-step ($h=0.05$), half-kick, and zero-kick
+controls accompany each primary case. Quarter- and eighth-kick strong-coupling
+runs bring the total to 14. Figure~\ref{fig:S_controls} displays controls.
+
+To avoid subtracting large background energies, set
+$d_n=u_n-u_n^\star$ and $a_n=u_{n+1}^\star-u_n^\star$. Exact nonlinear
+differences are
+\begin{align}
+ \Delta U_{\rm spring}
+ &=\sum_n\left[a_n(d_{n+1}-d_n)+\tfrac12(d_{n+1}-d_n)^2\right],\\
+ \Delta U_{\rm sub}
+ &=2g\sum_n\sin(2\pi u_n^\star+\pi d_n)\sin(\pi d_n).
+ \label{eq:S_excitation}
+\end{align}
+The mismatch contribution cancels because the perturbation is periodic.
+The conserved excitation is these differences plus $\sum_n v_n^2/2$,
+evaluated with long-double arithmetic; this is not a harmonic energy
+approximation.
+
+Across nonzero kicks, relative excitation-energy drift is below
+$8.1\times10^{-7}$. Half-step core differences are below
+$6.2\times10^{-7}b$ and zero-kick drift below $3\times10^{-11}b$.
+Weak primary cores move a mean $12.000119b$ by $\tau=4000$;
+strong primary cores have maximum individual displacement $0.177243b$.
+At the intermediate coupling the finite kick produces $12.096726b$ of
+mean travel despite a resolved harmonic gap near $7.04\times10^{-6}$.
+Its harmonic period is approximately $8.9\times10^5$, much longer than
+the observation window. These are finite-time, finite-kick responses,
+not zero-force depinning experiments.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=.88\textwidth]{figS3_controls.pdf}
+\caption{Motion controls and the intermediate-coupling qualification.
+(a) Excitation-energy drift.
+(b) Maximum difference between primary and half-step core positions.
+(c) Mean motion for the three primary couplings; the intermediate
+positive-gap state also travels after the finite kick.
+(d) Strong-coupling bond density near one core with its tracked crossing.
+All pixels and trajectories derive from the saved nonlinear runs.}
+\label{fig:S_controls}
+\end{figure}
+
+\section{Harmonic-limit validation and reproduction qualifications}
+Positive-going zero crossings of mean core displacement, interpolated
+between saved times, estimate the collective oscillation frequency.
+First-half/second-half comparisons test window sensitivity.
+For strong confinement the four kick amplitudes give
+\begin{equation}
+\begin{array}{c|cccc}
+V&0.003&0.0015&0.00075&0.000375\\
+\hline
+\Omega&0.01651438&0.01765963&0.01791816&0.01798136
+\end{array}.
+\end{equation}
+The three smallest kicks, fitted linearly against $V^2$, give intercept
+$0.018003381967102$, compared with the independent Hessian value
+$0.018002294706583426$. Their relative difference is $0.00604\%$.
+The large-kick softening is nonlinear. This extrapolation concerns amplitude
+in a fixed cell, not a thermodynamic or critical limit. No decay rate is
+fitted.
+
+The archived default-command reproduction contains both its original strict
+comparison and its numerical-agreement assessment. The strict bit-identity
+comparison passes 292 of 300 checks. Of 154 compared arrays, 146 are
+bit-identical and eight auxiliary diagnostic arrays differ at roundoff level,
+with maximum absolute difference $8.881784197001252\times10^{-15}$.
+The subsequent documented numerical-agreement assessment passes 300 of 300.
+These statements are not interchangeable. The reproduction records, exact
+comparison, and roundoff explanation remain preserved.
+An earlier correction fixes overlap metadata that had been measured after
+normalising a real view in place; its record verifies that kick shapes and
+all trajectories were unchanged. The corrected band weights are used here.
+
+\section{Supplementary movies}
+\textbf{Movie S1: Five discommensurations along a straight chain.}
+File: \path{supplementary_media/movie_S1.mp4}.
+The two panels compare $g=10^{-4}$ and $10^{-2}$, displaying all 643 markers
+and five tracked cores in each state. Actual horizontal positions are
+$x_n\bmod L$, with $L=648$. The ring is displayed as a straight segment;
+its periodic boundary condition is unchanged. Green ticks mark constraint
+minima, coloured tags mark cores, and separate bond-density curves reveal
+the extended distortions. No horizontal motion is magnified.
+The diagnostic curve heights are not transverse displacements.
+The movie has 201 displayed frames, 1920 by 1080 pixels, and 18 frames per
+playback second, sampling $0\leq\tau\leq4000$.
+
+\textbf{Movie S2: Local registry during collective motion.}
+File: \path{supplementary_media/movie_S2.mp4}.
+Local views compare the same weak and strong trajectories against the
+normalised display potential $U(x)/g=1-\cos(2\pi x)$.
+Horizontal positions come from integrated configurations. Display heights
+and red registration markers are schematic projections, not a calculated
+director field or second spatial coordinate. The fixed windows have
+different, explicitly labelled widths. The movie has 201 frames at
+18 frames per playback second and 1280 by 860 pixels.
+
+Both movies sample existing nonlinear C trajectories; neither imposes a
+time-dependent Hessian eigenvector. Reduced time is
+$\tau=t\sqrt{K/m}$, not laboratory seconds. Playback speed is a presentation
+choice. The preparations match initial mean core speed, not injected energy.
+The saved independent Movie S1 audit records 4465 passing checks, covering
+all displayed cores and frames, winding, hashes, root extraction, and
+MP4 decoding; this audit was not rerun during manuscript editing.
+
+\section{Evidence map, software provenance, and open questions}
+The authors retain the complete archival reports and raw records.
+The EPL revision is a versioned presentation
+and consolidation of that evidence. It does not replace the archives or
+rerun simulations. The following relative paths identify the relevant
+records within that project:
+\begin{itemize}
+\item \path{Codes/FK_Chain/docs/THEORY.md},
+\path{Codes/FK_Chain/docs/RESEARCH_PROTOCOL.md}, and the Stage 04 methods/audit/log documents:
+model, assumptions, algorithms, and scope.
+\item \path{Codes/FK_Chain/runs/stage04_phason_pinning/}:
+\path{equilibria.json} and \path{attempts/} retain all 324 attempts;
+\path{results.json}, \path{states/}, \path{modes/}, and \path{spectra/}
+bind the 28 states to eigenpairs and density transforms.
+\path{phases.json} and associated attempts retain constrained-mean diagnostics.
+\item \path{Codes/FK_Chain/runs/stage04_motion_pilot/}:
+\path{motion_results.json}, \path{motion_summary.csv}, and \path{trajectories/}
+bind the 14 preparations to integrated arrays.
+\path{reproduction_comparison_exact.json},
+\path{reproduction_validation.json}, and
+\path{overlap_metadata_correction.json} preserve the qualifications above.
+\item \path{Codes/FK_Chain/runs/stage04_multisoliton_movie/}:
+source frames, input arrays, independent audit, and Movie S1.
+\item \path{Write-Up/Phase1_Full_Manuscript_2026-10-27/}:
+the complete earlier review manuscript, six appendices, data-to-claim map,
+source audit, figure scripts, numerical audits, and both movies.
+\end{itemize}
+The EPL package's \path{evidence/} folder provides plot tables, source
+fingerprints, and a claim-to-evidence mapping. File names are archival
+selectors, not public repository identifiers; the authors must finalise a
+public deposit before submission.
+
+Numerical protocols, C/Python software, analysis, visualisation, and manuscript
+preparation used OpenAI Codex assistance. Available early records identify
+GPT-6.1 Sol; they do not establish every historical reasoning setting or Ultra
+usage. The researcher reports GPT-6.1 Sol High for the present conversation.
+Bounded template/bibliography work and independent review use explicitly
+recorded worker configurations. The executable solvers, rather than a language
+model, compute trajectories and eigenpairs. Human authors retain responsibility
+for scientific judgement and final approval.
+
+The saved software/control/production/audit inventories overlap and are
+not independent physical replications. Exact analytic controls, solver
+residuals, saved-array checks, and numerical convergence address different
+error sources. Four approximants provide a consistency test at prescribed
+density, not critical-window finite-size scaling. Near-zero curvatures remain
+unresolved; force-resolution failures and iteration-limited attempts remain
+visible. No exact thermodynamic critical coupling, new universality class,
+transition order, static depinning threshold, lifetime, finite-temperature
+response, random-aerogel mapping, or practical device performance is established.
+These limits accompany the proposed design implication: preserving a spatially
+ordered pattern need not preserve its collective mobility.
+
+\bibliographystyle{oup-epl-unsrt}
+\bibliography{references}
+\end{document}

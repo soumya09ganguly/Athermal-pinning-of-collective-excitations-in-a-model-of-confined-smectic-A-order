@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "stage": "03-equilibrium-transition",
+  "random_seed": 20261021,
+  "groups": [
+    {"N":128,"g":0.0001},{"N":256,"g":0.0001},{"N":512,"g":0.0001},
+    {"N":1024,"g":0.0001},{"N":2048,"g":0.0001},
+    {"N":128,"g":0.001},{"N":256,"g":0.001},{"N":512,"g":0.001},
+    {"N":128,"g":0.01},{"N":256,"g":0.01},{"N":512,"g":0.01}
+  ],
+  "windows": {"0.0001":[0,0.0191],"0.001":[0,0.0524],"0.01":[0,0.153]},
+  "workers": 4,
+  "cold_starts": 10,
+  "continuation": "both adjacent winding directions when available",
+  "refined_distinct_families": 2,
+  "force_tolerance": 1e-11,
+  "refinement_tolerance": 1e-12,
+  "max_iterations": 40000,
+  "cpu_backend": "sparse_cpu",
+  "large_hessian_backend": "gpu_selected",
+  "notes": "Windows frozen after reconnaissance of Stage2 threshold estimates; positive sectors outside exact quadratic coverage bound excluded analytically. No physical-time evolution. New N2048 heterogeneous GPU controls precede production use."
+}

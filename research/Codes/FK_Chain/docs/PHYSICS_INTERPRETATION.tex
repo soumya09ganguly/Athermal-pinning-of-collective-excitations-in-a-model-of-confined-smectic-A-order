@@ -1,0 +1,553 @@
+% Input fragment. Requires amsmath, amssymb, mathrsfs, hyperref.
+% Equations and descriptions checked against the sealed Stage 04 source and data.
+\section{The physical question: can an ordered soliton array slide?}
+\label{sec:pi_question}
+
+The central question is whether the phase of an incommensurate soliton pattern
+can change without a restoring force, or whether the discrete substrate locks
+that phase. An ordered arrangement and a freely sliding arrangement are
+different properties. A pattern can retain sharp structural peaks while its
+collective translations acquire a nonzero frequency. Consequently, a structure
+factor establishes what is ordered; a low-frequency spectrum tests how that
+order responds when displaced.
+
+Our numerical model is a classical, one-dimensional Frenkel--Kontorova (FK)
+chain. It represents the proposed competition between elastic interparticle
+coupling and a periodic trapping potential. The results test this mechanical
+realization of the smectic-A proposal; they do not, by themselves, establish all
+ingredients of a three-dimensional liquid-crystal description. In particular,
+the calculations reported here have equal masses, zero temperature, and no
+thermal damping or stochastic bath.
+
+There are two separate control questions. Varying mismatch and allowing the
+soliton number to change tests the commensurate--incommensurate onset. Varying
+substrate coupling at approximately fixed irrational winding density tests
+pinning of an already existing incommensurate pattern. The second question is
+the subject of Stage 04. It must not be identified with the transition-order
+question from the earlier equilibrium study.
+
+\subsection{Coordinates, units and the role of winding}
+
+Let the substrate period be $b$, spring constant $K$, substrate energy scale
+$V_0$, and common particle mass $m$. We use lengths in units of $b$, energies in
+units of $Kb^2$, and time $\tau=t\sqrt{K/m}$. Then
+\begin{align}
+ x_n&=n+u_n, & g&=\frac{V_0}{Kb^2}, &
+ \Omega&=\omega\sqrt{\frac{m}{K}},
+ \label{eq:pi_units}\\
+ E_\delta[\boldsymbol u]
+ &=\sum_{n=0}^{N-1}\left\{
+ \frac12(u_{n+1}-u_n-\delta)^2
+ +g[1-\cos(2\pi u_n)]\right\}.
+ \label{eq:pi_energy}
+\end{align}
+Here $\delta$ is the preferred spring mismatch relative to one substrate
+period. Since $n$ is integer, the periodic substrate evaluated at $x_n$ equals
+that evaluated at $u_n$. The twisted coordinate boundary condition is
+\begin{equation}
+ u_{n+N}=u_n+j,
+ \qquad x_{n+N}=x_n+L,
+ \qquad L=N+j.
+ \label{eq:pi_winding}
+\end{equation}
+It fixes the integer topological charge $j$, rather than requiring the
+unwrapped displacement itself to be periodic. The periodic physical ring has
+length $L$. For the positive, monotone solitons studied here, there are $j$
+unit phase advances. Their density per particle label is $s=j/N$, whereas
+their density per physical length is $j/L$. These quantities approach one
+another only in the dilute limit.
+
+Because $\sum_n(u_{n+1}-u_n)=j$,
+\begin{equation}
+ E_\delta=E_0-\delta j+\frac{N\delta^2}{2}.
+ \label{eq:pi_mismatch}
+\end{equation}
+At fixed $(N,j)$, the mismatch changes the sector energy but not its stationary
+coordinates or its Hessian. It is therefore meaningful to reuse a relaxed
+fixed-sector state when comparing mismatch-dependent sector energies.
+Stage 04 instead compares different $g$ at nearly fixed $s$.
+
+The target density is $s_\infty=[128+(\sqrt5-1)/2]^{-1}$, approached by the
+coprime pairs $(N,j)=(643,5),(1029,8),(1672,13),(2701,21)$. Each finite cell is
+rational. Increasing these denominators is the approximation to an irrational
+state; merely repeating one of the cells does not improve its rational
+approximation.
+
+\subsection{What is moving when we say ``phason''?}
+
+A soliton is a localized change in the registration of the chain with the
+substrate, not a permanently identified particle. Moving a soliton changes
+the positions of successive particles as the localized strain pattern passes
+through them. A displacement of the entire soliton array changes its phase
+relative to the substrate. Its slowly varying version is the candidate
+phason field.
+
+In a continuum description with a continuously shiftable equilibrium family
+$U(n-a)$, the collective coordinate is $a$ and the tangent to that family is
+$\partial_a U(n-a)=-U'(n-a)$. Translational invariance then supplies a
+zero-frequency uniform phase shift. A discrete substrate generally retains
+only discrete symmetries. It can generate a phase-locking energy even when the
+mean spacing is incommensurate. A phason gap associated with this type of
+pinning is discussed explicitly by C\'epas and Qu\'emerais
+\cite{pi_cepas2024}. Their modified substrate potentials and numerical
+thresholds should not be transplanted to our sinusoidal model.
+
+An effective long-wavelength Lagrangian makes the distinction transparent:
+\begin{align}
+ \mathscr{L}_{\mathrm{eff}}
+ &=\int dx\left\{
+ \frac{\mu_{\mathrm p}}2(\partial_\tau a)^2
+ -\frac{B_{\mathrm p}}2(\partial_x a)^2
+ -\frac{\kappa_{\mathrm p}}2a^2+\cdots\right\},
+ \label{eq:pi_leff}\\
+ \Omega^2(q)&\simeq\Delta^2+c^2q^2,
+ &\Delta^2&=\frac{\kappa_{\mathrm p}}{\mu_{\mathrm p}},
+ &c^2&=\frac{B_{\mathrm p}}{\mu_{\mathrm p}}.
+ \label{eq:pi_effective_dispersion}
+\end{align}
+The coefficients are effective inertia, phase elasticity and local locking
+curvature. This is a physical interpretation of the measured branch, not an
+independent fit establishing all coefficients. If $\kappa_{\mathrm p}=0$, a
+uniform phase shift has no harmonic restoring force. If
+$\kappa_{\mathrm p}>0$, it oscillates at $\Delta$. Finite-$q$ dispersion
+measures the cost of spatially nonuniform phase shifts. Both the intercept
+and the slope matter.
+
+\section{Why calculate an equilibrium Hessian?}
+\label{sec:pi_hessian}
+
+We first need an equilibrium because a vibrational spectrum describes
+oscillations about a stationary configuration. A residual force would
+otherwise accelerate the supposedly stationary background. The equilibrium
+condition following from Eq.~\eqref{eq:pi_energy} is
+\begin{equation}
+ 2u_n^{(0)}-u_{n-1}^{(0)}-u_{n+1}^{(0)}
+ +2\pi g\sin(2\pi u_n^{(0)})=0.
+ \label{eq:pi_stationary}
+\end{equation}
+The same winding condition must be used in the boundary bonds. Multiple
+initial configurations and tighter relaxations are used because a
+force-converged configuration can be a metastable state. In pinned FK chains,
+very close competing energies and structured phonon bands are known to occur
+\cite{pi_zhirov2005}. Our multiple-start selection strengthens the equilibrium
+assignment without proving the global minimum.
+
+Writing $u_n(\tau)=u_n^{(0)}+\eta_n(\tau)$ gives
+\begin{align}
+ E[\boldsymbol u^{(0)}+\boldsymbol\eta]
+ &=E[\boldsymbol u^{(0)}]
+ +\tfrac12\boldsymbol\eta^T H\boldsymbol\eta
+ +O(\|\boldsymbol\eta\|^3),
+ \label{eq:pi_expansion}\\
+ (H\boldsymbol\eta)_n
+ &=\left[2+4\pi^2g\cos(2\pi u_n^{(0)})\right]\eta_n
+ -\eta_{n-1}-\eta_{n+1}.
+ \label{eq:pi_hessian}
+\end{align}
+The Hessian is the local curvature of the many-particle energy landscape.
+It has two physical uses. First, a resolved negative eigenvalue identifies a
+direction of decreasing energy and therefore a local instability. Second,
+at a stable equilibrium it supplies the restoring forces and frequencies:
+\begin{equation}
+ \ddot{\boldsymbol\eta}=-H\boldsymbol\eta,
+ \qquad H\boldsymbol e_\alpha
+ =\lambda_\alpha\boldsymbol e_\alpha,
+ \qquad\lambda_\alpha=\Omega_\alpha^2.
+ \label{eq:pi_eigenproblem}
+\end{equation}
+Dots denote derivatives with respect to $\tau$. A positive eigenvalue is a
+harmonic oscillation; a genuine negative eigenvalue is an exponentially
+growing linear instability. An exact zero indicates a harmonic soft
+direction, whose finite-amplitude behavior still depends on higher-order
+terms. In particular, a zero quadratic curvature alone does not establish
+that an entire finite displacement path has constant energy.
+
+The lowest eigenvalues are selected because pinning appears at the bottom of
+the translation-like band. Higher-frequency local distortions cannot
+determine its gap. The eigenvectors are equally necessary: the lowest
+frequency could belong to another type of motion. An eigenvalue without its
+mode character does not identify a phason.
+
+For unequal masses $m_n$, the correct problem is generalized. Defining
+$\mu_n=m_n/m$ and $\mathsf M=\operatorname{diag}(\mu_n)$,
+\begin{equation}
+ H\boldsymbol e_\alpha=\Omega_\alpha^2\mathsf M\boldsymbol e_\alpha,
+ \qquad
+ D=\mathsf M^{-1/2}H\mathsf M^{-1/2}.
+ \label{eq:pi_mass_weighting}
+\end{equation}
+The symmetric dynamical matrix $D$ then replaces $H$ for an ordinary
+eigenproblem. All Stage 04 masses are equal, so that $\mathsf M=I$. Spatial
+incommensurability in this campaign is in the equilibrium arrangement, not
+an imposed alternating sequence of mass values.
+
+\subsection{Analytic controls connect the matrix to recognizable physics}
+
+At $g=0$, the model is an unpinned harmonic chain. Its waves have
+$\lambda(k)=4\sin^2(k/2)$, including a free uniform translation at $k=0$.
+The particles are elastically coupled; they are not independent oscillators.
+For a commensurate state $u_n^{(0)}=$ integer and $j=0$,
+\begin{equation}
+ \lambda(k)=4\sin^2(k/2)+4\pi^2g,
+ \qquad\Omega(0)=2\pi\sqrt g.
+ \label{eq:pi_commensurate_control}
+\end{equation}
+The substrate therefore supplies an immediately recognizable restoring gap
+in the fully registered chain. Reproducing these limits checks the sign,
+normalization, spring factors, boundary phases and frequency units of the
+calculation. The much softer soliton translation band is physically distinct
+from this commensurate particle-oscillation scale.
+
+\section{Why introduce a Bloch wavevector?}
+\label{sec:pi_bloch}
+
+A zero-wavevector eigenvalue asks whether every repeated cell can move in
+phase. It cannot tell whether a spatially varying phase disturbance
+propagates. Bloch analysis supplies this missing spatial information without
+explicitly building a chain containing many copies of the cell.
+
+Repeat the saved equilibrium cell along the chain. Since
+$u_{n+N}^{(0)}=u_n^{(0)}+j$ and $j$ is integer, its substrate curvature is
+periodic. A displacement can therefore satisfy
+\begin{equation}
+ \eta_{n+N}=e^{i\theta}\eta_n,
+ \qquad\theta=qL,
+ \qquad q=\frac\theta L.
+ \label{eq:pi_bloch}
+\end{equation}
+This is a phase relation for the \emph{small perturbation}. It is different
+from the winding boundary condition for the equilibrium coordinates. In the
+boundary-only gauge used by the code,
+$H_{0,N-1}=-e^{-i\theta}$ and $H_{N-1,0}=-e^{i\theta}$; the matrix is Hermitian.
+Solving its low eigenvalues at different $\theta$ gives the folded bands
+$\lambda_\alpha(q)$ of the periodically repeated rational approximant.
+
+The physical reduced wavevector is $q=\theta/L$, because the cell extends a
+physical distance $L$. The smooth envelope written in particle labels is
+$e^{i\theta n/N}$ and has label-space wavevector $\theta/N$. These two
+wavevectors describe the same cell phase advance, but are numerically
+different. Using $\theta/N$ as a physical wavevector would shift the inferred
+propagation speed. The dimensional speed corresponding to reduced $c$ is
+$b\sqrt{K/m}\,c$.
+
+For a ring containing $R$ repeated cells, permitted phases are
+$\theta=2\pi\ell/R$. Continuous Bloch sampling describes the infinite
+periodic repetition. A nonzero-$\theta$ vector on one cell is therefore not
+an independently periodic displacement of the original one-cell ring. A
+real-space visualization must combine complex-conjugate components and,
+when appropriate, show enough repeated cells to represent its phase advance.
+
+Stage 04 samples $\theta=0,0.25,0.5,1,\pi$. At $g=10^{-4}$ the resolved
+low-$q$ branch supports a finite-window fit
+$\lambda(q)=\lambda_{\mathrm{fit}}+c^2q^2$ over $\theta\leq1$, giving
+$c\simeq0.2826$--$0.2829$ across the four cells. The fitted intercept does not
+replace the directly calculated $q=0$ curvature. At larger couplings the
+bandwidth is too small to infer a trustworthy slope with present precision;
+no velocity is assigned there.
+
+Changing $\theta$ and changing $(N,j)$ answer different questions. The former
+resolves waves in the periodic repetition of one rational structure. The
+latter tests whether its properties persist as the irrational density is
+approached. A gap claim needs both a low-$q$ spectrum and an assessment of
+the approximant sequence.
+
+\section{Why examine eigenvector overlaps and a whole low-mode subspace?}
+\label{sec:pi_overlap}
+
+We need to distinguish translation of the soliton pattern from arbitrary
+particle vibration. The continuum shift argument suggests a translation
+tangent. The implemented diagnostic is the winding-aware centered difference
+\begin{align}
+ t_n^{\mathrm{raw}}
+ &=-\frac{u_{n+1}^{(0)}-u_{n-1}^{(0)}}2,
+ &u_{-1}^{(0)}&=u_{N-1}^{(0)}-j,
+ &u_N^{(0)}&=u_0^{(0)}+j,
+ \label{eq:pi_tangent_raw}\\
+ t_n(\theta)
+ &=\frac{t_n^{\mathrm{raw}}e^{i\theta n/N}}
+ {\left(\sum_m|t_m^{\mathrm{raw}}|^2\right)^{1/2}}.
+ \label{eq:pi_tangent}
+\end{align}
+The derivative is with respect to a shift of a profile in particle-label
+space. It is not a rigid displacement $\eta_n=$ constant of every particle.
+The centered difference is a practical proxy for $\partial_aU(n-a)$, not
+an exact derivative of a known continuous family of discrete equilibria.
+Discreteness, overlapping cores, shape relaxation and interpolation all limit
+this interpretation. The Bloch envelope gives it the required cell phase.
+
+For normalized eigenvectors, the squared overlap
+\begin{equation}
+ P_\alpha(q)=|\boldsymbol t(q)^\dagger\boldsymbol e_\alpha(q)|^2
+ \label{eq:pi_individual_overlap}
+\end{equation}
+asks how much of the proposed translation displacement lies in one mode.
+For $j$ weakly interacting solitons, there are roughly $j$ low translation
+coordinates, one per soliton. Their linear combinations form a low band.
+Its exact or nearly degenerate eigenvectors can rotate under a tiny
+perturbation of the matrix or a change of eigensolver. Consequently,
+$P_\alpha$ for an individual mode can change greatly while the physical
+translation subspace changes very little.
+
+The robust comparison is therefore the subspace projection
+\begin{equation}
+ P_{\mathcal B}(q)
+ =\|\Pi_{\mathcal B}\boldsymbol t(q)\|^2
+ =\sum_{\alpha\in\mathcal B}P_\alpha(q),
+ \qquad
+ \Pi_{\mathcal B}=\sum_{\alpha\in\mathcal B}
+ \boldsymbol e_\alpha\boldsymbol e_\alpha^\dagger.
+ \label{eq:pi_subspace_overlap}
+\end{equation}
+The final equality assumes an orthonormal basis; the implementation also
+orthonormalizes general supplied bases. This weight is invariant under
+unitary rotations within $\mathcal B$. Retaining extra guard modes helps
+avoid cutting through a nearly degenerate group. Selecting a whole band is
+physically motivated and still requires checking its spectrum and mode
+character; a large projection alone is not a proof of an exact symmetry.
+
+The low-$j$ subspace captures more than $0.998$ of the normalized translation
+proxy throughout the sampled couplings. Thus the gapped low band at strong
+coupling retains the relevant soliton-translation character. It has not
+simply been replaced by an unrelated high-frequency particle vibration.
+
+The band gap and its bandwidth measure different physics:
+\begin{equation}
+ \lambda_{\min},\qquad
+ B_\lambda=\lambda_{j-1}-\lambda_0.
+ \label{eq:pi_bandwidth}
+\end{equation}
+A positive lower edge indicates restoring forces for the lowest motions. A
+very narrow translation band indicates that relative soliton translations
+are weakly split on the present scale. It does not mean the gap is zero, or
+that any mode decays rapidly. The participation fraction,
+$[N\sum_n|e_{\alpha n}|^4]^{-1}$ for a unit vector, separately describes
+how widely a particular mode is distributed. Overlap, spatial extent, gap
+and bandwidth are complementary diagnostics, not interchangeable ones.
+
+\section{Why calculate structure factors and mode visibility?}
+\label{sec:pi_structure}
+
+The real-space pictures show where particles and solitons are located. Their
+Fourier transforms test the corresponding wavelengths quantitatively and
+connect the model to a scattering-style observable. With
+$\rho(x)=\sum_n\delta(x-x_n)$,
+\begin{equation}
+ \rho_Q=\sum_n e^{-iQx_n},
+ \qquad S_x(Q)=\frac{|\rho_Q|^2}{N},
+ \qquad Q_k=\frac{2\pi k}{L}.
+ \label{eq:pi_particle_structure}
+\end{equation}
+For one deterministic configuration,
+$S_x(Q)=N^{-1}\sum_{n,m}e^{-iQ(x_n-x_m)}$: it is the Fourier intensity of
+the pair-density distribution, including its elastic ordering peaks.
+The sign of the Fourier exponent does not change this intensity. This is
+the direct connection to the two-periodicity density construction in
+Eqs.~(22)--(24) of the motivating manuscript.
+
+The topological field and soliton-center representation provide useful
+complementary views:
+\begin{align}
+ \rho_n^{\mathrm{top}}&=u_{n+1}-u_n,
+ &\sum_n\rho_n^{\mathrm{top}}&=j,
+ \label{eq:pi_topdensity}\\
+ S_{\mathrm{sol}}(Q)&=\frac1j
+ \left|\sum_{a=1}^{j}e^{-iQX_a}\right|^2.
+ \label{eq:pi_soliton_structure}
+\end{align}
+For positive monotone profiles, a half-integer crossing
+$u(c_a)=\ell_a+1/2$ defines an index-space center $c_a$ by piecewise-linear
+interpolation. The physical center is
+$X_a=c_a+\ell_a+1/2\pmod L$. The bond field lives on particle labels and
+uses label-space FFT wavevectors $2\pi k/N$; particle positions and physical
+centers use $2\pi k/L$. A center is a specified representation of a discrete
+core, so extremely weak features that depend on this interpolation are not
+new physical phases. The particle-coordinate direct sum is the reference.
+
+The FFT is a faster route to the same observable, not an additional physical
+assumption. Because particle coordinates are nonuniform, they are first
+deposited onto a uniform physical grid with a known assignment window.
+Increasing grid density and comparing with direct sums establishes Fourier
+convergence. FFT of the array $u_n$ alone would probe a displacement field in
+label space and would not, in general, equal $S_x(Q)$.
+
+Crystalline peaks establish order and soliton spacing. They do not determine
+whether that order is pinned. Both a sliding array and a locked array can
+have such peaks at zero temperature. Nor does a Bragg peak measure the
+critical correlation-length exponent $\nu$. At fixed winding the
+mean-subtracted topological density has zero $Q=0$ component by construction;
+that zero cannot be interpreted as a thermodynamic susceptibility.
+
+To find whether a particular mode appears in density scattering, linearize
+$\rho_Q$ around equilibrium:
+\begin{align}
+ \delta\rho_Q
+ &=-iQ\sum_n e^{-iQx_n^{(0)}}\eta_n+O(\eta^2),
+ \label{eq:pi_density_variation}\\
+ W_\alpha(Q)
+ &=\frac{Q^2}{N}
+ \left|\sum_n e^{-iQx_n^{(0)}}e_{\alpha n}\right|^2.
+ \label{eq:pi_visibility}
+\end{align}
+For a Bloch mode, compatible scattering vectors lie at $Q=G+q$, where $G$
+is a reciprocal vector of the repeated static cell. This separates the
+structural carrier from the slowly varying wave. At $Q=0$, number conservation
+forces $W_\alpha(0)=0$ even for a soft phason. Looking only at zero-angle
+density response would therefore miss the relevant motion. These quantities
+are linear harmonic visibility weights. A measured finite-linewidth dynamic
+structure factor additionally requires time correlations and an excitation
+or occupation prescription.
+
+\section{Static response, spectral pinning and actual depinning}
+\label{sec:pi_depinning}
+
+The Hessian and constrained equilibrium calculations answer a local
+restoring-force question. They do not automatically answer a finite-amplitude
+transport question. This distinction is central when interpreting a movie.
+
+A useful independent static check applies a small uniform force $f$ through
+$E_f=E-f\sum_nu_n$. At a resolved stable minimum,
+$H\boldsymbol\eta=f\boldsymbol1$. The mean response and its inverse are
+\begin{equation}
+ \chi_{\mathrm{mean}}
+ =\frac{\partial\overline u}{\partial f}
+ =\frac{\boldsymbol1^T H^{-1}\boldsymbol1}{N},
+ \qquad
+ \kappa_{\mathrm{mean}}=\chi_{\mathrm{mean}}^{-1}.
+ \label{eq:pi_compliance}
+\end{equation}
+Equivalently, minimizing the quadratic energy with
+$\boldsymbol1^T\boldsymbol\eta=N\,\delta\overline u$ gives
+\begin{equation}
+ \frac{\Delta E_{\min}}{N}
+ =\frac12\frac{N}{\boldsymbol1^TH^{-1}\boldsymbol1}
+ (\delta\overline u)^2.
+ \label{eq:pi_static_minimization}
+\end{equation}
+It is the curvature of a \emph{relaxed mean-displacement} response. It is not
+itself a mode frequency: the deformation is a combination of eigenvectors,
+and its inertia is not specified by a static minimization. Indeed,
+$\chi_{\mathrm{mean}}=N^{-1}\sum_\alpha
+|\boldsymbol1^T\boldsymbol e_\alpha|^2/\lambda_\alpha$ involves the
+full spectrum. Unresolved soft Hessians are not inverted in this study.
+
+The constrained mean-phase scans supply a related finite-displacement
+diagnostic. For the coprime rational cells, cyclic relabeling plus an integer
+substrate shift produces an exact mean-displacement symmetry period
+$T_m=1/N$. Consequently, the raw total corrugation can decrease as $1/N$
+even in a state with a finite local stiffness. Comparing
+$[E(m+tT_m)-E_{\min}]/(NT_m^2)$ removes this elementary shrinking-period
+effect. The lowest observed branch is still only a sampled envelope.
+These scans do not certify the minimum-energy migration path or a
+Peierls--Nabarro barrier.
+
+Three distinct observations should be named explicitly in a publication:
+\begin{enumerate}
+ \item \emph{Harmonic pinning}: a translation-like band has a resolved
+ positive $q=0$ gap. This measures local restoring curvature.
+ \item \emph{Finite-amplitude motion}: tracked soliton centers advance under
+ a specified initial velocity, pulse, or force. This demonstrates motion
+ under that protocol and energy scale.
+ \item \emph{Vanishing static depinning threshold}: the force required to
+ sustain or initiate translation tends to zero under specified relaxation,
+ size and precision limits. This requires a dedicated force/branch study.
+\end{enumerate}
+A pinned soliton can move if a kick supplies enough energy to cross a
+barrier. Conversely, a candidate sliding pattern can display little visible
+motion over a short observation time. Thus a movie of motion is not proof of
+zero threshold, and a movie of oscillation is not a gap measurement. Neither
+observation by itself measures an excitation lifetime.
+
+A harmonic reconstruction,
+$\boldsymbol\eta(\tau)=A\operatorname{Re}
+[\boldsymbol e_\alpha e^{-i\Omega_\alpha\tau}]$, illustrates an
+eigenvector. It must be labelled as a reconstruction. An actual trajectory
+must integrate the nonlinear equations, record its initial conditions and
+conservation error, and track the soliton centers. Different period or time
+scales should be stated explicitly when comparing a weakly and strongly
+pinned case. Slow oscillations plotted over an insufficient window can
+otherwise resemble steady sliding.
+
+\section{What the present findings mean}
+\label{sec:pi_conclusions}
+
+The strongest conclusion is that the already existing, ordered soliton
+pattern develops a resolved local restoring force as substrate coupling
+increases. The measured gaps belong to a subspace with almost all the
+translation-proxy weight. The effect therefore concerns the soliton pattern
+itself. It is not inferred solely from sharper static peaks or from particle
+motion at the bottom of substrate wells.
+
+The weak-coupling result is complementary. At $g=10^{-4}$ the small-$q$
+dispersion is resolved while the zero-$q$ curvature remains below measured
+sensitivity. This supports a weak-coupling sliding-phason candidate. It does
+not establish an exactly zero frequency for an infinite irrational chain.
+The numerical statement is ``unresolved within the measured scale'', not an
+exact zero obtained by clipping a small signed eigenvalue.
+
+For the largest approximant, representative results are
+\begin{center}
+\begin{tabular}{rll}
+\hline
+$g$ & Direct $q=0$ classification & $\Omega_0$ if resolved\\
+\hline
+$10^{-4}$ & unresolved; finite-$q$ dispersion resolved & ---\\
+$10^{-3}$ & unresolved & ---\\
+$0.0013335214$ & unresolved & ---\\
+$0.0017782794$ & positive, at the sensitivity floor & ---\\
+$0.0023713737$ & resolved positive & $7.03\times10^{-6}$\\
+$0.0031622777$ & resolved positive & $5.63\times10^{-5}$\\
+$10^{-2}$ & resolved positive & $1.80023\times10^{-2}$\\
+\hline
+\end{tabular}
+\end{center}
+All four approximants show the same gap-status pattern. Their agreement at
+strong coupling, far above sensitivity, is evidence that the pinning is not
+just the vanishingly small commensurability of one short rational cell.
+
+An independently useful structural observation comes from the lifted hull.
+Let $a_n=(nj\bmod N)/N$ and sample
+$h(a_n)=u_n-\lfloor nj/N\rfloor$, ordered by increasing $a_n$ with
+$h(a+1)=h(a)+1$. Its largest neighboring step decreases approximately as
+$1/N$ for the three weakest sampled couplings, as expected for a well-sampled
+continuous hull. At $g\geq0.0017782794$ it instead remains nearly fixed
+across the four denominators, consistent with a jump in the limiting hull.
+This offers a structural pinning signature before the extremely small
+spectral gap is cleanly resolved. The interval between these sampled
+behaviors is a candidate crossover region, not a certified thermodynamic
+$g_{\mathrm A}$.
+
+The resolution diagnostic retains signed eigenvalues and compares them with
+the eigenpair residual, floating-point scale and the observed change in
+Hessian diagonal under tighter equilibrium refinement. A positive value is
+reported as a gap only above this combined empirical scale. These are
+numerical sensitivity indicators, not statistical confidence intervals or
+rigorous bounds to the unknown exact equilibrium. Multiple starts likewise
+do not prove global minimization. A final thermodynamic threshold requires
+additional precision and denominator/branch control.
+
+\subsection{How this bears on the smectic-A phason claim}
+
+The motivating manuscript treats a continuum soliton array and introduces a
+phase elasticity. Continuous translation of that continuum solution supplies
+the reason to expect a soft phason. Our discrete realization reproduces a
+collective branch consistent with that interpretation at weak coupling,
+while showing that stronger discreteness-induced locking can gap the same
+kind of motion. This qualifies the range of a universal ``incommensurate
+means gapless'' statement: spatial incommensurability alone is insufficient
+in a discrete FK chain. It does not negate the continuum phason mechanism.
+The continuum limit, fixed-density irrational limit and physical mapping to
+smectic-A parameters need to be stated separately in any manuscript.
+
+The publication argument should therefore link a short sequence of physical
+questions: identify discommensurations in real space; verify their ordering
+through physical density peaks; identify their translation subspace; measure
+its low-$q$ restoring spectrum; and compare its coupling and denominator
+dependence with independent static and structural diagnostics. A movie then
+shows what these variables do, while its quantitative trajectory diagnostics
+state what kind of mobility was actually tested.
+
+The current result does not determine the lifetime, a thermal melting scale,
+the mismatch-driven transition order, or its critical exponents. Those are
+separate measurements. The quantitative achievements here are structural
+order, a weak-coupling propagating soft branch within resolution, and
+coupling-dependent pinning of the translation-like collective band.

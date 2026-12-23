@@ -1,0 +1,1 @@
+Final reusable physics/visual source. Use --project reference_project for the motion/static scripts. The complete new project data and a matching source copy are under ../04_Data; run the report builder there to resolve the local figure paths. Original Stage04 data remain in the earlier supplement. Official CTAN package/font sources and licenses are retained under texmf.

@@ -1,0 +1,265 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=21mm]{geometry}
+\usepackage{amsmath,amssymb,mathrsfs}
+\usepackage{graphicx,array,longtable,lscape,url}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{pdftitle={Phason physics interpretation and visual validation},pdfauthor={FK-chain research documentation}}
+\pdfmapfile{+rsfs.map}
+\graphicspath{{runs/interpretation_visuals/static/}{runs/interpretation_visuals/motion/}}
+\setlength{\parskip}{5pt}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}
+\newcommand{\widefigure}[4]{%
+ \clearpage\pdfpageattr{/Rotate 90}%
+ \begin{landscape}
+ \subsection*{#1}
+ \begin{center}\includegraphics[width=.96\linewidth,height=.69\textwidth,keepaspectratio]{#2}\end{center}
+ {\small #3\par}
+ {\small\textbf{Why this measurement matters.} #4\par}
+ \end{landscape}\clearpage\pdfpageattr{/Rotate 0}}
+\title{What the phason calculations measure:\\Physics interpretation and visual validation}
+\author{Classical FK-chain numerical experiment}
+\date{26 October 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+This companion explains the physical reasoning behind the equilibrium,
+Hessian, Bloch-wavevector and structure-factor calculations, and adds actual
+nonlinear time integration to make the distinction between collective
+translation and pinning visible. It connects every diagnostic to a physical
+question and states the limits of each inference. The numerical model is the
+existing zero-temperature, equal-mass FK chain. The newly integrated motion
+compares matched initial soliton-core speeds at three couplings. At weak
+coupling the cores travel about twelve substrate periods; at strong coupling
+the same speed produces bounded oscillations. Smaller kicks recover the
+frequency predicted from the equilibrium Hessian. An intermediate state runs
+under a finite kick despite a small positive harmonic gap, demonstrating the
+need to distinguish local curvature, finite-energy motion and a depinning
+threshold. Original Stage~04 data and reports remain preserved separately.
+\end{abstract}
+
+\section*{The reasoning in one page}
+The guiding question is whether a spatially ordered soliton pattern can
+translate relative to the substrate with an arbitrarily small restoring
+force. The calculation follows a connected chain of reasoning:
+\begin{enumerate}
+\item Locate a stationary configuration so that an expansion about equilibrium
+has physical meaning. A small force residual establishes stationarity;
+stability requires the next step.
+\item Compute the Hessian to determine the energetic cost and characteristic
+frequencies of small displacements. Stable spring and substrate contributions
+must be considered together.
+\item Introduce a Bloch phase to ask how those frequencies depend on the
+wavelength of a collective disturbance. A frequency at one boundary phase is
+insufficient to establish a dispersion relation.
+\item Examine the soft eigenvectors and their projection onto a soliton
+translation direction. A low frequency alone does not identify which
+physical object moves. Near degeneracy requires comparison of the complete
+relevant subspace.
+\item Measure physical-density Fourier intensities to identify spatial order
+and the scattering visibility of a mode. Sharp static peaks do not decide
+whether that ordered configuration can slide.
+\item Integrate the full nonlinear equations after a controlled initial kick.
+This reveals motion directly and checks whether the Hessian frequency is
+recovered as the excitation amplitude decreases.
+\end{enumerate}
+This sequence supplies complementary evidence rather than six independent
+definitions of a phason. The goal is a defensible interpretation of the
+mechanical model and its relation to the motivating smectic-A proposal.
+
+\tableofcontents
+\clearpage
+\input{PHYSICS_INTERPRETATION.tex}
+\input{MOTION_INTERPRETATION.tex}
+
+\section{How the requested pictures map to measured quantities}
+The three supplied example images depict a periodic trapping landscape,
+particles, and vertical layer markers. We reproduce that language using
+computed coordinates, with an explicit mapping:
+\begin{align}
+ x_n(\tau)&=n+u_n(\tau),\\
+ y_n^{\rm display}(\tau)&=\frac{U(x_n)}{g}
+       =1-\cos\!\left[2\pi x_n(\tau)\right].
+ \label{eq:display_potential}
+\end{align}
+The horizontal particle positions are numerical output. The vertical
+coordinate is a normalized potential-energy ordinate, not a second spatial
+coordinate. Red bars project the same particle/layer positions above the
+potential. Their height and orientation are graphical choices, not simulated
+director orientations. The one-dimensional scalar FK model does not supply a
+three-dimensional smectic director texture.
+
+Normalizing by $g$ keeps the potential visible at weak coupling, but it means
+that equal green heights in two panels do not imply equal physical energies.
+All figures state $g$. Subtracting an integer horizontal origin preserves the
+substrate registry. There is no displacement magnification in the motion
+movie. The weak and strong windows have different labelled widths, and their
+time traces have different labelled vertical ranges.
+
+For a monotone positive discommensuration, a half-level crossing defines an
+index core position $c_a$ by $u(c_a,\tau)=\ell_a+1/2$. Linear interpolation
+within the crossing bond gives
+\begin{equation}
+ c_a=i+\frac{\ell_a+1/2-u_i}{u_{i+1}-u_i},
+ \qquad X_a=c_a+\ell_a+\frac12.
+ \label{eq:display_center}
+\end{equation}
+Tracking the same half-level identity therefore gives
+$\Delta X_a=\Delta c_a$ in substrate-period units. The scripts match cores
+across the periodic seam, and the independent audit checks the crossing
+coordinates against the raw time frames. A center defined this way is a
+declared representation of a discrete core; no off-lattice molecular center
+has been separately observed.
+
+\subsection{What ``gap vanishing and depinning'' would mean}
+The spectral target is the irrational, infinite-system limit along a specified
+approximant sequence,
+\begin{equation}
+ \Omega_{\rm gap}(g)=\lim_{k\to\infty}
+ \Omega_0(N_k,j_k;g),\qquad j_k/N_k\to s_\infty.
+ \label{eq:gap_limit_target}
+\end{equation}
+Our finite data show gap softening into the measured resolution range and a
+resolved positive gap at stronger coupling. In the gap plot, open downward
+markers display resolution scales; placing them at zero would misrepresent
+the measurement. The new movies show actual translation or oscillation after
+a specified finite kick at fixed $g$. They do not change $g$ during a run and
+do not fabricate a trajectory by moving an equilibrium drawing.
+
+A force-controlled depinning study would add a specified drive and, if a
+stationary dissipative response is sought, a specified damping convention,
+for example
+\begin{equation}
+ \ddot u_n+\gamma\dot u_n=-\frac{\partial E}{\partial u_n}+f,
+ \qquad
+ v_{\rm dc}(f)=\lim_{T\to\infty}
+ \frac{\overline X_c(T)-\overline X_c(0)}{T}.
+ \label{eq:prospective_drive}
+\end{equation}
+A threshold could then be operationally defined from the onset of a resolved
+$v_{\rm dc}$ for a stated preparation, observation time, size and force
+protocol. Equation~\eqref{eq:prospective_drive} describes a prospective
+measurement; the present movies have $f=\gamma=0$. Their initial velocity is
+a finite-energy impulse. They demonstrate directly how the pattern responds
+to that impulse. The intermediate-coupling result shows why a positive local
+gap cannot be equated with immobility after every finite kick.
+
+\section{Visual evidence and how to read it}
+The following six figures are generated from archived equilibrium data and
+the new C trajectories. Vector PDF/SVG files and PNG exports accompany this
+document. Each figure has a specific role in the argument. An MP4 and GIF
+show the actual weak/strong trajectories, with a source-frame map and display
+metadata.
+
+\widefigure{Figure 1: commensurability and signed discommensurations}
+ {01_registry_controls.pdf}
+ {Actual archived $N=128$, $g=0.01$ configurations with $j=0,+1,-1$.
+ Positive winding dilates the chain into $N+1$ wells; negative winding places
+ $N$ particles in $N-1$ wells. The green ordinate is normalized $U/g$ and red
+ markers show the same computed horizontal positions.}
+ {A soliton is a localized change of registry, not an extra particle painted
+ onto the curve. Particles away from a core approach well bottoms; core
+ particles balance elastic and substrate forces and can remain off minima.
+ An elevated black point alone says nothing conclusive about stability.}
+
+\widefigure{Figure 2: which collective displacement is being tested?}
+ {02_equilibrium_collective_geometry.pdf}
+ {Saved $N=643$, $j=5$ weak- and strong-coupling profiles, registry zooms and
+ translation-character comparisons. The low five-mode subspace captures the
+ collective translation proxy even when one selected eigenvector does not.}
+ {The overlap establishes physical mode character. A change in one vector
+ within an almost degenerate band can be a basis rotation; the subspace
+ projection retains meaning. The finite-difference tangent is an approximate
+ translation direction, not an assumed exact zero mode.}
+
+\widefigure{Figure 3: how the spectral evidence changes with coupling}
+ {03_gap_softening.pdf}
+ {Zero-phase gap measurements and resolution markers, Bloch dispersion and
+ translation overlaps from the original Stage~04 data. A finite-wavevector
+ branch is resolved at $g=10^{-4}$; sufficiently narrow bands at other
+ couplings remain unresolved.}
+ {The gap asks about local locking, while the variation with Bloch wavevector
+ asks about propagation. Unresolved points are not measured zeroes, and
+ identifying a precise thermodynamic Aubry coupling requires more than
+ locating a numerical detection crossover.}
+
+\widefigure{Figure 4: actual nonlinear core motion and density evolution}
+ {04_recorded_collective_motion.pdf}
+ {Matched initial core speed $V_c=0.003$, $N=643$, $j=5$, duration
+ $\tau=4000$. Weak coupling gives approximately twelve substrate periods of
+ collective translation; strong coupling gives oscillations of maximum
+ amplitude about $0.1773$. White curves locate a selected core in the
+ topological-density space--time plots.}
+ {This is the direct visual test missing from a purely spectral report. The
+ motion comes from full nonlinear integration, not harmonic reconstruction.
+ Individual particles execute smaller, spatially distributed displacements
+ as a soliton passes. The tracked core makes that collective motion visible.}
+
+\widefigure{Figure 5: particles and layer markers at recorded times}
+ {05_recorded_registry_snapshots.pdf}
+ {Three actual frames from the weak and strong trajectories. The middle time
+ is selected near the first strong-coupling displacement maximum; the other
+ frames are the initial state and $\tau=4000$. The blue dashed line tracks
+ one soliton core.}
+ {These panels connect the density and eigenvector language to the requested
+ substrate-and-layer picture. The horizontal coordinate and core shift are
+ measured quantities. The normalized ordinate and red-marker height are
+ documented display transformations.}
+
+\widefigure{Figure 6: amplitude and integration controls}
+ {06_amplitude_and_timestep_validation.pdf}
+ {Strong-coupling frequency approaches the Hessian value as the kick is
+ reduced. Excitation-energy conservation and halved-time-step trajectories
+ test integration accuracy. The intermediate coupling has a small positive
+ harmonic gap yet travels under the specified finite kick.}
+ {Amplitude dependence distinguishes a nonlinear frequency shift from an
+ incorrect harmonic prediction. Time-step dependence tests the integrator;
+ it is a different issue from physical nonlinearity. Running after a finite
+ impulse establishes neither an exactly zero gap nor a zero dc threshold.}
+
+\section{Numerical credibility and data management}
+The motion uses the existing C force law and velocity-Verlet solver without
+modifying the original FK core. It retains the Fields/Lattice1d framework.
+All fourteen trajectories, input velocities, raw binary records, portable
+NPZ arrays, CSV summaries, solver metadata, source copies and hashes are
+retained. The base step is $\Delta\tau=0.1$; a halved step checks all three
+base coupling cases. Saved frames are separated by $5$ reduced time units.
+Half-kick and zero-kick controls are included at all three couplings, and
+quarter- and eighth-kick controls at strong coupling establish the approach
+to the small-amplitude prediction.
+
+The final motion inventory has 50 numerical checks. A separate
+implementation, importing no production numerical functions, passes 547
+checks on the saved data: raw-versus-portable equality, physical energies and
+forces, center locations, initial speeds, a direct Verlet restart, step
+comparison, frequency extraction, projection weights and preservation of the
+original Stage~04 records. Fourteen dedicated software tests cover the motion
+and registry geometry. These are overlapping numerical verification
+inventories, not hundreds of independent physical experiments.
+
+A metadata-only projection-weight error was found during development: a
+NumPy real view was normalized before its original projection norm was
+reported. The code now copies that view, and a regression covers the
+normalization. Every saved kick shape is bit-for-bit unchanged, so the raw
+trajectories were unaffected. The previous metadata and the correction record
+are preserved. This matters because a normalized subspace weight must lie
+between zero and one; a failed bound should be investigated rather than
+accepted as a physical effect.
+
+A fresh one-command fourteen-case replay passes 300 reproduction comparisons.
+All 56 initial/raw files are byte-identical, and the physical coordinate,
+velocity, core and energy arrays agree exactly. Eight auxiliary linear-phase
+projection arrays differ by less than $8.9\times10^{-15}$ because copying
+the real view changes the BLAS summation layout. The strict comparison and
+the identified roundoff sensitivity are both preserved; no original raw
+trajectory was replaced.
+
+The original Stage~04 report and sealed run are retained. This supplement
+contains a separate final source snapshot, reference-image hashes, a complete
+provenance manifest and installation records. Detailed commands are in
+\texttt{PHASON\_INTERPRETATION\_START\_HERE.md}. The remaining lifetime,
+finite-temperature and critical-window scaling projects remain paused.
+
+\input{PHYSICS_REFERENCES.tex}
+\end{document}

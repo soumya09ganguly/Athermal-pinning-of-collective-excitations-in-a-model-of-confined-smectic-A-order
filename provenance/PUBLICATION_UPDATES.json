@@ -1,0 +1,28 @@
+{
+  "base_github_commit": "25bb9f1327f79e436ea0c52ffba3b3904053881d",
+  "input_manifest_after_sha256": "c12e910e1408227645f2a6d417431068dc35cc83e0a1259f147af4c1cb59d7b6",
+  "input_manifest_before_sha256": "485176291970b9e3e8a4c83efb9f02e5cf7b26a7897a372a073796b6b3953414",
+  "pdf_contents_changed": false,
+  "reason": "Use journal-neutral reader PDF filenames to accommodate a later accepted main manuscript while preserving the supplementary contents.",
+  "renamed_files": [
+    {
+      "archive_path": "Write-Up/EPL-Template/preview/EPL_Main.pdf",
+      "bytes": 369716,
+      "current_path": "paper/Main_Article.pdf",
+      "previous_path": "paper/EPL_Main.pdf",
+      "sha256": "5eb8c5333287e99a9668bcfbaee715907492fc52b88d363daa1d97653327efeb"
+    },
+    {
+      "archive_path": "Write-Up/EPL-Template/preview/EPL_Supplementary.pdf",
+      "bytes": 402273,
+      "current_path": "paper/Supplementary.pdf",
+      "previous_path": "paper/EPL_Supplementary.pdf",
+      "sha256": "ed95bfb193ce8a6953ce67f42735c4f908bf50ffe7c12482b7681bb95ed88578"
+    }
+  ],
+  "schema_version": 1,
+  "scientific_kernels_or_input_bytes_changed": false,
+  "source_manifest_sha256": "982114bdd330cb565a6c460fd6a0d1a60be7bcc698bcc0f09ecfa6bad77aff62",
+  "updated_utc": "2026-12-23T05:46:42.809264+00:00",
+  "validation_note": "This update changes publication filenames and descriptive metadata only. Prior numerical validation remains historical evidence; package checks and CI verify the revised publication selection."
+}

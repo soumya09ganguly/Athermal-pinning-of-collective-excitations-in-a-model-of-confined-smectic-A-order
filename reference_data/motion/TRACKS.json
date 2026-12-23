@@ -1,0 +1,96 @@
+{
+  "cases": [
+    "N643_jp5_g0d0001_base",
+    "N643_jp5_g0d0001_half_dt",
+    "N643_jp5_g0d0001_half_kick",
+    "N643_jp5_g0d0001_zero_kick",
+    "N643_jp5_g0d00237137370566_base",
+    "N643_jp5_g0d00237137370566_half_dt",
+    "N643_jp5_g0d00237137370566_half_kick",
+    "N643_jp5_g0d00237137370566_zero_kick",
+    "N643_jp5_g0d01_base",
+    "N643_jp5_g0d01_half_dt",
+    "N643_jp5_g0d01_half_kick",
+    "N643_jp5_g0d01_zero_kick",
+    "N643_jp5_g0d01_quarter_kick",
+    "N643_jp5_g0d01_eighth_kick"
+  ],
+  "snapshot_indices": [
+    0,
+    400,
+    800
+  ],
+  "sources": [
+    {
+      "case": "N643_jp5_g0d0001_base",
+      "source_path": "trajectories/N643_jp5_g0d0001_base.npz",
+      "source_sha256": "580659f57936305e1f1142eb06175a86d452041a20caaf1dfdef98a993ba83ac"
+    },
+    {
+      "case": "N643_jp5_g0d0001_half_dt",
+      "source_path": "trajectories/N643_jp5_g0d0001_half_dt.npz",
+      "source_sha256": "30f38871d2b6acd8f1685aeb64195561a855bb5aa689715457d6b8a02e063cb1"
+    },
+    {
+      "case": "N643_jp5_g0d0001_half_kick",
+      "source_path": "trajectories/N643_jp5_g0d0001_half_kick.npz",
+      "source_sha256": "0009e170d1369c2abb9bbed981db2b0738f91c161e283c9246ff2d2dcafe6874"
+    },
+    {
+      "case": "N643_jp5_g0d0001_zero_kick",
+      "source_path": "trajectories/N643_jp5_g0d0001_zero_kick.npz",
+      "source_sha256": "33cce4a6be5c18ee2dcbcbab12ab4972fa9aa1e6c8663f51468a03c1fcd13a65"
+    },
+    {
+      "case": "N643_jp5_g0d00237137370566_base",
+      "source_path": "trajectories/N643_jp5_g0d00237137370566_base.npz",
+      "source_sha256": "55781c855c3068f8469e540e5c993b4847c97d07a60408106e17ddbdd4a1a99e"
+    },
+    {
+      "case": "N643_jp5_g0d00237137370566_half_dt",
+      "source_path": "trajectories/N643_jp5_g0d00237137370566_half_dt.npz",
+      "source_sha256": "122dd99a3acc3359a5cf104f464cb646800bf12112a98d9c505118991eac3497"
+    },
+    {
+      "case": "N643_jp5_g0d00237137370566_half_kick",
+      "source_path": "trajectories/N643_jp5_g0d00237137370566_half_kick.npz",
+      "source_sha256": "b5d78ecaea4eff937c2e9a4a3832f85af7921d3aaa9f2e57d4493c4e6f2c296a"
+    },
+    {
+      "case": "N643_jp5_g0d00237137370566_zero_kick",
+      "source_path": "trajectories/N643_jp5_g0d00237137370566_zero_kick.npz",
+      "source_sha256": "bad0e55bd8043c308888a8a569f02388324e180b66c1ffe1d55da510835f2eb7"
+    },
+    {
+      "case": "N643_jp5_g0d01_base",
+      "source_path": "trajectories/N643_jp5_g0d01_base.npz",
+      "source_sha256": "7982a81c1dc8e26dd5eb9a6081cd39700c0e4cebdbf829d92dc4873a8f08f8f1"
+    },
+    {
+      "case": "N643_jp5_g0d01_half_dt",
+      "source_path": "trajectories/N643_jp5_g0d01_half_dt.npz",
+      "source_sha256": "93b5a687733049db1240c9feb7527ecc6d359f9f70546a3da4179207d516cfab"
+    },
+    {
+      "case": "N643_jp5_g0d01_half_kick",
+      "source_path": "trajectories/N643_jp5_g0d01_half_kick.npz",
+      "source_sha256": "12884e41483f003ac7b92e41444e052fd5e6b57ffe64c56a2f6ac2be2f67c322"
+    },
+    {
+      "case": "N643_jp5_g0d01_zero_kick",
+      "source_path": "trajectories/N643_jp5_g0d01_zero_kick.npz",
+      "source_sha256": "4274b96a1f3235d1155e0485f79add478d3697dd1991f6fa0bd3b3424532f1ec"
+    },
+    {
+      "case": "N643_jp5_g0d01_quarter_kick",
+      "source_path": "trajectories/N643_jp5_g0d01_quarter_kick.npz",
+      "source_sha256": "798d7f64f49359125296988072f4b00573da89d72765f90ffbab513c269d1d4f"
+    },
+    {
+      "case": "N643_jp5_g0d01_eighth_kick",
+      "source_path": "trajectories/N643_jp5_g0d01_eighth_kick.npz",
+      "source_sha256": "23b5831aede23829c3c09e090c426232ae9a5bd137b76f5576b1aaadcc529050"
+    }
+  ],
+  "scope": "All saved core tracks plus three actual-state snapshots per original trajectory; compact verification reference, not a full-state archive."
+}

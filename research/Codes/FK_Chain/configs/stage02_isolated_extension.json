@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "stage": "02-isolated-image-extension",
+  "sizes": [
+    1024
+  ],
+  "g_values": [
+    0.0001
+  ],
+  "charges": [
+    1,
+    2
+  ],
+  "negative_audits": [],
+  "cold_starts": 6,
+  "extra_random_starts": 2,
+  "random_seed": 20261017,
+  "solver": {
+    "force_tolerance": 1e-10,
+    "max_iterations": 20000,
+    "history": 12
+  },
+  "refinement_tolerances": [
+    1e-11,
+    1e-12
+  ],
+  "saddle_escape": true,
+  "continuation": false,
+  "run_controls": false,
+  "notes": "Selected larger-cell extension for the broadest cores; dense independent eigenanalysis at N1024, fixed j=1,2."
+}
