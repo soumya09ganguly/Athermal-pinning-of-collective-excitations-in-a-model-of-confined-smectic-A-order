@@ -1,0 +1,15 @@
+# Project-local runtime paths; automatic on Overleaf.
+use Cwd qw(getcwd);
+$pdf_mode = 1;
+my $support = getcwd() . '/tex_support';
+my $separator = ($^O eq 'MSWin32') ? ';' : ':';
+sub append_defaults {
+    my ($key, $value) = @_;
+    $ENV{$key} = $value . $separator . ($ENV{$key} // '');
+}
+append_defaults('TEXMFDBS', $support);
+append_defaults('TEXINPUTS', '.'.$separator.'!!'.$support.'/tex/latex//'.$separator.'!!'.$support.'/tex/generic//');
+append_defaults('TFMFONTS', $support.'/fonts/tfm//');
+append_defaults('T1FONTS', $support.'/fonts/type1//');
+append_defaults('TEXFONTMAPS', $support.'/fonts/map//');
+1;

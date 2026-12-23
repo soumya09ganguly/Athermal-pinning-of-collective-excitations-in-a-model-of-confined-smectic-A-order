@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "stage": "02-equilibrium-pilot",
+  "sizes": [
+    128,
+    256
+  ],
+  "g_values": [
+    0.001
+  ],
+  "charges": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "negative_audits": [
+    -1,
+    -2
+  ],
+  "cold_starts": 8,
+  "extra_random_starts": 2,
+  "random_seed": 20261017,
+  "solver": {
+    "force_tolerance": 1e-10,
+    "max_iterations": 20000,
+    "history": 12
+  },
+  "refinement_tolerances": [
+    1e-11,
+    1e-12
+  ],
+  "saddle_escape": true,
+  "continuation": true,
+  "run_controls": true,
+  "notes": "Pilot plus negative symmetry audits and exact/saddle controls; all coordinates free."
+}

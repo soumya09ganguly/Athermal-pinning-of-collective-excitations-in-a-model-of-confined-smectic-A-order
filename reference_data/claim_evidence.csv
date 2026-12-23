@@ -1,0 +1,12 @@
+claim,reported_value,source,selector,qualification
+inventory,28 states; 4 cells; 7 couplings,static results.json,"states[*].N,j,g",Fixed density; not critical-window scaling
+attempts,324 retained; 296 converged; 28 iteration_limit,equilibria.json,attempts[*].raw,Best-found minima; failed attempts retained
+structure,Sx(2pi)/N: 0.25944 to 0.90508,fig02_particle_structure_factor.csv,"g=0.0001,0.01; Q=2pi",Point-marker intensity; not calibrated diffraction
+gap,strong gap about 0.0180023,fig03_gap_resolution.csv,g=0.01; all four N,Local finite-approximant pinning
+weak_gap,unresolved at first four g,fig03_gap_resolution.csv,gap_status,Not proven exact zero
+dispersion,c=0.28262 to 0.28294,fig03_weak_dispersion.csv,c_fitted; 0<theta<=1,Free fitted intercept not direct zero-phase result
+overlap,0.99999984 weak; 0.99831568 strong,fig04_overlap_vs_g.csv,N643 theta0; band_overlap,Whole-band geometric translation proxy
+motion,weak mean travel12.000119; strong max excursion0.177243,motion_results.json,"base cases; g=0.0001,0.01","Matched initial core speed, not energy"
+frequency,intercept0.01800338; Hessian0.01800229,fig05_amplitude_frequency.csv,three smallest V; fit Omega vs V^2,0.00604 percent; fixed-cell amplitude limit
+controls,drift<8.1e-7; half-step cores<6.2e-7b,motion_results.json,nonzero-kick cases; timestep checks,Saved-array and archived convergence evidence
+reproduction,strict292/300; numerical300/300,reproduction_validation.json,summary/strict_comparison,146 exact arrays;8 auxiliary arrays within roundoff

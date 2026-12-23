@@ -1,0 +1,19 @@
+*.py text eol=lf
+*.c text eol=lf
+*.h text eol=lf
+*.sh text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+*.tex text eol=lf
+*.bib text eol=lf
+*.pdf binary
+*.png binary
+*.mp4 binary
+*.npz binary
+# Preserve original source/input bytes, including historical CRLF line endings.
+research/** -text
+experiments/** -text
+reference_data/** -text
+paper/** -text
+provenance/relocation/** -text

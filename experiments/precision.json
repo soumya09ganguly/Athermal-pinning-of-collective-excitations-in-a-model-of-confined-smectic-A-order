@@ -1,0 +1,57 @@
+{
+  "specifications": [
+    {
+      "g": 0.0001,
+      "periods": [
+        128,
+        256,
+        512,
+        1024
+      ],
+      "reference_N": 2048,
+      "dps": 100,
+      "repeat_sizes": [
+        512,
+        1024,
+        2048
+      ]
+    },
+    {
+      "g": 0.001,
+      "periods": [
+        32,
+        64,
+        128,
+        256,
+        512
+      ],
+      "reference_N": 1024,
+      "dps": 120,
+      "repeat_sizes": [
+        512,
+        1024,
+        2048
+      ]
+    },
+    {
+      "g": 0.01,
+      "periods": [
+        16,
+        32,
+        64,
+        128,
+        256,
+        512
+      ],
+      "reference_N": 1024,
+      "dps": 180,
+      "repeat_sizes": [
+        512,
+        1024,
+        2048
+      ]
+    }
+  ],
+  "stability_backend": "sparse_cpu",
+  "production_library_replaced": false
+}

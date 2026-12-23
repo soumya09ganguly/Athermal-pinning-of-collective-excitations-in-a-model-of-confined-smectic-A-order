@@ -1,0 +1,24 @@
+﻿{
+    "SourceVerification":  "source-verification-pass.json",
+    "Stage":  "D:\\Rama\\SKG-Current-Projects\\.Smectic-A-Soliton.incoming-20261120",
+    "Directories":  13200,
+    "InventoryAdjustment":  "Only the empty .tmp.driveupload directory disappeared when Google Drive sync was disabled; original inventory retained in source-manifest-before-drive-stop.json",
+    "Files":  122845,
+    "Protected":  [
+                      "A:\\Zwanzig-Damping",
+                      "A:\\Research-Workspaces\\zwanzig-damping"
+                  ],
+    "Utc":  "2026-11-21T04:39:24.7103927Z",
+    "RobocopyExitCode":  "PASS: original copy phase accepted exit code below 8",
+    "Source":  "A:\\Smectic-A-Soliton",
+    "DestinationVerification":  "destination-verification-pass.json",
+    "Status":  "PASS_VERIFIED_RELOCATION",
+    "Bytes":  8765307563,
+    "Links":  0,
+    "Destination":  "D:\\Rama\\SKG-Current-Projects\\Smectic-A-Soliton",
+    "FreeABytesAfter":  85418254336,
+    "FreeDBytesAfter":  171380903936,
+    "OriginalPathLinkType":  "Junction",
+    "Verification":  "SHA256 all regular files; exact entry inventory; source hash and timestamp recheck; destination checkpoint metadata revalidated on 2026-11-21",
+    "CleanupNote":  "Only verified retired source directories had ReadOnly flags cleared for removal; destination unchanged"
+}

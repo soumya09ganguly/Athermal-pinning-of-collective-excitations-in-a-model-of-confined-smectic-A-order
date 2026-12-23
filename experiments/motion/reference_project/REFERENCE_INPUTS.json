@@ -1,0 +1,77 @@
+[
+  {
+    "path": "include/fk.h",
+    "source": "/mnt/c/Smectic-A-Soliton/Codes/FK_Chain/include/fk.h",
+    "sha256": "047212037c03344312175d2896bdc05bc0ae35097709cb25224e7e7c96951b81"
+  },
+  {
+    "path": "runs/stage02_equilibrium/attempts/N128_jm1_g0d01__003_uniform/final.csv",
+    "source": "/mnt/c/Smectic-A-Soliton/Codes/FK_Chain/runs/stage02_equilibrium/attempts/N128_jm1_g0d01__003_uniform/final.csv",
+    "sha256": "b9b054cb5e597966bc617c08b44990d168331233a3c3403c74dd1553602f8b45"
+  },
+  {
+    "path": "runs/stage02_equilibrium/attempts/N128_jp0_g0d01__000_uniform/final.csv",
+    "source": "/mnt/c/Smectic-A-Soliton/Codes/FK_Chain/runs/stage02_equilibrium/attempts/N128_jp0_g0d01__000_uniform/final.csv",
+    "sha256": "b3a990615baa142f65dd17afeab3948cc02d20848d878cb2ea0ad739e75b65a3"
+  },
+  {
+    "path": "runs/stage02_equilibrium/attempts/N128_jp1_g0d01__003_uniform/final.csv",
+    "source": "/mnt/c/Smectic-A-Soliton/Codes/FK_Chain/runs/stage02_equilibrium/attempts/N128_jp1_g0d01__003_uniform/final.csv",
+    "sha256": "cd5b9084108916a72e52c1e572ba2e3d19cf6b141064ac8b04e4dcca597d1922"
+  },
+  {
+    "path": "runs/stage02_equilibrium/tables/best_found.csv",
+    "source": "/mnt/c/Smectic-A-Soliton/Codes/FK_Chain/runs/stage02_equilibrium/tables/best_found.csv",
+    "sha256": "534af98a0d2c1ee861d3ed0f8961725308634a80605fb472fa950de94e8a3903"
+  },
+  {
+    "path": "runs/stage04_phason_pinning/modes/N643_jp5_g0d0001_theta0.npz",
+    "source": "/mnt/c/Smectic-A-Soliton/Codes/FK_Chain/runs/stage04_phason_pinning/modes/N643_jp5_g0d0001_theta0.npz",
+    "sha256": "6d64f58e95a4a7efdb3fdb005762e89433253034bc7f28357eb89bae71f5e268"
+  },
+  {
+    "path": "runs/stage04_phason_pinning/modes/N643_jp5_g0d00237137370566_theta0.npz",
+    "source": "/mnt/c/Smectic-A-Soliton/Codes/FK_Chain/runs/stage04_phason_pinning/modes/N643_jp5_g0d00237137370566_theta0.npz",
+    "sha256": "1486ab97a1eac68bd33079f7db21845e5753f3dce884aff96e36152c4502a352"
+  },
+  {
+    "path": "runs/stage04_phason_pinning/modes/N643_jp5_g0d01_theta0.npz",
+    "source": "/mnt/c/Smectic-A-Soliton/Codes/FK_Chain/runs/stage04_phason_pinning/modes/N643_jp5_g0d01_theta0.npz",
+    "sha256": "31ee88912046c938352f11d10b57842a72cbe56c827ef7e06aa8f70539129df1"
+  },
+  {
+    "path": "runs/stage04_phason_pinning/provenance.json",
+    "source": "/mnt/c/Smectic-A-Soliton/Codes/FK_Chain/runs/stage04_phason_pinning/provenance.json",
+    "sha256": "443d0eb68a243f4331c3c16ec3497e818f67b756a84d3f0f56543fdbf55d6b65"
+  },
+  {
+    "path": "runs/stage04_phason_pinning/results.json",
+    "source": "/mnt/c/Smectic-A-Soliton/Codes/FK_Chain/runs/stage04_phason_pinning/results.json",
+    "sha256": "4d2b120a52ad86a8d3a73ac559f100ba4e5234b95a4d99370d0937c055522621"
+  },
+  {
+    "path": "runs/stage04_phason_pinning/states/N643_jp5_g0d0001.csv",
+    "source": "/mnt/c/Smectic-A-Soliton/Codes/FK_Chain/runs/stage04_phason_pinning/states/N643_jp5_g0d0001.csv",
+    "sha256": "388a8f2fd6d25707b36b3be91bab23f2cbaeb13deb3ae6b5ef39fbf042ffd1a8"
+  },
+  {
+    "path": "runs/stage04_phason_pinning/states/N643_jp5_g0d00237137370566.csv",
+    "source": "/mnt/c/Smectic-A-Soliton/Codes/FK_Chain/runs/stage04_phason_pinning/states/N643_jp5_g0d00237137370566.csv",
+    "sha256": "72cb89b3bbabb8542e81781cbb21cf0a9c1da972a4f12aa5382fea668626b76f"
+  },
+  {
+    "path": "runs/stage04_phason_pinning/states/N643_jp5_g0d01.csv",
+    "source": "/mnt/c/Smectic-A-Soliton/Codes/FK_Chain/runs/stage04_phason_pinning/states/N643_jp5_g0d01.csv",
+    "sha256": "12ef70773d4a29dfca4eddf59ab13bca660c5e7f2e725cbbb63fa57e7b422877"
+  },
+  {
+    "path": "src/dynamics.c",
+    "source": "/mnt/c/Smectic-A-Soliton/Codes/FK_Chain/src/dynamics.c",
+    "sha256": "2e6a6c90812bbfaf3633ba3353c1ab59f61b3da57560f28e1577834d5148cf50"
+  },
+  {
+    "path": "src/fk.c",
+    "source": "/mnt/c/Smectic-A-Soliton/Codes/FK_Chain/src/fk.c",
+    "sha256": "2f9fa6f0452be4468010f6cde291aefc47f9718fd88993366cf2a7141cddf5a8"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "stage": "01-foundation-and-validation",
+  "schema_version": 1,
+  "configuration_mode": "Fixed deterministic experiments in tests/validate.c; this manifest documents the settings, not a general simulation input parser.",
+  "units": {"length": "b", "energy": "K*b^2", "time": "sqrt(m/K)"},
+  "boundary": "u[n+N]=u[n]+(M-N); velocities and perturbations periodic",
+  "physics": "classical identical masses, nearest-neighbor harmonic springs, sinusoidal substrate",
+  "temperature": 0,
+  "integrators": ["synchronous full-system RK4", "velocity Verlet"],
+  "finite_differences": {"N": 11, "M": 13, "g": 0.013, "delta": 0.17, "central_difference_steps": [0.01, 0.001, 0.0001, 0.00001, 0.000001, 0.0000001, 0.00000001]},
+  "dispersion": {"N": 32, "M": 32, "g_values": [0, 0.001], "modes": "0 through N/2; cosine Rayleigh quotient and eigenmode residual"},
+  "rk4_convergence": {"N": 32, "M": 32, "mode": 7, "amplitude": 0.01, "substrate_g": 0, "final_time": 10, "timesteps": [0.2, 0.1, 0.05, 0.025, 0.0125]},
+  "pilots": {"N": 256, "g_values": [0.0001, 0.001, 0.01], "charges_at_g_0.001": [0, 1, -1, 2], "seeds": ["site", "bond", "uniform_perturbed"], "max_iterations": 20000, "lbfgs_history": 12, "max_force_target": 1e-10},
+  "dynamics": {"N": 64, "M": 64, "g": 0.001, "delta": 0, "mode": 4, "amplitude": 0.0001, "dt": 0.01, "final_time": 100, "sample_stride": 10},
+  "independent_hessian_stability": {"method": "NumPy eigvalsh of independently assembled dense cyclic Hessian", "negative_curvature_resolution": 1e-9, "classifications": ["unstable", "soft_unresolved", "positive_curvature"]},
+  "claims_in_scope": ["energy-force-Hessian consistency", "twisted boundaries", "RK4 order", "exact commensurate dispersion", "continuum single-soliton benchmark"],
+  "claims_pending": ["global equilibrium CI transition", "thermodynamic transition order", "incommensurate phason gap", "dynamic structure factor"]
+}

@@ -1,0 +1,2680 @@
+{
+  "schema": "fk-default-fourteen-case-reproduction-v1",
+  "created_utc": "2026-10-26T08:36:49.471321+00:00",
+  "original_run": "/mnt/c/Users/deepa/.codex/artifacts/phason_interpretation_2026-10-26/runs/stage04_motion_pilot",
+  "fresh_run": "/tmp/phason-motion-reproduction-20261026",
+  "command": [
+    "python",
+    "analysis/run_phase_motion.py",
+    "--out",
+    "/tmp/phason-motion-reproduction-20261026"
+  ],
+  "source_sha256": "a01648fd182acbfe407e24e8dd749ced0bc07d6215d83a3d19d1d0e1d5c0afa8",
+  "original_metadata_sha256": "fea9b741b5ab3ed0e46526cddf436f157f3aa3338f2189b12f101ba1cb4e21c1",
+  "reproduced_metadata_sha256": "7df1afc41008314e5fcb6ca9dd6537d3b504ad3ac59914e290ef1d677c4411fa",
+  "checks": [
+    {
+      "name": "default command produces all original fourteen cases",
+      "passed": true,
+      "bit_identical": true
+    },
+    {
+      "name": "fresh default campaign numerical checks all pass",
+      "passed": true,
+      "summary": {
+        "cases": 14,
+        "checks": 50,
+        "passed": 50,
+        "all_passed": true,
+        "wall_seconds": 15.339407641004073,
+        "quarter_kick_seconds": 1.7652524430013727,
+        "eighth_kick_seconds": 1.764436138997553
+      },
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_base: same complete array inventory",
+      "passed": true,
+      "arrays": [
+        "time",
+        "u",
+        "v",
+        "equilibrium_u",
+        "kick_shape",
+        "centers_index_unwrapped",
+        "center_displacement",
+        "mean_center_displacement",
+        "excitation_energy",
+        "kinetic_energy",
+        "linear_phase_coordinate"
+      ],
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_base: time bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_base: u bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_base: v bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_base: equilibrium_u bit identical",
+      "passed": true,
+      "shape": [
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_base: kick_shape bit identical",
+      "passed": true,
+      "shape": [
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_base: centers_index_unwrapped bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        5
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_base: center_displacement bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        5
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_base: mean_center_displacement bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_base: excitation_energy bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_base: kinetic_energy bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_base: linear_phase_coordinate roundoff-equivalent",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 8.881784197001252e-15,
+      "bit_identical": false,
+      "limit": 4.137669099781359e-14,
+      "original_stride_reduction_reproduces_exactly": true,
+      "explanation": "Corrected kick uses an independent contiguous real copy instead of a strided complex-real view. Values are identical; BLAS summation order for this auxiliary linear projection changes at roundoff."
+    },
+    {
+      "name": "N643_jp5_g0d0001_base: exact input bytes",
+      "passed": true,
+      "original_sha256": "fd2f3390748b94fe2b330698c92e92a0c2a64f46b3a7eb322236b493cd32ed3a",
+      "reproduced_sha256": "fd2f3390748b94fe2b330698c92e92a0c2a64f46b3a7eb322236b493cd32ed3a",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_base: exact raw trajectory.bin",
+      "passed": true,
+      "original_sha256": "c3d4eca82caa90b29256d010405205be61c88acbf78351495391e1ef1df7786e",
+      "reproduced_sha256": "c3d4eca82caa90b29256d010405205be61c88acbf78351495391e1ef1df7786e",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_base: exact raw diagnostics.csv",
+      "passed": true,
+      "original_sha256": "0e8ef266fd533c2b7fdf878a73aeba7ff721254fa8735048c5283a0a4b57a243",
+      "reproduced_sha256": "0e8ef266fd533c2b7fdf878a73aeba7ff721254fa8735048c5283a0a4b57a243",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_base: exact raw result.json",
+      "passed": true,
+      "original_sha256": "8d54f7ddf7ca8a4c33e8a0862150d2a04a25af378e30f2456316c6aec874fec5",
+      "reproduced_sha256": "8d54f7ddf7ca8a4c33e8a0862150d2a04a25af378e30f2456316c6aec874fec5",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_base: metadata initial_kinetic_energy",
+      "passed": true,
+      "original": 2.897335628390101e-07,
+      "reproduced": 2.897335628390101e-07,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_base: metadata center_final_displacement",
+      "passed": true,
+      "original": 12.000119308174998,
+      "reproduced": 12.000119308174998,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_base: metadata center_max_abs_displacement",
+      "passed": true,
+      "original": 12.000119348846567,
+      "reproduced": 12.000119348846567,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_base: metadata energy_excitation_max_relative_drift",
+      "passed": true,
+      "original": 2.8520829945296003e-11,
+      "reproduced": 2.8520829945296003e-11,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_base: metadata projected_tangent_weight",
+      "passed": true,
+      "original": 0.9999998418945591,
+      "reproduced": 0.9999998418945591,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_dt: same complete array inventory",
+      "passed": true,
+      "arrays": [
+        "time",
+        "u",
+        "v",
+        "equilibrium_u",
+        "kick_shape",
+        "centers_index_unwrapped",
+        "center_displacement",
+        "mean_center_displacement",
+        "excitation_energy",
+        "kinetic_energy",
+        "linear_phase_coordinate"
+      ],
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_dt: time bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_dt: u bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_dt: v bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_dt: equilibrium_u bit identical",
+      "passed": true,
+      "shape": [
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_dt: kick_shape bit identical",
+      "passed": true,
+      "shape": [
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_dt: centers_index_unwrapped bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        5
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_dt: center_displacement bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        5
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_dt: mean_center_displacement bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_dt: excitation_energy bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_dt: kinetic_energy bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_dt: linear_phase_coordinate roundoff-equivalent",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 8.881784197001252e-15,
+      "bit_identical": false,
+      "limit": 4.137669102484879e-14,
+      "original_stride_reduction_reproduces_exactly": true,
+      "explanation": "Corrected kick uses an independent contiguous real copy instead of a strided complex-real view. Values are identical; BLAS summation order for this auxiliary linear projection changes at roundoff."
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_dt: exact input bytes",
+      "passed": true,
+      "original_sha256": "fd2f3390748b94fe2b330698c92e92a0c2a64f46b3a7eb322236b493cd32ed3a",
+      "reproduced_sha256": "fd2f3390748b94fe2b330698c92e92a0c2a64f46b3a7eb322236b493cd32ed3a",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_dt: exact raw trajectory.bin",
+      "passed": true,
+      "original_sha256": "13288f3883236dfa84d35d3ed6a9772fb37b36a8dd76997a362d63bb61e30459",
+      "reproduced_sha256": "13288f3883236dfa84d35d3ed6a9772fb37b36a8dd76997a362d63bb61e30459",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_dt: exact raw diagnostics.csv",
+      "passed": true,
+      "original_sha256": "d4540ef2bbfe5f3260b783ca7c5e717d27f67b28b4d3430467adb0f0d817d94a",
+      "reproduced_sha256": "d4540ef2bbfe5f3260b783ca7c5e717d27f67b28b4d3430467adb0f0d817d94a",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_dt: exact raw result.json",
+      "passed": true,
+      "original_sha256": "4b96391742257aed8bf7f5b79b9da78dcdd4c6d53a0c60489fc3f9359353864f",
+      "reproduced_sha256": "4b96391742257aed8bf7f5b79b9da78dcdd4c6d53a0c60489fc3f9359353864f",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_dt: metadata initial_kinetic_energy",
+      "passed": true,
+      "original": 2.897335628390101e-07,
+      "reproduced": 2.897335628390101e-07,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_dt: metadata center_final_displacement",
+      "passed": true,
+      "original": 12.000119294712864,
+      "reproduced": 12.000119294712864,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_dt: metadata center_max_abs_displacement",
+      "passed": true,
+      "original": 12.000119335368765,
+      "reproduced": 12.000119335368765,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_dt: metadata energy_excitation_max_relative_drift",
+      "passed": true,
+      "original": 7.115041886002014e-12,
+      "reproduced": 7.115041886002014e-12,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_dt: metadata projected_tangent_weight",
+      "passed": true,
+      "original": 0.9999998418945591,
+      "reproduced": 0.9999998418945591,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_kick: same complete array inventory",
+      "passed": true,
+      "arrays": [
+        "time",
+        "u",
+        "v",
+        "equilibrium_u",
+        "kick_shape",
+        "centers_index_unwrapped",
+        "center_displacement",
+        "mean_center_displacement",
+        "excitation_energy",
+        "kinetic_energy",
+        "linear_phase_coordinate"
+      ],
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_kick: time bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_kick: u bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_kick: v bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_kick: equilibrium_u bit identical",
+      "passed": true,
+      "shape": [
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_kick: kick_shape bit identical",
+      "passed": true,
+      "shape": [
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_kick: centers_index_unwrapped bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        5
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_kick: center_displacement bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        5
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_kick: mean_center_displacement bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_kick: excitation_energy bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_kick: kinetic_energy bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_kick: linear_phase_coordinate roundoff-equivalent",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 4.440892098500626e-15,
+      "bit_identical": false,
+      "limit": 2.1154490402603275e-14,
+      "original_stride_reduction_reproduces_exactly": true,
+      "explanation": "Corrected kick uses an independent contiguous real copy instead of a strided complex-real view. Values are identical; BLAS summation order for this auxiliary linear projection changes at roundoff."
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_kick: exact input bytes",
+      "passed": true,
+      "original_sha256": "44cab673894d9846fdb07bfa2f98c5275b563b2b5a48f03ccb329c6dd8a842a2",
+      "reproduced_sha256": "44cab673894d9846fdb07bfa2f98c5275b563b2b5a48f03ccb329c6dd8a842a2",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_kick: exact raw trajectory.bin",
+      "passed": true,
+      "original_sha256": "c1da15381ca0d72d785bb2bb54216d23421f89c2e1611f3c7bfa6848815336de",
+      "reproduced_sha256": "c1da15381ca0d72d785bb2bb54216d23421f89c2e1611f3c7bfa6848815336de",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_kick: exact raw diagnostics.csv",
+      "passed": true,
+      "original_sha256": "d0cb4f160e3c9457714124d59419bb33b6f5670a4abaf308b065ea442133d347",
+      "reproduced_sha256": "d0cb4f160e3c9457714124d59419bb33b6f5670a4abaf308b065ea442133d347",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_kick: exact raw result.json",
+      "passed": true,
+      "original_sha256": "8d54f7ddf7ca8a4c33e8a0862150d2a04a25af378e30f2456316c6aec874fec5",
+      "reproduced_sha256": "8d54f7ddf7ca8a4c33e8a0862150d2a04a25af378e30f2456316c6aec874fec5",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_kick: metadata initial_kinetic_energy",
+      "passed": true,
+      "original": 7.243339070975253e-08,
+      "reproduced": 7.243339070975253e-08,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_kick: metadata center_final_displacement",
+      "passed": true,
+      "original": 6.0000742632895365,
+      "reproduced": 6.0000742632895365,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_kick: metadata center_max_abs_displacement",
+      "passed": true,
+      "original": 6.000074287143093,
+      "reproduced": 6.000074287143093,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_kick: metadata energy_excitation_max_relative_drift",
+      "passed": true,
+      "original": 7.389301718330956e-12,
+      "reproduced": 7.389301718330956e-12,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_half_kick: metadata projected_tangent_weight",
+      "passed": true,
+      "original": 0.9999998418945591,
+      "reproduced": 0.9999998418945591,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_zero_kick: same complete array inventory",
+      "passed": true,
+      "arrays": [
+        "time",
+        "u",
+        "v",
+        "equilibrium_u",
+        "kick_shape",
+        "centers_index_unwrapped",
+        "center_displacement",
+        "mean_center_displacement",
+        "excitation_energy",
+        "kinetic_energy",
+        "linear_phase_coordinate"
+      ],
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_zero_kick: time bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_zero_kick: u bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_zero_kick: v bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_zero_kick: equilibrium_u bit identical",
+      "passed": true,
+      "shape": [
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_zero_kick: kick_shape bit identical",
+      "passed": true,
+      "shape": [
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_zero_kick: centers_index_unwrapped bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        5
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_zero_kick: center_displacement bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        5
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_zero_kick: mean_center_displacement bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_zero_kick: excitation_energy bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_zero_kick: kinetic_energy bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_zero_kick: linear_phase_coordinate roundoff-equivalent",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 5.048709793414476e-28,
+      "bit_identical": false,
+      "limit": 3.552713678800501e-15,
+      "original_stride_reduction_reproduces_exactly": true,
+      "explanation": "Corrected kick uses an independent contiguous real copy instead of a strided complex-real view. Values are identical; BLAS summation order for this auxiliary linear projection changes at roundoff."
+    },
+    {
+      "name": "N643_jp5_g0d0001_zero_kick: exact input bytes",
+      "passed": true,
+      "original_sha256": "cdd1e9467501f01b2ab8b8ac4100524cf1c5cf92722d21be03cbf4a911f90eb7",
+      "reproduced_sha256": "cdd1e9467501f01b2ab8b8ac4100524cf1c5cf92722d21be03cbf4a911f90eb7",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_zero_kick: exact raw trajectory.bin",
+      "passed": true,
+      "original_sha256": "c247f07713932fc7ae2f1fb727b35d454041546ad3993bef9ecdd3a2f9bd8bfd",
+      "reproduced_sha256": "c247f07713932fc7ae2f1fb727b35d454041546ad3993bef9ecdd3a2f9bd8bfd",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_zero_kick: exact raw diagnostics.csv",
+      "passed": true,
+      "original_sha256": "b6d2e237a800ed026a40e07d6d69b2dd7da775836975efee58b63565564fd2db",
+      "reproduced_sha256": "b6d2e237a800ed026a40e07d6d69b2dd7da775836975efee58b63565564fd2db",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_zero_kick: exact raw result.json",
+      "passed": true,
+      "original_sha256": "8d54f7ddf7ca8a4c33e8a0862150d2a04a25af378e30f2456316c6aec874fec5",
+      "reproduced_sha256": "8d54f7ddf7ca8a4c33e8a0862150d2a04a25af378e30f2456316c6aec874fec5",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_zero_kick: metadata initial_kinetic_energy",
+      "passed": true,
+      "original": 0.0,
+      "reproduced": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_zero_kick: metadata center_final_displacement",
+      "passed": true,
+      "original": -7.617018127348274e-13,
+      "reproduced": -7.617018127348274e-13,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_zero_kick: metadata center_max_abs_displacement",
+      "passed": true,
+      "original": 3.410605131648481e-12,
+      "reproduced": 3.410605131648481e-12,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_zero_kick: metadata energy_excitation_max_relative_drift",
+      "passed": true,
+      "original": null,
+      "reproduced": null,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d0001_zero_kick: metadata projected_tangent_weight",
+      "passed": true,
+      "original": 0.9999998418945591,
+      "reproduced": 0.9999998418945591,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_base: same complete array inventory",
+      "passed": true,
+      "arrays": [
+        "time",
+        "u",
+        "v",
+        "equilibrium_u",
+        "kick_shape",
+        "centers_index_unwrapped",
+        "center_displacement",
+        "mean_center_displacement",
+        "excitation_energy",
+        "kinetic_energy",
+        "linear_phase_coordinate"
+      ],
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_base: time bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_base: u bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_base: v bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_base: equilibrium_u bit identical",
+      "passed": true,
+      "shape": [
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_base: kick_shape bit identical",
+      "passed": true,
+      "shape": [
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_base: centers_index_unwrapped bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        5
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_base: center_displacement bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        5
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_base: mean_center_displacement bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_base: excitation_energy bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_base: kinetic_energy bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_base: linear_phase_coordinate bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_base: exact input bytes",
+      "passed": true,
+      "original_sha256": "63e9b669446b5079a28f2466e336d047a5d08983e21736f7d63803eb61cf8037",
+      "reproduced_sha256": "63e9b669446b5079a28f2466e336d047a5d08983e21736f7d63803eb61cf8037",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_base: exact raw trajectory.bin",
+      "passed": true,
+      "original_sha256": "cfe1caeec78c050c0ab10dca8b4b33dd54bc6e81b0c52166b8d9a4c9218f7e67",
+      "reproduced_sha256": "cfe1caeec78c050c0ab10dca8b4b33dd54bc6e81b0c52166b8d9a4c9218f7e67",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_base: exact raw diagnostics.csv",
+      "passed": true,
+      "original_sha256": "43d157f062e212b7a728aacc6e6bea08fbcdcfad436b06c12cd45afdfd771393",
+      "reproduced_sha256": "43d157f062e212b7a728aacc6e6bea08fbcdcfad436b06c12cd45afdfd771393",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_base: exact raw result.json",
+      "passed": true,
+      "original_sha256": "9023f1145af8b7b7a3f594c0f884734ba104f89dda7a1ae1e6c29bcfd5334bc0",
+      "reproduced_sha256": "9023f1145af8b7b7a3f594c0f884734ba104f89dda7a1ae1e6c29bcfd5334bc0",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_base: metadata initial_kinetic_energy",
+      "passed": true,
+      "original": 1.4234596231454177e-06,
+      "reproduced": 1.4234596231454177e-06,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_base: metadata center_final_displacement",
+      "passed": true,
+      "original": 12.096725633247377,
+      "reproduced": 12.096725633247377,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_base: metadata center_max_abs_displacement",
+      "passed": true,
+      "original": 12.096725685249794,
+      "reproduced": 12.096725685249794,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_base: metadata energy_excitation_max_relative_drift",
+      "passed": true,
+      "original": 6.177508854102266e-10,
+      "reproduced": 6.177508854102266e-10,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_base: metadata projected_tangent_weight",
+      "passed": true,
+      "original": 0.9999106078580805,
+      "reproduced": 0.9999106078580805,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_dt: same complete array inventory",
+      "passed": true,
+      "arrays": [
+        "time",
+        "u",
+        "v",
+        "equilibrium_u",
+        "kick_shape",
+        "centers_index_unwrapped",
+        "center_displacement",
+        "mean_center_displacement",
+        "excitation_energy",
+        "kinetic_energy",
+        "linear_phase_coordinate"
+      ],
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_dt: time bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_dt: u bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_dt: v bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_dt: equilibrium_u bit identical",
+      "passed": true,
+      "shape": [
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_dt: kick_shape bit identical",
+      "passed": true,
+      "shape": [
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_dt: centers_index_unwrapped bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        5
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_dt: center_displacement bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        5
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_dt: mean_center_displacement bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_dt: excitation_energy bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_dt: kinetic_energy bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_dt: linear_phase_coordinate bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_dt: exact input bytes",
+      "passed": true,
+      "original_sha256": "63e9b669446b5079a28f2466e336d047a5d08983e21736f7d63803eb61cf8037",
+      "reproduced_sha256": "63e9b669446b5079a28f2466e336d047a5d08983e21736f7d63803eb61cf8037",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_dt: exact raw trajectory.bin",
+      "passed": true,
+      "original_sha256": "4013e3dcafc59630bb34ba776dd3c82e80b52dbbc5bd7f307bb57a874153caab",
+      "reproduced_sha256": "4013e3dcafc59630bb34ba776dd3c82e80b52dbbc5bd7f307bb57a874153caab",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_dt: exact raw diagnostics.csv",
+      "passed": true,
+      "original_sha256": "6bbc6f895170b8026c92ab5fd2ea2bd3e66e15bc99f058bd8ec27b2749a6b365",
+      "reproduced_sha256": "6bbc6f895170b8026c92ab5fd2ea2bd3e66e15bc99f058bd8ec27b2749a6b365",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_dt: exact raw result.json",
+      "passed": true,
+      "original_sha256": "076b737ff451ce285c160b1b173645caf9dcece1d00a6c0b160bee0c1eb7bee7",
+      "reproduced_sha256": "076b737ff451ce285c160b1b173645caf9dcece1d00a6c0b160bee0c1eb7bee7",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_dt: metadata initial_kinetic_energy",
+      "passed": true,
+      "original": 1.4234596231454177e-06,
+      "reproduced": 1.4234596231454177e-06,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_dt: metadata center_final_displacement",
+      "passed": true,
+      "original": 12.096725631371987,
+      "reproduced": 12.096725631371987,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_dt: metadata center_max_abs_displacement",
+      "passed": true,
+      "original": 12.096725659818048,
+      "reproduced": 12.096725659818048,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_dt: metadata energy_excitation_max_relative_drift",
+      "passed": true,
+      "original": 1.5444434130958597e-10,
+      "reproduced": 1.5444434130958597e-10,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_dt: metadata projected_tangent_weight",
+      "passed": true,
+      "original": 0.9999106078580805,
+      "reproduced": 0.9999106078580805,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_kick: same complete array inventory",
+      "passed": true,
+      "arrays": [
+        "time",
+        "u",
+        "v",
+        "equilibrium_u",
+        "kick_shape",
+        "centers_index_unwrapped",
+        "center_displacement",
+        "mean_center_displacement",
+        "excitation_energy",
+        "kinetic_energy",
+        "linear_phase_coordinate"
+      ],
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_kick: time bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_kick: u bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_kick: v bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_kick: equilibrium_u bit identical",
+      "passed": true,
+      "shape": [
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_kick: kick_shape bit identical",
+      "passed": true,
+      "shape": [
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_kick: centers_index_unwrapped bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        5
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_kick: center_displacement bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        5
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_kick: mean_center_displacement bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_kick: excitation_energy bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_kick: kinetic_energy bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_kick: linear_phase_coordinate bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_kick: exact input bytes",
+      "passed": true,
+      "original_sha256": "681db7a63eb397940341a8b92b6466d569460ebcbb58ee7e10ecbc5cb116405f",
+      "reproduced_sha256": "681db7a63eb397940341a8b92b6466d569460ebcbb58ee7e10ecbc5cb116405f",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_kick: exact raw trajectory.bin",
+      "passed": true,
+      "original_sha256": "ff1dfbad9280f776ac85a7902ecd43982e951db11c2f67f8460649d2a58ff212",
+      "reproduced_sha256": "ff1dfbad9280f776ac85a7902ecd43982e951db11c2f67f8460649d2a58ff212",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_kick: exact raw diagnostics.csv",
+      "passed": true,
+      "original_sha256": "39425cc233a5c01ab0ac1cc70ab8ccc225a522f6e6b7ca973842e7813837991e",
+      "reproduced_sha256": "39425cc233a5c01ab0ac1cc70ab8ccc225a522f6e6b7ca973842e7813837991e",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_kick: exact raw result.json",
+      "passed": true,
+      "original_sha256": "9023f1145af8b7b7a3f594c0f884734ba104f89dda7a1ae1e6c29bcfd5334bc0",
+      "reproduced_sha256": "9023f1145af8b7b7a3f594c0f884734ba104f89dda7a1ae1e6c29bcfd5334bc0",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_kick: metadata initial_kinetic_energy",
+      "passed": true,
+      "original": 3.5586490578635444e-07,
+      "reproduced": 3.5586490578635444e-07,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_kick: metadata center_final_displacement",
+      "passed": true,
+      "original": 6.048369863807568,
+      "reproduced": 6.048369863807568,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_kick: metadata center_max_abs_displacement",
+      "passed": true,
+      "original": 6.048369897969906,
+      "reproduced": 6.048369897969906,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_kick: metadata energy_excitation_max_relative_drift",
+      "passed": true,
+      "original": 1.5444240738955493e-10,
+      "reproduced": 1.5444240738955493e-10,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_half_kick: metadata projected_tangent_weight",
+      "passed": true,
+      "original": 0.9999106078580805,
+      "reproduced": 0.9999106078580805,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_zero_kick: same complete array inventory",
+      "passed": true,
+      "arrays": [
+        "time",
+        "u",
+        "v",
+        "equilibrium_u",
+        "kick_shape",
+        "centers_index_unwrapped",
+        "center_displacement",
+        "mean_center_displacement",
+        "excitation_energy",
+        "kinetic_energy",
+        "linear_phase_coordinate"
+      ],
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_zero_kick: time bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_zero_kick: u bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_zero_kick: v bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_zero_kick: equilibrium_u bit identical",
+      "passed": true,
+      "shape": [
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_zero_kick: kick_shape bit identical",
+      "passed": true,
+      "shape": [
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_zero_kick: centers_index_unwrapped bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        5
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_zero_kick: center_displacement bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        5
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_zero_kick: mean_center_displacement bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_zero_kick: excitation_energy bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_zero_kick: kinetic_energy bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_zero_kick: linear_phase_coordinate bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_zero_kick: exact input bytes",
+      "passed": true,
+      "original_sha256": "31b7b5c78856234553a9083c2e4b3055e372febedd534d93817b76a0a9279242",
+      "reproduced_sha256": "31b7b5c78856234553a9083c2e4b3055e372febedd534d93817b76a0a9279242",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_zero_kick: exact raw trajectory.bin",
+      "passed": true,
+      "original_sha256": "53bd1ca8783457f5e9bf1fd94511caf830098adb96cf744d69bc6e8625f9e2e9",
+      "reproduced_sha256": "53bd1ca8783457f5e9bf1fd94511caf830098adb96cf744d69bc6e8625f9e2e9",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_zero_kick: exact raw diagnostics.csv",
+      "passed": true,
+      "original_sha256": "37aa8525487969b83f3ef80ca841525546118b6398ca56ecd8449bc237f833f7",
+      "reproduced_sha256": "37aa8525487969b83f3ef80ca841525546118b6398ca56ecd8449bc237f833f7",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_zero_kick: exact raw result.json",
+      "passed": true,
+      "original_sha256": "9023f1145af8b7b7a3f594c0f884734ba104f89dda7a1ae1e6c29bcfd5334bc0",
+      "reproduced_sha256": "9023f1145af8b7b7a3f594c0f884734ba104f89dda7a1ae1e6c29bcfd5334bc0",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_zero_kick: metadata initial_kinetic_energy",
+      "passed": true,
+      "original": 0.0,
+      "reproduced": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_zero_kick: metadata center_final_displacement",
+      "passed": true,
+      "original": 2.7284841053187846e-13,
+      "reproduced": 2.7284841053187846e-13,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_zero_kick: metadata center_max_abs_displacement",
+      "passed": true,
+      "original": 2.8762769943568856e-11,
+      "reproduced": 2.8762769943568856e-11,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_zero_kick: metadata energy_excitation_max_relative_drift",
+      "passed": true,
+      "original": null,
+      "reproduced": null,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d00237137370566_zero_kick: metadata projected_tangent_weight",
+      "passed": true,
+      "original": 0.9999106078580805,
+      "reproduced": 0.9999106078580805,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_base: same complete array inventory",
+      "passed": true,
+      "arrays": [
+        "time",
+        "u",
+        "v",
+        "equilibrium_u",
+        "kick_shape",
+        "centers_index_unwrapped",
+        "center_displacement",
+        "mean_center_displacement",
+        "excitation_energy",
+        "kinetic_energy",
+        "linear_phase_coordinate"
+      ],
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_base: time bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_base: u bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_base: v bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_base: equilibrium_u bit identical",
+      "passed": true,
+      "shape": [
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_base: kick_shape bit identical",
+      "passed": true,
+      "shape": [
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_base: centers_index_unwrapped bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        5
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_base: center_displacement bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        5
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_base: mean_center_displacement bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_base: excitation_energy bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_base: kinetic_energy bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_base: linear_phase_coordinate roundoff-equivalent",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 2.7755575615628914e-17,
+      "bit_identical": false,
+      "limit": 3.552713678800501e-15,
+      "original_stride_reduction_reproduces_exactly": true,
+      "explanation": "Corrected kick uses an independent contiguous real copy instead of a strided complex-real view. Values are identical; BLAS summation order for this auxiliary linear projection changes at roundoff."
+    },
+    {
+      "name": "N643_jp5_g0d01_base: exact input bytes",
+      "passed": true,
+      "original_sha256": "2fd65e34a100dc16425a1c6d3926bf947e5eee238c49da47b08f2bd375436e56",
+      "reproduced_sha256": "2fd65e34a100dc16425a1c6d3926bf947e5eee238c49da47b08f2bd375436e56",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_base: exact raw trajectory.bin",
+      "passed": true,
+      "original_sha256": "b53372fbdb211aab203e43f17679bad8d7445c33d7c53e331611513194aba742",
+      "reproduced_sha256": "b53372fbdb211aab203e43f17679bad8d7445c33d7c53e331611513194aba742",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_base: exact raw diagnostics.csv",
+      "passed": true,
+      "original_sha256": "238019dbf2baf3dd7289dfacb2b7a806c54942b5da11596bd6731698f9eeff1e",
+      "reproduced_sha256": "238019dbf2baf3dd7289dfacb2b7a806c54942b5da11596bd6731698f9eeff1e",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_base: exact raw result.json",
+      "passed": true,
+      "original_sha256": "8f94928fe54285bffa1de03396ec6fefea65af70999d1ef296be429ed44424c3",
+      "reproduced_sha256": "8f94928fe54285bffa1de03396ec6fefea65af70999d1ef296be429ed44424c3",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_base: metadata initial_kinetic_energy",
+      "passed": true,
+      "original": 3.160554255921998e-06,
+      "reproduced": 3.160554255921998e-06,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_base: metadata center_final_displacement",
+      "passed": true,
+      "original": -0.015253809724617895,
+      "reproduced": -0.015253809724617895,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_base: metadata center_max_abs_displacement",
+      "passed": true,
+      "original": 0.17724296964985342,
+      "reproduced": 0.17724296964985342,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_base: metadata energy_excitation_max_relative_drift",
+      "passed": true,
+      "original": 7.298347583546301e-07,
+      "reproduced": 7.298347583546301e-07,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_base: metadata projected_tangent_weight",
+      "passed": true,
+      "original": 0.9983156771430707,
+      "reproduced": 0.9983156771430707,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_dt: same complete array inventory",
+      "passed": true,
+      "arrays": [
+        "time",
+        "u",
+        "v",
+        "equilibrium_u",
+        "kick_shape",
+        "centers_index_unwrapped",
+        "center_displacement",
+        "mean_center_displacement",
+        "excitation_energy",
+        "kinetic_energy",
+        "linear_phase_coordinate"
+      ],
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_dt: time bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_dt: u bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_dt: v bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_dt: equilibrium_u bit identical",
+      "passed": true,
+      "shape": [
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_dt: kick_shape bit identical",
+      "passed": true,
+      "shape": [
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_dt: centers_index_unwrapped bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        5
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_dt: center_displacement bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        5
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_dt: mean_center_displacement bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_dt: excitation_energy bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_dt: kinetic_energy bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_dt: linear_phase_coordinate roundoff-equivalent",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 2.7755575615628914e-17,
+      "bit_identical": false,
+      "limit": 3.552713678800501e-15,
+      "original_stride_reduction_reproduces_exactly": true,
+      "explanation": "Corrected kick uses an independent contiguous real copy instead of a strided complex-real view. Values are identical; BLAS summation order for this auxiliary linear projection changes at roundoff."
+    },
+    {
+      "name": "N643_jp5_g0d01_half_dt: exact input bytes",
+      "passed": true,
+      "original_sha256": "2fd65e34a100dc16425a1c6d3926bf947e5eee238c49da47b08f2bd375436e56",
+      "reproduced_sha256": "2fd65e34a100dc16425a1c6d3926bf947e5eee238c49da47b08f2bd375436e56",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_dt: exact raw trajectory.bin",
+      "passed": true,
+      "original_sha256": "a709a1e13d2f07dcfaef4ecea80e783317e4156077ddac2d4896c51c74bfadd0",
+      "reproduced_sha256": "a709a1e13d2f07dcfaef4ecea80e783317e4156077ddac2d4896c51c74bfadd0",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_dt: exact raw diagnostics.csv",
+      "passed": true,
+      "original_sha256": "106899f90770ffcecb3e9eab9b1e6bee7ca397afde30c69fff630fcee73e05a6",
+      "reproduced_sha256": "106899f90770ffcecb3e9eab9b1e6bee7ca397afde30c69fff630fcee73e05a6",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_dt: exact raw result.json",
+      "passed": true,
+      "original_sha256": "28431c659c92841041822800f4675bc0542117ed4738e8ad257e85fbbdc3e425",
+      "reproduced_sha256": "28431c659c92841041822800f4675bc0542117ed4738e8ad257e85fbbdc3e425",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_dt: metadata initial_kinetic_energy",
+      "passed": true,
+      "original": 3.160554255921998e-06,
+      "reproduced": 3.160554255921998e-06,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_dt: metadata center_final_displacement",
+      "passed": true,
+      "original": -0.01525345530691311,
+      "reproduced": -0.01525345530691311,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_dt: metadata center_max_abs_displacement",
+      "passed": true,
+      "original": 0.17724291416732285,
+      "reproduced": 0.17724291416732285,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_dt: metadata energy_excitation_max_relative_drift",
+      "passed": true,
+      "original": 1.8246161133985786e-07,
+      "reproduced": 1.8246161133985786e-07,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_dt: metadata projected_tangent_weight",
+      "passed": true,
+      "original": 0.9983156771430707,
+      "reproduced": 0.9983156771430707,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_kick: same complete array inventory",
+      "passed": true,
+      "arrays": [
+        "time",
+        "u",
+        "v",
+        "equilibrium_u",
+        "kick_shape",
+        "centers_index_unwrapped",
+        "center_displacement",
+        "mean_center_displacement",
+        "excitation_energy",
+        "kinetic_energy",
+        "linear_phase_coordinate"
+      ],
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_kick: time bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_kick: u bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_kick: v bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_kick: equilibrium_u bit identical",
+      "passed": true,
+      "shape": [
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_kick: kick_shape bit identical",
+      "passed": true,
+      "shape": [
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_kick: centers_index_unwrapped bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        5
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_kick: center_displacement bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        5
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_kick: mean_center_displacement bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_kick: excitation_energy bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_kick: kinetic_energy bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_kick: linear_phase_coordinate roundoff-equivalent",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 1.3877787807814457e-17,
+      "bit_identical": false,
+      "limit": 3.552713678800501e-15,
+      "original_stride_reduction_reproduces_exactly": true,
+      "explanation": "Corrected kick uses an independent contiguous real copy instead of a strided complex-real view. Values are identical; BLAS summation order for this auxiliary linear projection changes at roundoff."
+    },
+    {
+      "name": "N643_jp5_g0d01_half_kick: exact input bytes",
+      "passed": true,
+      "original_sha256": "abc36851f90b5dba5a67cb9c2fc6f957828c08c13c2eb3ff151538286d51a3f1",
+      "reproduced_sha256": "abc36851f90b5dba5a67cb9c2fc6f957828c08c13c2eb3ff151538286d51a3f1",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_kick: exact raw trajectory.bin",
+      "passed": true,
+      "original_sha256": "457d5ce0fcbdf8eb4606d9705bc9cb79fd110809d3b4c4136593a8597a0a9ed7",
+      "reproduced_sha256": "457d5ce0fcbdf8eb4606d9705bc9cb79fd110809d3b4c4136593a8597a0a9ed7",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_kick: exact raw diagnostics.csv",
+      "passed": true,
+      "original_sha256": "70c576a19c59773abda14d408d5c84f05dd7c5d8e439ae939c94479097d47455",
+      "reproduced_sha256": "70c576a19c59773abda14d408d5c84f05dd7c5d8e439ae939c94479097d47455",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_kick: exact raw result.json",
+      "passed": true,
+      "original_sha256": "8f94928fe54285bffa1de03396ec6fefea65af70999d1ef296be429ed44424c3",
+      "reproduced_sha256": "8f94928fe54285bffa1de03396ec6fefea65af70999d1ef296be429ed44424c3",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_kick: metadata initial_kinetic_energy",
+      "passed": true,
+      "original": 7.901385639804995e-07,
+      "reproduced": 7.901385639804995e-07,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_kick: metadata center_final_displacement",
+      "passed": true,
+      "original": 0.0844063410227136,
+      "reproduced": 0.0844063410227136,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_kick: metadata center_max_abs_displacement",
+      "passed": true,
+      "original": 0.08449994607974531,
+      "reproduced": 0.08449994607974531,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_kick: metadata energy_excitation_max_relative_drift",
+      "passed": true,
+      "original": 7.900813300138755e-07,
+      "reproduced": 7.900813300138755e-07,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_half_kick: metadata projected_tangent_weight",
+      "passed": true,
+      "original": 0.9983156771430707,
+      "reproduced": 0.9983156771430707,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_zero_kick: same complete array inventory",
+      "passed": true,
+      "arrays": [
+        "time",
+        "u",
+        "v",
+        "equilibrium_u",
+        "kick_shape",
+        "centers_index_unwrapped",
+        "center_displacement",
+        "mean_center_displacement",
+        "excitation_energy",
+        "kinetic_energy",
+        "linear_phase_coordinate"
+      ],
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_zero_kick: time bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_zero_kick: u bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_zero_kick: v bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_zero_kick: equilibrium_u bit identical",
+      "passed": true,
+      "shape": [
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_zero_kick: kick_shape bit identical",
+      "passed": true,
+      "shape": [
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_zero_kick: centers_index_unwrapped bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        5
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_zero_kick: center_displacement bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        5
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_zero_kick: mean_center_displacement bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_zero_kick: excitation_energy bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_zero_kick: kinetic_energy bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_zero_kick: linear_phase_coordinate roundoff-equivalent",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 1.262177448353619e-29,
+      "bit_identical": false,
+      "limit": 3.552713678800501e-15,
+      "original_stride_reduction_reproduces_exactly": true,
+      "explanation": "Corrected kick uses an independent contiguous real copy instead of a strided complex-real view. Values are identical; BLAS summation order for this auxiliary linear projection changes at roundoff."
+    },
+    {
+      "name": "N643_jp5_g0d01_zero_kick: exact input bytes",
+      "passed": true,
+      "original_sha256": "10c62c3a3d5d1ca6df306cce9c8057d6b2ed770cf7eb539366b970a17d32a0b1",
+      "reproduced_sha256": "10c62c3a3d5d1ca6df306cce9c8057d6b2ed770cf7eb539366b970a17d32a0b1",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_zero_kick: exact raw trajectory.bin",
+      "passed": true,
+      "original_sha256": "c69f61bfc98eda6227f43671c4c3ddc8b86d29526fd1d62870a5bd48d43cf656",
+      "reproduced_sha256": "c69f61bfc98eda6227f43671c4c3ddc8b86d29526fd1d62870a5bd48d43cf656",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_zero_kick: exact raw diagnostics.csv",
+      "passed": true,
+      "original_sha256": "97bccb1ee2602b546671d2c7b8993665514262916da9a70ae47723aec32c0267",
+      "reproduced_sha256": "97bccb1ee2602b546671d2c7b8993665514262916da9a70ae47723aec32c0267",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_zero_kick: exact raw result.json",
+      "passed": true,
+      "original_sha256": "8f94928fe54285bffa1de03396ec6fefea65af70999d1ef296be429ed44424c3",
+      "reproduced_sha256": "8f94928fe54285bffa1de03396ec6fefea65af70999d1ef296be429ed44424c3",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_zero_kick: metadata initial_kinetic_energy",
+      "passed": true,
+      "original": 0.0,
+      "reproduced": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_zero_kick: metadata center_final_displacement",
+      "passed": true,
+      "original": -6.821210263296962e-14,
+      "reproduced": -6.821210263296962e-14,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_zero_kick: metadata center_max_abs_displacement",
+      "passed": true,
+      "original": 1.1084466677857563e-11,
+      "reproduced": 1.1084466677857563e-11,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_zero_kick: metadata energy_excitation_max_relative_drift",
+      "passed": true,
+      "original": null,
+      "reproduced": null,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_zero_kick: metadata projected_tangent_weight",
+      "passed": true,
+      "original": 0.9983156771430707,
+      "reproduced": 0.9983156771430707,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_quarter_kick: same complete array inventory",
+      "passed": true,
+      "arrays": [
+        "time",
+        "u",
+        "v",
+        "equilibrium_u",
+        "kick_shape",
+        "centers_index_unwrapped",
+        "center_displacement",
+        "mean_center_displacement",
+        "excitation_energy",
+        "kinetic_energy",
+        "linear_phase_coordinate"
+      ],
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_quarter_kick: time bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_quarter_kick: u bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_quarter_kick: v bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_quarter_kick: equilibrium_u bit identical",
+      "passed": true,
+      "shape": [
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_quarter_kick: kick_shape bit identical",
+      "passed": true,
+      "shape": [
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_quarter_kick: centers_index_unwrapped bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        5
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_quarter_kick: center_displacement bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        5
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_quarter_kick: mean_center_displacement bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_quarter_kick: excitation_energy bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_quarter_kick: kinetic_energy bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_quarter_kick: linear_phase_coordinate bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_quarter_kick: exact input bytes",
+      "passed": true,
+      "original_sha256": "e8ca2371c38f6a50d6dc7b711d23eace9d4ff84ddf40de6fa39561645e541e4a",
+      "reproduced_sha256": "e8ca2371c38f6a50d6dc7b711d23eace9d4ff84ddf40de6fa39561645e541e4a",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_quarter_kick: exact raw trajectory.bin",
+      "passed": true,
+      "original_sha256": "41ef53ef21767da860d80515f18062fa4dc7abdb5ece598868a01959000848bb",
+      "reproduced_sha256": "41ef53ef21767da860d80515f18062fa4dc7abdb5ece598868a01959000848bb",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_quarter_kick: exact raw diagnostics.csv",
+      "passed": true,
+      "original_sha256": "1ac514429eb30199132d0c42005dab365e9f00c5203f4e31433fea2bbb7c2683",
+      "reproduced_sha256": "1ac514429eb30199132d0c42005dab365e9f00c5203f4e31433fea2bbb7c2683",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_quarter_kick: exact raw result.json",
+      "passed": true,
+      "original_sha256": "8f94928fe54285bffa1de03396ec6fefea65af70999d1ef296be429ed44424c3",
+      "reproduced_sha256": "8f94928fe54285bffa1de03396ec6fefea65af70999d1ef296be429ed44424c3",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_quarter_kick: metadata initial_kinetic_energy",
+      "passed": true,
+      "original": 1.9753464099512487e-07,
+      "reproduced": 1.9753464099512487e-07,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_quarter_kick: metadata center_final_displacement",
+      "passed": true,
+      "original": 0.023068841879546654,
+      "reproduced": 0.023068841879546654,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_quarter_kick: metadata center_max_abs_displacement",
+      "passed": true,
+      "original": 0.04180471483141446,
+      "reproduced": 0.04180471483141446,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_quarter_kick: metadata energy_excitation_max_relative_drift",
+      "passed": true,
+      "original": 8.051703000258553e-07,
+      "reproduced": 8.051703000258553e-07,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_quarter_kick: metadata projected_tangent_weight",
+      "passed": true,
+      "original": 0.9983156771430707,
+      "reproduced": 0.9983156771430707,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_eighth_kick: same complete array inventory",
+      "passed": true,
+      "arrays": [
+        "time",
+        "u",
+        "v",
+        "equilibrium_u",
+        "kick_shape",
+        "centers_index_unwrapped",
+        "center_displacement",
+        "mean_center_displacement",
+        "excitation_energy",
+        "kinetic_energy",
+        "linear_phase_coordinate"
+      ],
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_eighth_kick: time bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_eighth_kick: u bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_eighth_kick: v bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_eighth_kick: equilibrium_u bit identical",
+      "passed": true,
+      "shape": [
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_eighth_kick: kick_shape bit identical",
+      "passed": true,
+      "shape": [
+        643
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_eighth_kick: centers_index_unwrapped bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        5
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_eighth_kick: center_displacement bit identical",
+      "passed": true,
+      "shape": [
+        801,
+        5
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_eighth_kick: mean_center_displacement bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_eighth_kick: excitation_energy bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_eighth_kick: kinetic_energy bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_eighth_kick: linear_phase_coordinate bit identical",
+      "passed": true,
+      "shape": [
+        801
+      ],
+      "max_abs_difference": 0.0,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_eighth_kick: exact input bytes",
+      "passed": true,
+      "original_sha256": "763816a4fb7d480aecc9cef0f408b07d480a90feb487b2cc9748f5d5e8f0bd38",
+      "reproduced_sha256": "763816a4fb7d480aecc9cef0f408b07d480a90feb487b2cc9748f5d5e8f0bd38",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_eighth_kick: exact raw trajectory.bin",
+      "passed": true,
+      "original_sha256": "0d3b53876aeefe46e6fd9858440d60c4ff2fef709a845abab4cb9dac41e8d9d5",
+      "reproduced_sha256": "0d3b53876aeefe46e6fd9858440d60c4ff2fef709a845abab4cb9dac41e8d9d5",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_eighth_kick: exact raw diagnostics.csv",
+      "passed": true,
+      "original_sha256": "b369cb1b2e1bcb3b5b0f2d7d0eb1653d7a5d3f5fa57ba7d56d624dd3329268c7",
+      "reproduced_sha256": "b369cb1b2e1bcb3b5b0f2d7d0eb1653d7a5d3f5fa57ba7d56d624dd3329268c7",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_eighth_kick: exact raw result.json",
+      "passed": true,
+      "original_sha256": "8f94928fe54285bffa1de03396ec6fefea65af70999d1ef296be429ed44424c3",
+      "reproduced_sha256": "8f94928fe54285bffa1de03396ec6fefea65af70999d1ef296be429ed44424c3",
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_eighth_kick: metadata initial_kinetic_energy",
+      "passed": true,
+      "original": 4.938366024878122e-08,
+      "reproduced": 4.938366024878122e-08,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_eighth_kick: metadata center_final_displacement",
+      "passed": true,
+      "original": 0.006781488743195041,
+      "reproduced": 0.006781488743195041,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_eighth_kick: metadata center_max_abs_displacement",
+      "passed": true,
+      "original": 0.020848475844786662,
+      "reproduced": 0.020848475844786662,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_eighth_kick: metadata energy_excitation_max_relative_drift",
+      "passed": true,
+      "original": 8.089411641976795e-07,
+      "reproduced": 8.089411641976795e-07,
+      "bit_identical": true
+    },
+    {
+      "name": "N643_jp5_g0d01_eighth_kick: metadata projected_tangent_weight",
+      "passed": true,
+      "original": 0.9983156771430707,
+      "reproduced": 0.9983156771430707,
+      "bit_identical": true
+    },
+    {
+      "name": "frequency extrapolation intercept",
+      "passed": true,
+      "original": 0.01800338196710199,
+      "reproduced": 0.01800338196710199,
+      "bit_identical": true
+    },
+    {
+      "name": "frequency extrapolation slope",
+      "passed": true,
+      "original": -152.71625694631666,
+      "reproduced": -152.71625694631666,
+      "bit_identical": true
+    },
+    {
+      "name": "frequency extrapolation hessian_omega",
+      "passed": true,
+      "original": 0.018002294706583426,
+      "reproduced": 0.018002294706583426,
+      "bit_identical": true
+    },
+    {
+      "name": "frequency extrapolation relative_intercept_difference",
+      "passed": true,
+      "original": 6.039566268012386e-05,
+      "reproduced": 6.039566268012386e-05,
+      "bit_identical": true
+    }
+  ],
+  "summary": {
+    "checks": 300,
+    "passed": 300,
+    "all_passed": true,
+    "arrays_compared_bit_for_bit": 154,
+    "files_compared_byte_for_byte": 56,
+    "arrays_bit_identical": 146,
+    "auxiliary_arrays_roundoff_equivalent": 8,
+    "max_auxiliary_abs_difference": 8.881784197001252e-15
+  },
+  "strict_comparison": {
+    "path": "reproduction_comparison_exact.json",
+    "sha256": "f284326e78b40d6184f279992592742af7be9aa2f0892c4236fb1aa6b9a08d0c",
+    "interpretation": "Exact-byte diagnostic retained, including eight harmless last-bit differences in the auxiliary linear_phase_coordinate. All actual raw trajectories and initial CSVs are bit identical."
+  },
+  "roundoff_explanation": "Taking an independent real copy corrected the projection-metadata aliasing issue and changed the vector memory stride used by BLAS. Independent reconstruction of the original strided real view reproduces each original auxiliary projection exactly. Core tracking, energy, full trajectories, initial velocities, and frequency estimates are unchanged."
+}

@@ -1,0 +1,328 @@
+% EPL revision, 11 November 2026. Author-review items are in AUTHOR_REVIEW.md.
+\documentclass[unnumsec,webpdf,contemporary,large]{oup-authoring-template}
+\usepackage{bm}
+\newcommand{\societylogo}{}
+\hyphenation{dis-com-men-su-ra-tion dis-com-men-su-ra-tions}
+\setcitestyle{numbers,round,comma}
+\graphicspath{{figures/}}
+\pdfmapfile{+rsfs.map}
+\journaltitle{Europhysics Letters}
+\DOI{}
+\copyrightyear{2026}
+\pubyear{2026}
+\vol{}
+\issue{}
+\access{}
+\appnotes{Letter}
+\firstpage{1}
+\begin{document}
+\title[Collective pinning in smectic-A order]{Confinement-controlled collective pinning in a model of smectic-A order}
+\author[1,2]{Soumya Kanti Ganguly}
+\author[3,$\ast$]{Prabir K. Mukherjee}
+\address[1]{\orgname{Ongil Private Limited}, \orgaddress{Chennai, \postcode{600113}, \country{India}}}
+\address[2]{\orgname{Materials Research Center, Indian Institute of Science}, \orgaddress{Bangalore, \postcode{560012}, \country{India}}}
+\address[3]{\orgdiv{Department of Physics}, \orgname{Government College of Engineering and Textile Technology},
+\orgaddress{\street{12 William Carey Road}, Serampore, Hooghly, \postcode{712201}, \country{India}}}
+\corresp[$\ast$]{Corresponding author: Prabir K. Mukherjee. \href{mailto:pkmuk1966@gmail.com}{pkmuk1966@gmail.com}}
+\abstract{Controlling collective motion while preserving layered order offers a
+possible route to materials with adjustable mechanical response. We investigate
+this possibility in a zero-temperature elastic registry model motivated by
+confined smectic-A order. Periodic confinement produces an organised array of
+discommensurations whose spatial order persists as collective translation
+changes from very soft to locally pinned. Four rational approximants and seven
+confinement strengths are examined using density spectra, mode character, and
+nonlinear trajectories. Weak confinement supports a resolved dispersive branch
+with a zero-wavevector gap below numerical resolution. Strong confinement
+produces a resolved collective gap and bounded core oscillations; decreasing
+the excitation amplitude recovers the independently calculated harmonic
+frequency. The results identify collective locking as a design consideration
+distinct from structural order. They establish this mechanism within an
+idealised mechanical model, while leaving its microscopic material realisation
+and exact thermodynamic pinning threshold open.}
+\keywords{smectic-A order, confinement, collective pinning, discommensurations, athermal response}
+\maketitle
+
+\section{Introduction}
+Can the mechanical response of a layered material change substantially without
+destroying its spatial organisation? Smectic-A liquid crystals provide a natural
+setting for this question: their one-dimensional density modulation coexists
+with liquid-like organisation within layers, while compression and bending have
+distinct elastic costs \cite{degennes,martin}. An external matrix supplies a
+reference against which layers can register. Adjusting the competition between
+registration and elasticity could therefore control collective motion within
+an already ordered structure, providing an athermal route to changing its
+response.
+
+Smectic networks and elastomers demonstrate ingredients relevant to such a
+materials strategy. Crosslinks can freeze local registration
+\cite{Olmsted,AdamsWarner2005}; strain changes molecular layer dimensions
+\cite{Stannarius2006}, and photoswitchable smectic elastomers provide a means of
+modifying their state through illumination \cite{BeyerZentel2005}. These studies
+motivate adjustable constraints, although they do not demonstrate the specific
+collective mechanism considered here. Random confinement also introduces
+spatially varying preferred phases and can disrupt smectic order
+\cite{Leheny2003,Radzihovsky}. We examine a deliberately coherent periodic
+constraint as an ideal reference for isolating registration locking.
+
+Competing elastic and substrate periods generate discommensurations: localised
+changes in registration that can form an ordered pattern. Their existence does
+not establish their mobility. The Frenkel--Kontorova model describes this
+competition \cite{Braun}, and collective pinning at irrational spacing belongs
+to established Aubry physics \cite{AubryLeDaeron1983,PeyrardAubry1983,Cepas2024}.
+Substrate-induced structural depinning has also been studied in
+two-dimensional liquid-crystalline systems \cite{BhartiDeb2022}.
+The present question is how spatial organisation, restoring forces, and actual
+motion distinguish collective locking in a smectic-A-motivated registry model.
+
+We combine equilibrium structure factors, identified low-frequency modes, and
+controlled nonlinear trajectories. This supplies a quantitative mechanical
+test of the proposed setting and identifies observables relevant to materials
+design: an ordered defect pattern can remain present while its collective
+response changes strongly. Our calculation varies confinement at prescribed
+defect density. It does not determine the mismatch-driven onset of defects,
+transition order, or a new universality class.
+
+\section{Model and physical diagnostics}
+Within established smectic-A order, a phase-only density
+$\rho(\boldsymbol r)=\rho_0+\rho_1\cos(q_{\rm Sm}z-\varphi)$ couples to a coherent
+potential $-V_p\cos(Q_s z)$ through the slowly varying term
+\begin{equation}
+ F_{\rm lock}\simeq-\frac{V_p\rho_1}{2}
+ \int \mathrm d^3r\,\cos[(q_{\rm Sm}-Q_s)z-\varphi].
+ \label{eq:locking}
+\end{equation}
+This motivates registration locking near the layering wavevector. It does not
+derive a coherent potential by averaging random aerogel, or provide a
+microscopic calibration of the chain below.
+
+We retain scalar layer-registration markers $Z_n$ along a representative
+longitudinal column. Let $b$ be the constraint period, $a_0$ the preferred layer
+spacing, $K$ the effective spring stiffness, and $m$ the common patch inertia.
+Using $x_n=Z_n/b=n+u_n$, $g=V_0/(Kb^2)$, and $\delta=a_0/b-1$, the reduced
+potential is
+\begin{equation}
+ E_\delta=\sum_{n=0}^{N-1}
+ \left[\frac12(u_{n+1}-u_n-\delta)^2+g(1-\cos2\pi u_n)\right].
+ \label{eq:energy}
+\end{equation}
+The periodic cell has winding $u_{n+N}=u_n+j$ and reduced physical length
+$L=N+j$. The positive configurations considered contain $j$ unit
+discommensurations. Their densities $j/N$ per marker and $j/L$ per reduced
+length are distinct. The exact identity
+$E_\delta=E_0-\delta j+N\delta^2/2$ means that mismatch does not change the
+equilibrium coordinates within a fixed winding sector. Choosing $j$ fixes
+defect population, not mobility.
+
+The static particle intensity measures spatial organisation:
+\begin{equation}
+ S_x(Q)=\frac1N\left|\sum_n \exp(-\mathrm iQx_n)\right|^2,
+ \qquad Q=2\pi k/L.
+ \label{eq:structure}
+\end{equation}
+An analogous intensity $S_{\rm sol}(Q)$ uses the $j$ physical core centres
+$X_a$ and normalisation $1/j$. These centres are interpolated half-integer
+crossings of $u$. The complementary bond density
+$\rho_n=u_{n+1}-u_n$ integrates to $j$ and is indexed by particle label.
+Particle density transforms use actual positions rather than a label-space
+transform of $u_n$. Direct sums validate cloud-in-cell FFTs on four refined
+physical grids. Actual smectic diffraction would additionally require layer
+form factors and transverse correlations.
+
+To measure restoring forces, we linearise about a relaxed nonlinear
+configuration $u^\star$:
+\begin{align}
+ H\boldsymbol e_\alpha&=\Omega_\alpha^2\boldsymbol e_\alpha,\nonumber\\
+ (H\boldsymbol\eta)_n
+ &=[2+4\pi^2g\cos(2\pi u_n^\star)]\eta_n-\eta_{n-1}-\eta_{n+1}.
+ \label{eq:hessian}
+\end{align}
+Here $\Omega=\omega\sqrt{m/K}$ and $\tau=t\sqrt{K/m}$.
+The Hessian therefore converts equilibrium curvature into an infinitesimal
+frequency; a resolved negative eigenvalue would diagnose instability.
+Bloch perturbations $\eta_{n+N}=\exp(\mathrm i\theta)\eta_n$ probe the physical
+wavevector $q=\theta/L$. Varying $\theta$ probes propagation about one periodic
+equilibrium, whereas increasing a coprime denominator tests its irrational
+approximation.
+
+A low frequency alone does not identify a phason-like motion. We measure
+\begin{equation}
+ P_{\mathcal B}=\sum_{\alpha\in\mathcal B}
+ |\boldsymbol e_\alpha^\dagger\boldsymbol t|^2,
+ \qquad \mathcal B=\{0,\ldots,j-1\},
+ \label{eq:overlap}
+\end{equation}
+where the unit-norm proxy $\boldsymbol t$ approximates translation of the
+nonlinear profile, using winding-aware differences. Summing over the full
+low band avoids arbitrary eigenvector rotations near degeneracy. A
+translation-like branch is interpreted through
+$\Omega^2(q)\simeq\Delta^2+c^2q^2$: $\Delta^2$ measures collective locking
+curvature divided by inertia, while $c$ characterises the cost of nonuniform
+phase motion. Neither coefficient is an experimentally calibrated smectic
+elastic constant.
+
+\section{Numerical experiment}
+Four coprime cells, $(N,j)=(643,5),(1029,8),(1672,13),(2701,21)$, approach
+$j/N=[128+(\sqrt5-1)/2]^{-1}$. Seven couplings between $10^{-4}$ and $10^{-2}$
+give 28 states. Multiple-start energy minimisation and tighter refinements
+check stationarity, ordering, and branch robustness. These are best-found
+minima, rather than certified global ground states. Signed eigenvalues are
+retained; zero-phase gaps below the combined solver and equilibrium-refinement
+sensitivity are classified as unresolved. The cyclic nearest-neighbour Hessian
+admits a bandwidth-two permutation, enabling compact low-mode calculations.
+
+Conservative velocity-Verlet trajectories at $N=643$, $j=5$ test the physical
+interpretation. A velocity kick projected onto the translation band sets the
+same initial mean core speed $V=0.003$ at three couplings, rather than the same
+injected energy. Each primary trajectory reaches $\tau=4000$ with step $0.1$;
+half-step, smaller-kick, and zero-kick controls give 14 trajectories.
+The standalone Supplementary Material (SM) gives derivations, numerical
+procedures, sensitivity criteria, supporting figures, and movie descriptions.
+
+\section{Ordered patterns and collective locking}
+At both $g=10^{-4}$ and $10^{-2}$, the relaxed state contains five organised
+cores in the representative cell (Fig.~\ref{fig:structure}). Increasing
+confinement narrows each core, but the normalised centre intensity at
+$G_{\rm sol}=2\pi j/L$ remains close to unity. The substrate-carrier intensity
+$S_x(2\pi)/N$ rises from $0.25944$ to $0.90508$. Thus scattering distinguishes
+registration and modulation without determining whether that modulation can
+translate. Static order alone is insufficient evidence for sliding.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig1_structure.pdf}
+\caption{Organisation persists at weak and strong confinement for
+$N=643$, $j=5$, $L=648$.
+(a) Bond density versus particle label.
+(b) Core-centre intensity, with $G_{\rm sol}=2\pi j/L$.
+(c) Particle intensity near the substrate carrier $G=2\pi$.
+Panels (b,c) use physical wavevectors; intensities in (c) below $10^{-10}$
+are omitted from display only. Both regimes are spatially ordered.}
+\label{fig:structure}
+\end{figure*}
+
+The restoring spectrum separates their collective response
+(Fig.~\ref{fig:spectrum}). At $g=10^{-4}$, the zero-phase gap is unresolved
+in all four cells, while nonzero-$q$ frequencies are resolved. Free-intercept
+fits of $\Omega^2$ against $q^2$ give $c=0.28262$--$0.28294$, consistent
+across increasing denominators. This supports a propagating, very soft
+translation branch; it does not prove an exact irrational-limit zero gap.
+
+Resolved positive gaps occur at $g=0.00237137$, $0.00316228$, and $10^{-2}$,
+approximately $7.03\times10^{-6}$, $5.63\times10^{-5}$, and $0.0180023$,
+respectively. At the strongest coupling, agreement across four denominators
+and separation from numerical sensitivity establish local collective pinning.
+The sampled couplings and sensitivity crossover do not locate an exact
+thermodynamic critical coupling.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig2_spectrum.pdf}
+\caption{Collective restoring spectrum for four rational approximants.
+(a) Direct zero-phase gaps; open downward triangles mark empirical resolution
+scales for unresolved values, not exact zeros or confidence bounds.
+(b) Resolved weak-confinement dispersion for $0<\theta\leq1$, $q=\theta/L$.
+Lines show $cq$ using the saved free-intercept fits; fitted intercepts do not
+replace the direct zero-phase results.}
+\label{fig:spectrum}
+\end{figure*}
+
+The translation projection identifies what is pinned.
+At $N=643$, $j=5$, and $\theta=0$, the lowest five modes retain
+$0.99999984$ of the proxy weight at weak confinement and $0.99831568$ at
+strong confinement. The next eigenvalue exceeds the selected band's upper
+edge by factors about 229 and 1218 in these two cases (SM).
+The gap therefore belongs to collective displacement of the nonlinear
+pattern, rather than merely to individual markers vibrating in wells.
+In particular, the fully registered commensurate frequency $2\pi\sqrt g$
+would be about $0.628$ at $g=10^{-2}$, far above the observed collective gap.
+
+\section{Motion and its materials interpretation}
+The full nonlinear trajectories make this distinction observable
+(Fig.~\ref{fig:motion}; Supplementary Movies S1 and S2).
+At weak confinement the five cores advance by a mean $12.000119b$ during the
+observation window. At strong confinement they oscillate within bounded
+ranges, with a largest absolute individual displacement $0.177243b$.
+These curves follow integrated configurations, not imposed animations of
+linear modes.
+
+Reducing the strong-confinement kick gives angular frequencies
+$0.01651438$, $0.01765963$, $0.01791816$, and $0.01798136$.
+The three smallest kicks extrapolate against $V^2$ to $0.01800338$,
+within $0.0061\%$ of the independent Hessian prediction $0.01800229$.
+This finite-cell amplitude check connects equilibrium curvature directly
+to actual collective oscillations.
+Relative excitation-energy drift stays below $8.1\times10^{-7}$;
+halving the step changes tracked cores by less than $6.2\times10^{-7}b$.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig3_motion.pdf}
+\caption{Actual conservative motion and its harmonic limit at $N=643$, $j=5$.
+(a,b) Individual core displacements (thin) and their mean (thick) after matched-speed
+kicks; the vertical scales differ.
+(c) Weak-confinement bond density near one core; the white line tracks its
+half-integer crossing.
+(d) Smaller kicks approach the Hessian frequency. The dotted fit uses the
+three smallest amplitudes. Travel after a finite kick does not measure a
+zero-force depinning threshold.}
+\label{fig:motion}
+\end{figure*}
+
+A useful caution comes from the intermediate coupling $g=0.00237137$.
+It has positive local curvature, yet its cores travel $12.096726b$ after the
+same finite kick. Its small-amplitude period is approximately
+$8.9\times10^5$, far longer than the trajectory window. Finite-energy
+transport consequently cannot establish gaplessness or a zero-force
+depinning threshold.
+
+For materials design, the central implication is the separation between
+retaining an ordered structure and controlling its ability to accommodate
+collective displacement. Within this reference model, tuning the ratio
+$V_0/(Kb^2)$ changes the low-frequency restoring response without eliminating
+the discommensuration array. A prospective implementation would require
+identifiable competing periods, adjustable coherent locking, and smectic
+order that survives the adjustment. Strain or photoresponsive networks
+motivate possible control mechanisms, but their effects cannot yet be
+converted into the model's $g$.
+
+Experimentally, static scattering would establish organisation, whereas
+frequency-dependent mechanical response would test collective locking.
+The present point-coordinate intensities and conservative frequencies do
+not predict calibrated diffraction or liquid-crystal line shapes.
+Director relaxation, transverse motion, flow, and dissipation require
+additional modelling \cite{martin}. The pinning mechanism is consistent
+with established Aubry physics; its application here is the joint structural,
+mode-resolved, and nonlinear test of the proposed smectic-A setting.
+
+\section{Conclusion}
+Coherent confinement provides a possible way to control collective motion
+within a layered material while preserving organised discommensurations.
+Our zero-temperature registry-chain calculations distinguish very soft
+translation from resolved local pinning through structure, mode character,
+and independently validated nonlinear motion. This identifies collective
+locking as a materials-design consideration beyond structural order alone.
+Realising the mechanism in a specific smectic-A system requires a microscopic
+confinement model and its dissipative dynamics. Exact irrational-limit
+gaplessness, a thermodynamic pinning threshold, transition order, and
+excitation lifetimes remain open.
+
+\section{Conflicts of interest}
+The authors' conflict-of-interest declaration is to be confirmed before submission.
+
+\section{Funding}
+Funding information is to be confirmed by the authors before submission.
+
+\section{Data availability}
+The numerical source, saved states, trajectories, and figure data are retained
+in the authors' reproducibility archive. A public code/data archive identifier
+will be supplied before submission.
+
+\section{Acknowledgements}
+OpenAI Codex (GPT-6.1 Sol) assisted with numerical software, analysis,
+visualisation, and manuscript preparation. Available model provenance and
+validation procedures are documented in the SM; the human authors retain
+responsibility for the scientific interpretation and final article.
+
+\bibliographystyle{oup-epl-unsrt}
+\bibliography{references}
+\end{document}

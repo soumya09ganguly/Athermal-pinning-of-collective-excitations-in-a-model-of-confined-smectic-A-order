@@ -1,0 +1,33 @@
+{
+  "checks": {
+    "class_byte_identical": true,
+    "visible_citations": true,
+    "14_references": true,
+    "citation_order": true,
+    "initials": true,
+    "first3_et_al": true,
+    "page_elision": true,
+    "leading_zero_article_number": true,
+    "doi_visible": true,
+    "no_undefined_citations": true,
+    "no_tex_error": true
+  },
+  "reference_keys": [
+    "martin",
+    "AdamsWarner2005",
+    "AubryLeDaeron1983",
+    "Cepas2024",
+    "LiuNocedal1989",
+    "degennes",
+    "Olmsted",
+    "Stannarius2006",
+    "BeyerZentel2005",
+    "Leheny2003",
+    "Radzihovsky",
+    "Braun",
+    "PeyrardAubry1983",
+    "BhartiDeb2022"
+  ],
+  "pdf_sha256": "1b3c47db85b334794d8284339452e8ced2ec3f1f0176606cf2e7247616228a96",
+  "rendered_visual_inspection": "minimal.png; all bibliography and citation fields visible"
+}

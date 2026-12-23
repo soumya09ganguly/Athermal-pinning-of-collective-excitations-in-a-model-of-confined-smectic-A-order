@@ -1,0 +1,489 @@
+{
+  "completed_utc": "2026-12-23T04:20:17.455972+00:00",
+  "input_manifest_sha256": "485176291970b9e3e8a4c83efb9f02e5cf7b26a7897a372a073796b6b3953414",
+  "limitations": [
+    "CPU validation; optional CUDA test skipped. No research-GPU speedup claim.",
+    "Frozen-input archival comparisons and fresh-search validation are distinct.",
+    "No manuscript TeX rebuild was performed; original PDFs and editable supplied support are retained.",
+    "Historical report templates may retain their original footer dates; new timestamps are in generated provenance.",
+    "Finite multistart searches, signed unresolved modes and empirical resolution limits retain their original scientific interpretation."
+  ],
+  "python": "3.14.4",
+  "records": [
+    {
+      "counts": {
+        "C_equilibrium_contract": 6,
+        "C_scientific": 31,
+        "Python_run": 174,
+        "Python_skipped_optional_CUDA": 1,
+        "failures": 0
+      },
+      "name": "original_software_checks",
+      "output_path": "CHECKS.json",
+      "output_sha256": "ae60af3c84bd90258e44499fe7d2d1ed73015679d63b2f17533a2d49756b6e44",
+      "scope": "Original unchanged C and Python tests; CPU environment.",
+      "status": "PASS"
+    },
+    {
+      "counts": {
+        "C": 31,
+        "analysis": 7
+      },
+      "name": "stage1",
+      "output_path": "stage1/results.json",
+      "output_sha256": "42407ea27d1d98d1e66ae7fc564dab92b31f5bf3a96d0b8fb9ebbaa1ac70b951",
+      "scope": "Fresh complete original baseline and plots.",
+      "status": "PASS"
+    },
+    {
+      "counts": {
+        "cases": 3,
+        "passed": 51,
+        "total": 51
+      },
+      "name": "dynamics",
+      "output_path": "dynamics/checks.json",
+      "output_sha256": "4f8c0c9b1742d64d7e503ded1fd2d2753e942dd60422aa7ecfee2e39242cfc1f",
+      "scope": "Fresh original propagation controls from exact supplied small inputs.",
+      "status": "PASS"
+    },
+    {
+      "counts": {
+        "attempts": 3847,
+        "checks": 463,
+        "sectors": 204
+      },
+      "name": "stage2_full",
+      "output_path": "EQUILIBRIUM_full.json",
+      "output_sha256": "6e70266a7da3077b2de573e44339902dcac1f8ab6cf2614c30b1820727f8d771",
+      "scope": "Fresh original C multistart search, stability and analysis.",
+      "status": "PASS"
+    },
+    {
+      "counts": {
+        "attempts": 20,
+        "checks": 8,
+        "sectors": 2
+      },
+      "name": "stage2_extension",
+      "output_path": "EQUILIBRIUM_extension.json",
+      "output_sha256": "e2968401c029129174dd496c2b2177fde4a5fd0dc7346965321fee8ce7fdf62c",
+      "scope": "Fresh original C multistart search, stability and analysis.",
+      "status": "PASS"
+    },
+    {
+      "counts": {
+        "all_pass": true,
+        "archived_comparisons": 28,
+        "checks": 756,
+        "largest_signed_eigenvalue_gap": 8.71987888114307e-14,
+        "no_lifetime_or_critical_scaling": true,
+        "passed": 756,
+        "states": 28
+      },
+      "name": "pinning_spectrum",
+      "output_path": "pinning/spectrum/full_sparse_cpu/PUBLIC_CHECKS.json",
+      "output_sha256": "dec7e2f3b6fdc80722561a425b586e6ea8b31a9fb3d1eaebcd5aa1d8c716dc95",
+      "scope": "Fresh FP64 CPU spectra on fixed original coordinates.",
+      "status": "PASS"
+    },
+    {
+      "counts": {
+        "all_pass": true,
+        "attempts": 324,
+        "checks": 756,
+        "no_lifetime_or_critical_scaling": true,
+        "passed": 756,
+        "states": 28
+      },
+      "name": "pinning_campaign",
+      "output_path": "pinning/campaign/full_sparse_cpu/PUBLIC_CHECKS.json",
+      "output_sha256": "0173eaa69c90dfde951494d7b2de4723d311a25f3f4452b6456b80307d270095",
+      "scope": "Fresh original multistart coordinates, refinements, physical spectra and modes.",
+      "status": "PASS"
+    },
+    {
+      "counts": {
+        "all_pass": true,
+        "checks": 1820,
+        "derived_checks": 84,
+        "derived_passed": 84,
+        "passed": 1820,
+        "states": 28
+      },
+      "name": "corrugation",
+      "output_path": "pinning/campaign/full_sparse_cpu/phases.json",
+      "output_sha256": "e577b72b8f956e04685d76e42475960563f6474f2cd0e24aeae337de0cf4a866",
+      "scope": "Original numerical checks; immutable controls explicitly reuse the exact sealed historical reference.",
+      "status": "PASS"
+    },
+    {
+      "counts": {
+        "all_passed": true,
+        "check_count": 229,
+        "failed_check_count": 0,
+        "passed_check_count": 229,
+        "scope": "Analytic harmonic/physical-diffraction controls and immutable saved Stage 3 reference; no minimization, lifetime measurement or critical-window fit.",
+        "wall_seconds": 13.058879526986857
+      },
+      "name": "analytic_and_immutable_controls",
+      "output_path": "pinning/campaign/full_sparse_cpu/validation/controls/controls.json",
+      "output_sha256": "5bccf9ea7c1f9fad3059b7dba1873d47e221c47e436ce1f3b61ac5120a2a3b2f",
+      "scope": "Original numerical checks; immutable controls explicitly reuse the exact sealed historical reference.",
+      "status": "PASS"
+    },
+    {
+      "counts": {
+        "actual_g_values": [
+          0.0001,
+          0.001,
+          0.001333521432163324,
+          0.001778279410038923,
+          0.002371373705661655,
+          0.0031622776601683794,
+          0.01
+        ],
+        "all_passed": true,
+        "check_count": 24535,
+        "configured_g_values": [
+          0.0001,
+          0.001,
+          0.01,
+          0.0031622776601683794,
+          0.001778279410038923,
+          0.001333521432163324,
+          0.002371373705661655
+        ],
+        "equilibrium_states": 28,
+        "failed_check_count": 0,
+        "mode_files": 140,
+        "passed_check_count": 24535,
+        "phase_points": 588,
+        "phase_states": 28,
+        "spectral_states": 28,
+        "states_per_g": {
+          "0.0001": 4,
+          "0.001": 4,
+          "0.001333521432163324": 4,
+          "0.001778279410038923": 4,
+          "0.002371373705661655": 4,
+          "0.0031622776601683794": 4,
+          "0.01": 4
+        },
+        "wall_seconds": 10.80835345700325
+      },
+      "name": "independent_pinning_audit",
+      "output_path": "pinning/campaign/full_sparse_cpu/validation/audit_final.json",
+      "output_sha256": "c8b66f71cd2141bbed3a6813ba66e75d64b22edb1e36ad4497bfd0dde161a106",
+      "scope": "Original numerical checks; immutable controls explicitly reuse the exact sealed historical reference.",
+      "status": "PASS"
+    },
+    {
+      "counts": {
+        "checks": 84,
+        "passed": 84
+      },
+      "name": "pinning_derived",
+      "output_path": "pinning/campaign/full_sparse_cpu/phases.json",
+      "output_sha256": "e577b72b8f956e04685d76e42475960563f6474f2cd0e24aeae337de0cf4a866",
+      "scope": "Original small-q, static response and local curvature diagnostics.",
+      "status": "PASS"
+    },
+    {
+      "counts": {
+        "outputs": 31,
+        "preliminary": false
+      },
+      "name": "pinning_final_report",
+      "output_path": "pinning/campaign/full_sparse_cpu/report/report_manifest.json",
+      "output_sha256": "22939d1ccd4baec7c3402175d5aa032b16717b89e82c023e3511b3e9792b3f20",
+      "scope": "Original report after independent final audit; no historical certificate reissued.",
+      "status": "PASS"
+    },
+    {
+      "counts": {
+        "cases": 14,
+        "independent_checks": 546,
+        "maximum_archived_primary_gap": 0.0,
+        "original_checks": 50
+      },
+      "name": "motion_full",
+      "output_path": "motion/full/PUBLIC_CHECKS.json",
+      "output_sha256": "6ccfd27687fd8e9b61fb0a4f7e496e5f4614032aa58a165c3725050a91cb5c94",
+      "scope": "All original fourteen cases to reduced time 4000, with original controls. exact archived equilibrium/mode inputs",
+      "status": "PASS"
+    },
+    {
+      "counts": {
+        "cases": 14,
+        "independent_checks": 546,
+        "original_checks": 50
+      },
+      "name": "motion_from_fresh_pinning",
+      "output_path": "motion/from_fresh_pinning/PUBLIC_CHECKS.json",
+      "output_sha256": "072c7bdd3df5b1fc008e2697feb5980f830323b3179e058507ce05c0416cf468",
+      "scope": "All original fourteen cases to reduced time 4000, with original controls. fresh independently regenerated equilibrium/mode inputs",
+      "status": "PASS"
+    },
+    {
+      "counts": {
+        "failed": 0,
+        "group": "S1",
+        "passed": 4465,
+        "total": 4465
+      },
+      "name": "movie_S1",
+      "output_path": "movies/PUBLIC_SCOPE_S1.json",
+      "output_sha256": "7db97c250689cc1bab3058d68d43038a2bbc87f52ef866a08d15a48385cbface",
+      "scope": "Original full renderer and 4465-check independent audit completed; metadata receipt finalized after fixing its public output filename.",
+      "status": "PASS"
+    },
+    {
+      "counts": {
+        "group": "S2"
+      },
+      "name": "movie_S2",
+      "output_path": "movies/PUBLIC_SCOPE_S2.json",
+      "output_sha256": "e47afde2f0fc1acd0764c6b75994dc6bb1ed208efb6b884e17eae8ac9c9365e9",
+      "scope": "Fresh full nonlinear C trajectories, original frame selection and renderers. Encoder bytes can vary across environments.",
+      "status": "PASS"
+    },
+    {
+      "counts": {
+        "cells": 18,
+        "checks": 54
+      },
+      "name": "precision",
+      "output_path": "precision/precision_reference.json",
+      "output_sha256": "d6e5ee7409a4e8a46417904dd6b04552363c2ac8bff54961957d3a572f4b0a1f",
+      "scope": "Original separate arbitrary-precision restricted stationary reference; no production library replacement.",
+      "status": "PASS"
+    },
+    {
+      "counts": {
+        "accepted_CSV_tables": 13,
+        "main_figures": 3,
+        "retained_supplementary_vectors": 3
+      },
+      "name": "paper_replot",
+      "output_path": "replot/PUBLIC_SCOPE.json",
+      "output_sha256": "a6c2d296e814604ef91e6c696264ea59a1240bf0f5f1236add6eee9ff21543e5",
+      "scope": "Original programme redraws three main numerical figures from accepted tables; three supplementary vector figures retained unchanged. No new scientific simulation.",
+      "status": "PASS"
+    },
+    {
+      "counts": {
+        "extensions": {
+          "attempts": 4864,
+          "cold_wall_seconds": 1640.504298856009,
+          "continuation_wall_seconds": 377.6340318490111,
+          "failed_force": 90,
+          "gpu_ownership": "One serialized parent process; CPU workers have one BLAS thread each.",
+          "refinement_wall_seconds": 244.01723075899645,
+          "sectors": 348,
+          "total_wall_seconds": 2276.1854764539967,
+          "unstable": 69,
+          "workers": 2
+        },
+        "groups": 11,
+        "import_checks": 27687,
+        "independent_checks": 9687,
+        "production_checks": 15293,
+        "sector_coverage_complete": true,
+        "sectors": 556,
+        "validation_all_pass": true
+      },
+      "name": "stage3_complete",
+      "output_path": "transition/provenance.json",
+      "output_sha256": "0d8a717bd1bfdbe3c250f6db46c3bc82bf9fbb94fa03c9bdb72775fd425e30cf",
+      "scope": "Fresh Stage2 parents, original independent import, CPU extension, spatial/onset analysis, independent audit, report and seal.",
+      "status": "PASS"
+    },
+    {
+      "counts": {
+        "all_checks_passed": true,
+        "candidate_decay_records": 1,
+        "checks_passed": 5168,
+        "checks_total": 5168,
+        "conclusion": "No density-decay exponent is assigned without an independently validated decay length. A failure of applicability does not refute the quantum PT result.",
+        "correlation_records": 708,
+        "critical_candidate_records": 0,
+        "decay_status_counts": {
+          "candidate_decay_requires_cross_checks": 1,
+          "no_resolved_decay": 571,
+          "no_stable_exponential_envelope": 9,
+          "nonpositive_peak_envelope": 7,
+          "too_few_recurrences": 100,
+          "zero_variance": 20
+        },
+        "dominant_mode_matches_winding_hull": true,
+        "minimum_first_recurrence_hull": 0.9999999999999989,
+        "nu_estimate": null,
+        "nu_half_status": "not_identifiable_from_these_static_correlations",
+        "positive_hull_states": 72,
+        "positive_states": 172,
+        "states": 177,
+        "validated_correlation_lengths": 0,
+        "wall_seconds": 5.607240985991666
+      },
+      "name": "density",
+      "output_path": "density/results.json",
+      "output_sha256": "595f4253e63dae8c9e1fdc5485fa58530eec4ec302ffd4fd1a6afc58dcf534e1",
+      "scope": "Original static deterministic correlation analysis of fresh Stage3 states; no validated length or exponent invented.",
+      "status": "PASS"
+    },
+    {
+      "counts": {
+        "peak_process_RSS_KiB": 355392,
+        "records": [
+          {
+            "N": 128,
+            "backend": "dense_cpu",
+            "comparison_limit": 2.197392088021787e-11,
+            "dense_banded_max_eigenvalue_gap": 3.885780586188048e-16,
+            "g": 0.01,
+            "input": "experiments/motion/reference_project/runs/stage02_equilibrium/attempts/N128_jp0_g0d01__000_uniform/final.csv",
+            "input_sha256": "b3a990615baa142f65dd17afeab3948cc02d20848d878cb2ea0ad739e75b65a3",
+            "j": 0,
+            "lambda0": 0.39478417604357435,
+            "original_validation": {
+              "orthogonality_acceptance": 1e-10,
+              "orthogonality_error": 8.881784197001252e-16,
+              "passed": true,
+              "residual_acceptance": 4.394784176043574e-11,
+              "residual_max": 2.650934362579764e-15,
+              "residual_method": "independent cyclic matrix-free application",
+              "signed_lowest_selection": "complete dense symmetric spectrum"
+            },
+            "seconds": 0.0029739649908151478
+          },
+          {
+            "N": 128,
+            "backend": "sparse_cpu",
+            "comparison_limit": 2.197392088021787e-11,
+            "dense_banded_max_eigenvalue_gap": 3.885780586188048e-16,
+            "g": 0.01,
+            "input": "experiments/motion/reference_project/runs/stage02_equilibrium/attempts/N128_jp0_g0d01__000_uniform/final.csv",
+            "input_sha256": "b3a990615baa142f65dd17afeab3948cc02d20848d878cb2ea0ad739e75b65a3",
+            "j": 0,
+            "lambda0": 0.39478417604357396,
+            "original_validation": {
+              "orthogonality_acceptance": 1e-10,
+              "orthogonality_error": 7.357289825213725e-15,
+              "passed": true,
+              "residual_acceptance": 4.394784176043574e-11,
+              "residual_max": 1.0674292876079e-15,
+              "residual_method": "independent cyclic matrix-free application",
+              "signed_lowest_selection": "selected-index symmetric banded LAPACK"
+            },
+            "seconds": 0.14137958399078343
+          },
+          {
+            "N": 643,
+            "backend": "dense_cpu",
+            "comparison_limit": 2.0019739208802178e-11,
+            "dense_banded_max_eigenvalue_gap": 4.2288048740903375e-14,
+            "g": 0.0001,
+            "input": "experiments/pinning/states/N643_jp5_g0d0001.csv",
+            "input_sha256": "388a8f2fd6d25707b36b3be91bab23f2cbaeb13deb3ae6b5ef39fbf042ffd1a8",
+            "j": 5,
+            "lambda0": 1.2100284477830397e-15,
+            "original_validation": {
+              "orthogonality_acceptance": 1e-10,
+              "orthogonality_error": 1.609823385706477e-15,
+              "passed": true,
+              "residual_acceptance": 1.463455681830487e-10,
+              "residual_max": 9.948241333439953e-15,
+              "residual_method": "independent cyclic matrix-free application",
+              "signed_lowest_selection": "complete dense symmetric spectrum"
+            },
+            "seconds": 0.09489646999281831
+          },
+          {
+            "N": 643,
+            "backend": "sparse_cpu",
+            "comparison_limit": 2.0019739208802178e-11,
+            "dense_banded_max_eigenvalue_gap": 4.2288048740903375e-14,
+            "g": 0.0001,
+            "input": "experiments/pinning/states/N643_jp5_g0d0001.csv",
+            "input_sha256": "388a8f2fd6d25707b36b3be91bab23f2cbaeb13deb3ae6b5ef39fbf042ffd1a8",
+            "j": 5,
+            "lambda0": 3.208544541166703e-14,
+            "original_validation": {
+              "orthogonality_acceptance": 1e-10,
+              "orthogonality_error": 2.398081733190338e-14,
+              "passed": true,
+              "residual_acceptance": 1.463455681830487e-10,
+              "residual_max": 4.500862046949516e-14,
+              "residual_method": "independent cyclic matrix-free application",
+              "signed_lowest_selection": "selected-index symmetric banded LAPACK"
+            },
+            "seconds": 0.041136619009193964
+          },
+          {
+            "N": 2701,
+            "backend": "dense_cpu",
+            "comparison_limit": 2.197392088021787e-11,
+            "dense_banded_max_eigenvalue_gap": 9.955442503359335e-14,
+            "g": 0.01,
+            "input": "experiments/pinning/states/N2701_jp21_g0d01.csv",
+            "input_sha256": "c3ebe5538d646ab6dc6ab315cbb5ad211ae704c3706ca433e9bf0a033b8403fc",
+            "j": 21,
+            "lambda0": 0.0003240826147116668,
+            "original_validation": {
+              "orthogonality_acceptance": 1.5353407434304245e-10,
+              "orthogonality_error": 3.608224830031759e-15,
+              "passed": true,
+              "residual_acceptance": 6.747491204063007e-10,
+              "residual_max": 1.7215420223432415e-14,
+              "residual_method": "independent cyclic matrix-free application",
+              "signed_lowest_selection": "complete dense symmetric spectrum"
+            },
+            "seconds": 5.701583278991166
+          },
+          {
+            "N": 2701,
+            "backend": "sparse_cpu",
+            "comparison_limit": 2.197392088021787e-11,
+            "dense_banded_max_eigenvalue_gap": 9.955442503359335e-14,
+            "g": 0.01,
+            "input": "experiments/pinning/states/N2701_jp21_g0d01.csv",
+            "input_sha256": "c3ebe5538d646ab6dc6ab315cbb5ad211ae704c3706ca433e9bf0a033b8403fc",
+            "j": 21,
+            "lambda0": 0.0003240826147280496,
+            "original_validation": {
+              "orthogonality_acceptance": 1.5353407434304245e-10,
+              "orthogonality_error": 5.81756864903582e-14,
+              "passed": true,
+              "residual_acceptance": 6.747491204063007e-10,
+              "residual_max": 1.0160797519462403e-13,
+              "residual_method": "independent cyclic matrix-free application",
+              "signed_lowest_selection": "selected-index symmetric banded LAPACK"
+            },
+            "seconds": 3.9394931759889005
+          }
+        ],
+        "sizes": [
+          128,
+          643,
+          2701
+        ]
+      },
+      "name": "dedicated_CPU_comparison",
+      "output_path": "clean-checkout/generated/benchmark/RESULTS.json",
+      "output_sha256": "945ec01e1a862decdf4bc05b9a0295f69d46cf7ad2b7bdd4d94a16e78aa5af75",
+      "scope": "One observed solve per case/backend, including first-use setup. Timings are not universal speedup guarantees; no new relaxation or GPU claim.",
+      "status": "PASS"
+    },
+    {
+      "name": "clean_checkout",
+      "original_checks_sha256": "9170a52497c9d76bc5358b1deb3c21de5c0483cf5e3e2349bb40abc2cb0657c3",
+      "scope": "Selected files committed in a separate Git checkout; source/input verification, original science checks, smoke motion/pinning, immutable controls, replot and table extraction passed. Final seal and all ten package checks are verified separately after this record is written.",
+      "status": "PASS"
+    }
+  ],
+  "schema_version": 1,
+  "scientific_sources_changed": false,
+  "source_manifest_sha256": "6cc60ef04b0159ec67de44aa0772d5120f3706367bf1e46f24ba5a0ac64f2c84",
+  "status": "PASS"
+}

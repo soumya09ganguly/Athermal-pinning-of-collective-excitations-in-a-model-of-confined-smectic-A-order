@@ -1,0 +1,136 @@
+% Input fragment. Requires amsmath, amssymb, mathrsfs.
+% Numerical values: stage04_motion_pilot/motion_results.json, final 14 cases.
+\section{What the nonlinear trajectories add to the spectral interpretation}
+\label{sec:mi_motion}
+
+The new simulations make the collective coordinates visible and test whether
+the harmonic interpretation predicts actual small-amplitude motion. They
+integrate the complete, unforced nonlinear FK equations with the existing C
+velocity-Verlet driver. No eigenvector-derived frames are imposed after
+initialization. The cell has $(N,j)=(643,5)$, with three couplings taken from
+the preserved equilibrium campaign. All runs last $\tau=4000$, with the base
+step $\Delta\tau=0.1$ and saved interval $5$. The main trajectories are
+repeated at half the step; smaller kicks and zero-kick controls test amplitude
+dependence and equilibrium drift. There are fourteen cases in total.
+
+\subsection{A controlled kick to the soliton pattern}
+
+The initial positions are the saved relaxed equilibrium. The profile-shift
+tangent is projected onto its complete low-$j$ translation band; the real
+projected vector is then normalized by the mean initial speed of the
+half-integer core crossings. Calling this geometric shape $\boldsymbol w$,
+the initialization is
+\begin{equation}
+ \boldsymbol u(0)=\boldsymbol u^{(0)},
+ \qquad\dot{\boldsymbol u}(0)=v_0\boldsymbol w,
+ \qquad v_0=0.003
+ \label{eq:mi_kick}
+\end{equation}
+for the principal comparison. The core positions are extracted independently
+from every trajectory frame and unwrapped in particle-label space. Thus the
+movie depicts motion of the localized strain/registration pattern, rather
+than identifying one particle as a soliton. The reported displacements are
+in particle-label sites, and are not a statement that individual particles
+have all advanced by the same amount.
+
+A one-coordinate approximation explains both the spectrum and the kick.
+Write $\boldsymbol u\simeq\boldsymbol U(a)$, where $a$ advances the soliton
+pattern, and $\partial_a\boldsymbol U\simeq\boldsymbol w$ at the initial
+minimum. Its reduced Lagrangian is
+\begin{align}
+ \mathscr L_a&\simeq\frac12 I(a)\dot a^2-V(a),
+ &I(0)&=\sum_n w_n^2,
+ \label{eq:mi_collective_lagrangian}\\
+ V(a)&=V(0)+\frac12\kappa_a a^2+\cdots,
+ &\Delta^2&\simeq\frac{\kappa_a}{I(0)}.
+ \label{eq:mi_gap}
+\end{align}
+This reduction is approximate: deformation and other modes can participate
+in the full dynamics. Nevertheless, it identifies the relevant quantities.
+The gap measures local restoring curvature divided by collective inertia;
+the initial kinetic energy is $I(0)v_0^2/2$. The normalization gives equal
+initial core speeds across couplings, not equal kinetic energies. The actual
+injected energies are approximately $2.90\times10^{-7}$,
+$1.42\times10^{-6}$ and $3.16\times10^{-6}$ at $g=10^{-4}$,
+$0.0023713737$ and $10^{-2}$, respectively, in units of $Kb^2$.
+
+\subsection{Running motion, bounded motion and an important intermediate case}
+
+At $g=10^{-4}$ the mean core displacement reaches $12.0001$ sites. Halving
+the initial speed gives $6.00007$ sites over the same interval, close to the
+ballistic expectation $a\simeq v_0\tau$. The five cores move coherently.
+The zero-kick run remains stationary to approximately $10^{-12}$ sites.
+Together with the resolved finite-$q$ dispersion and unresolved zero-$q$
+gap, this is consistent with a very soft, mobile collective phase on the
+sampled scales. It does not prove an exactly zero irrational-limit barrier.
+
+At $g=10^{-2}$ the same initial core speed produces bounded oscillations,
+with maximum core displacement about $0.1772$ sites. The pattern moves back
+and forth about its original registration. This is the expected real-space
+consequence of a restoring force. The most direct comparison with the
+Hessian requires reducing the kick, because $0.1772$ sites is not
+infinitesimal.
+
+The intermediate coupling $g=0.0023713737$ is particularly instructive. Its
+equilibrium translation band has a resolved positive gap
+$\Omega_0\simeq7.04\times10^{-6}$, yet the finite kick produces a net
+displacement of $12.0967$ sites. Halving the speed gives $6.04837$ sites.
+This is compatible with the positive local curvature: a finite-energy
+trajectory can travel across a shallow nonlinear landscape. Moreover, the
+corresponding linear oscillation period is about $8.9\times10^5$, much
+longer than the observation window. Motion in this run must therefore be
+described as finite-kick mobility over the measured time, not proof that its
+gap or static depinning threshold vanishes.
+
+\subsection{A direct dynamic check of the Hessian frequency}
+
+At strong coupling the bounded motion permits a quantitative frequency test.
+Positive-going zero crossings of the mean core displacement give
+\begin{center}
+\begin{tabular}{rrr}
+\hline
+Initial core speed $v_0$ & Measured $\Omega$ & Difference from Hessian\\
+\hline
+$0.003$ & $0.01651438$ & $-8.27\%$\\
+$0.0015$ & $0.01765963$ & $-1.90\%$\\
+$0.00075$ & $0.01791816$ & $-0.467\%$\\
+$0.000375$ & $0.01798136$ & $-0.116\%$\\
+\hline
+\end{tabular}
+\end{center}
+The Hessian predicts $\Omega_0=0.01800229$. The progression toward that
+value as amplitude decreases is the expected connection between nonlinear
+motion and its linearization. The downward finite-amplitude frequency shift
+is consistent with softening of the explored local phase potential; it is
+not evidence that the Hessian eigenvalue is incorrect. A linear extrapolation
+of the three smallest-kick frequencies against $v_0^2$ gives
+$\Omega(v_0\to0)\simeq0.01800338$, within $6.1\times10^{-5}$ relative of
+the Hessian value. This is a fixed-cell amplitude check, with no
+thermodynamic or universal-exponent inference.
+
+Halving the step changes the principal center tracks by at most
+$6.2\times10^{-7}$ sites across the three couplings. The maximum relative
+drift of the injected excitation energy is below $8.1\times10^{-7}$ in the
+nonzero-kick runs. Excitation energy is evaluated as a difference using
+stable identities, rather than subtracting two much larger total energies.
+These controls support interpreting the visible contrast as physical
+motion of the simulated system rather than integration drift.
+
+\subsection{What ``gap vanishing and subsequent depinning'' can mean here}
+
+The figures can show the resolved gap decreasing as $g$ is lowered and then
+entering the numerical sensitivity band. The movies can independently show
+bounded versus running motion under a stated kick. Their combination is
+useful evidence, but it must retain those two meanings. Neither an unresolved
+gap nor a running finite-energy trajectory proves a vanishing static
+depinning force. A true zero-threshold claim would require an additional
+controlled force/branch study and appropriate size and precision limits.
+The earlier fixed-mean curves are not certified migration barriers and
+cannot supply that missing proof.
+
+Thus we now have actual visual and quantitative validation of local pinning
+at strong coupling, and finite-kick mobility at weak and intermediate
+couplings. The intermediate case prevents an oversimplified identification
+of every running trajectory with a gapless phase. No lifetime, thermal
+stability, mismatch-driven transition order, or critical-window exponent is
+extracted from these conservative trajectories.

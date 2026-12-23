@@ -1,0 +1,181 @@
+--- official/oup-plain.bst
++++ oup-epl-unsrt.bst
+@@ -1,3 +1,8 @@
++% Local derivative 2026-11-11 of OUP General Template v1.5 oup-plain.bst.
++% Renamed per original copyright conditions (preserved below).
++% Modifications: citation order, SCIMED author initials and first-three et al.,
++% article year;volume:pages and DOI. Article title output preserved.
++% Exact functional changes reproducible with adapt_bst.py; see TEMPLATE_NOTES.md.
+ % BibTeX standard bibliography style `oup-plain'
+    % Version 0.99b (8-Dec-10 release) for BibTeX versions 0.99a or later.
+    % Copyright (C) 1984, 1985, 1988, 2010 Howard Trickey and Oren Patashnik.
+@@ -11,6 +16,8 @@
+ ENTRY
+   { address
+     author
++    doi
++    url
+     booktitle
+     chapter
+     edition
+@@ -186,29 +193,17 @@
+ { 's :=
+   #1 'nameptr :=
+   s num.names$ 'numnames :=
+-  numnames 'namesleft :=
++  numnames #3 > { #3 } { numnames } if$ 'namesleft :=
++  ""
+     { namesleft #0 > }
+-    { s nameptr "{ff~}{vv~}{ll}{, jj}" format.name$ 't :=
+-      nameptr #1 >
+-        { namesleft #1 >
+-            { ", " * t * }
+-            { numnames #2 >
+-                { "," * }
+-                'skip$
+-              if$
+-              t "others" =
+-                { " et~al." * }
+-                { " and " * t * }
+-              if$
+-            }
+-          if$
+-        }
+-        't
+-      if$
++    { s nameptr "{vv~}{ll}{ jj}{ f{}}" format.name$ 't :=
++      nameptr #1 > { ", " * } 'skip$ if$
++      t *
+       nameptr #1 + 'nameptr :=
+       namesleft #1 - 'namesleft :=
+     }
+   while$
++  numnames #3 > { " et~al." * } 'skip$ if$
+ }
+ 
+ FUNCTION {format.authors}
+@@ -535,20 +530,64 @@
+   " \cite{" * crossref * "}" *
+ }
+ 
++STRINGS { page.first page.last page.rest }
++INTEGERS { page.prefix page.keep page.nfirst page.nlast }
++FUNCTION {format.scimed.pages}
++{ pages empty$ { "" }
++  { pages 'page.rest :=
++    "" 'page.first :=
++    { page.rest empty$ not
++      page.rest #1 #1 substring$ "-" = not and }
++    { page.first page.rest #1 #1 substring$ * 'page.first :=
++      page.rest #2 global.max$ substring$ 'page.rest := }
++    while$
++    page.rest empty$ { pages }
++    { { page.rest #1 #1 substring$ "-" = }
++      { page.rest #2 global.max$ substring$ 'page.rest := }
++      while$
++      page.rest 'page.last :=
++      page.first text.length$ 'page.nfirst :=
++      page.last text.length$ 'page.nlast :=
++      #0 'page.prefix :=
++      page.nfirst page.nlast =
++      { { page.prefix page.nlast #1 - <
++          page.first page.prefix #1 + #1 substring$
++          page.last page.prefix #1 + #1 substring$ = and }
++        { page.prefix #1 + 'page.prefix := }
++        while$
++        page.nlast page.prefix - 'page.keep :=
++        page.keep #1 = page.nlast #1 > and
++        { page.last page.nlast #1 - #1 substring$ "1" =
++          { page.prefix #1 - 'page.prefix := }
++          'skip$ if$
++        } 'skip$ if$
++      } 'skip$ if$
++      page.first "--" *
++      page.last page.prefix #1 + global.max$ substring$ *
++    } if$
++  } if$
++}
++
+ FUNCTION {article}
+ { output.bibitem
+   format.authors "author" output.check
+   new.block
+   format.title "title" output.check
+   new.block
+-  crossref missing$
+-    { journal emphasize "journal" output.check
+-      format.vol.num.pages output
+-      format.date "year" output.check
+-    }
+-    { format.article.crossref output.nonnull
+-      format.pages output
+-    }
++  journal emphasize " " * year *
++  volume empty$
++    'skip$
++    { ";" * volume * }
++  if$
++  pages empty$
++    'skip$
++    { ":" * format.scimed.pages * }
++  if$
++  "journal/year" output.check
++  new.block
++  doi empty$
++    'skip$
++    { "\url{https://doi.org/" doi * "}" * output }
+   if$
+   new.block
+   note output
+@@ -557,31 +596,19 @@
+ 
+ FUNCTION {book}
+ { output.bibitem
+-  author empty$
+-    { format.editors "author and editor" output.check }
+-    { format.authors output.nonnull
+-      crossref missing$
+-        { "author and editor" editor either.or.check }
+-        'skip$
+-      if$
+-    }
+-  if$
++  format.authors "author" output.check
+   new.block
+   format.btitle "title" output.check
+-  crossref missing$
+-    { format.bvolume output
+-      new.block
+-      format.number.series output
+-      new.sentence
+-      publisher "publisher" output.check
+-      address output
+-    }
+-    { new.block
+-      format.book.crossref output.nonnull
+-    }
+-  if$
+-  format.edition output
+-  format.date "year" output.check
++  edition empty$ 'skip$
++    { edition "2" = { "2nd edn" }
++      { edition "3" = { "3rd edn" } { edition "th edn" * } if$ } if$
++      output } if$
++  new.block
++  address empty$ { publisher }
++    { address ": " * publisher * } if$
++  ", " * year * "publisher/year" output.check
++  new.block
++  doi empty$ 'skip$ { "\url{https://doi.org/" doi * "}" * output } if$
+   new.block
+   note output
+   fin.entry
+@@ -1048,7 +1075,7 @@
+ 
+ ITERATE {presort}
+ 
+-SORT
++% SORT omitted: EPL numbers references in citation order.
+ 
+ STRINGS { longest.label }
+ 

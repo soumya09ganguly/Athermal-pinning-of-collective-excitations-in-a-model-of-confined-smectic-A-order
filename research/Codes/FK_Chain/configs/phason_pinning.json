@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "stage": "04-phason-pinning",
+  "pairs": [
+    [
+      643,
+      5
+    ],
+    [
+      1029,
+      8
+    ],
+    [
+      1672,
+      13
+    ],
+    [
+      2701,
+      21
+    ]
+  ],
+  "g_values": [
+    0.0001,
+    0.001,
+    0.01
+  ],
+  "workers": 4,
+  "seed": 20261025,
+  "force_tolerance": 1e-12,
+  "refinement_tolerance": 2e-13,
+  "max_iterations": 60000,
+  "theta_values": [
+    0.0,
+    0.25,
+    0.5,
+    1.0,
+    3.141592653589793
+  ],
+  "guard": 4,
+  "target_density_expression": "1/(128+(sqrt(5)-1)/2)",
+  "target_density": 0.007774959459320216,
+  "q0_backend": "gpu_selected",
+  "scope": "Fixed-density T=0 harmonic modes, static physical density and relaxed mean-phase corrugation; no lifetimes or critical-window scaling."
+}

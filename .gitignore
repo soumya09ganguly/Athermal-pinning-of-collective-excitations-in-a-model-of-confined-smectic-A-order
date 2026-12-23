@@ -1,0 +1,11 @@
+.venv/
+generated/
+__pycache__/
+*.py[cod]
+*.o
+*.so
+*.a
+*.pending
+.DS_Store
+research/**/build/
+# Fixed indexed .npz/.csv inputs are intentionally tracked.

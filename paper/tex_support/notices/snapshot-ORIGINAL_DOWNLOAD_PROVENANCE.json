@@ -1,0 +1,30 @@
+[
+  {
+    "file": "texmf/downloads/revtex.zip",
+    "source_url": "https://ctan.math.illinois.edu/macros/latex/contrib/revtex.zip",
+    "sha256": "5a5ebc9831ae219b2bcf2f8b408dc07a55a9e244af1317f1f25ca187daa40d82",
+    "bytes": 6507631,
+    "retrieved_utc": "2026-10-27"
+  },
+  {
+    "file": "texmf/downloads/comment.sty",
+    "source_url": "https://ctan.math.illinois.edu/macros/latex/contrib/comment/comment.sty",
+    "sha256": "27b76432648ff0c428cc0f435d9caa015880fb7d7fc02fbce45f284451a7e7ab",
+    "bytes": 10197,
+    "retrieved_utc": "2026-10-27"
+  },
+  {
+    "file": "texmf/downloads/textcase.zip",
+    "source_url": "https://ctan.math.illinois.edu/macros/latex/contrib/textcase.zip",
+    "sha256": "6e3171538e7f3d66a2e2b53fe14068c418f43e1658421106daacb3ebd33dfc0d",
+    "bytes": 230215,
+    "retrieved_utc": "2026-10-27"
+  },
+  {
+    "file": "texmf/downloads/etoolbox.sty",
+    "source_url": "https://raw.githubusercontent.com/josephwright/etoolbox/main/etoolbox.sty",
+    "sha256": "e48026fcea59b4906d1fd47bde658cb5caf0a7928c45a45ea563b18d5b40ebd4",
+    "bytes": 46885,
+    "retrieved_utc": "2026-10-27"
+  }
+]

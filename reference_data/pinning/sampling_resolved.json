@@ -1,0 +1,58 @@
+{
+  "initial_config_g": [
+    0.0001,
+    0.001,
+    0.01
+  ],
+  "actual_g_values": [
+    0.0001,
+    0.001,
+    0.001333521432163324,
+    0.001778279410038923,
+    0.002371373705661655,
+    0.0031622776601683794,
+    0.01
+  ],
+  "pairs": [
+    [
+      643,
+      5
+    ],
+    [
+      1029,
+      8
+    ],
+    [
+      1672,
+      13
+    ],
+    [
+      2701,
+      21
+    ]
+  ],
+  "expected_states": 28,
+  "actual_states": 28,
+  "adaptive_requests": [
+    {
+      "created_utc": "2026-10-25T06:27:14.649743+00:00",
+      "g_values": [
+        0.0031622776601683794,
+        0.001778279410038923
+      ],
+      "source_sha256": "df71080999d0694f4536b1c7fdf1694070039476d708fc190d809b1af8e7db26",
+      "reason": "Adaptive coupling refinement between sampled weak and strong pinning regimes; not critical-mismatch scaling."
+    },
+    {
+      "created_utc": "2026-10-25T06:34:50.556683+00:00",
+      "g_values": [
+        0.001333521432163324,
+        0.002371373705661655
+      ],
+      "source_sha256": "7b033c619d8ab29c0ce75e1f12ab3e010061a6f705e6ffdac68d16344fe59718",
+      "reason": "Adaptive coupling refinement between sampled weak and strong pinning regimes; not critical-mismatch scaling."
+    }
+  ],
+  "target_density": 0.007774959459320216,
+  "scope": "Fixed-density T=0 harmonic modes, static physical density and relaxed mean-phase corrugation; no lifetimes or critical-window scaling."
+}

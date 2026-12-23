@@ -1,0 +1,2 @@
+# Optional MP4 encoder; GIF uses Pillow from the existing plotting environment.
+imageio-ffmpeg==0.6.0
