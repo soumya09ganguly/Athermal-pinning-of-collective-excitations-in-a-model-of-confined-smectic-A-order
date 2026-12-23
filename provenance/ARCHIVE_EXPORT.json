@@ -8849,14 +8849,14 @@
     {
       "archive_path": "Write-Up/EPL-Template/preview/EPL_Main.pdf",
       "bytes": 369716,
-      "public_path": "paper/EPL_Main.pdf",
+      "public_path": "paper/Main_Article.pdf",
       "role": "reader_document",
       "sha256": "5eb8c5333287e99a9668bcfbaee715907492fc52b88d363daa1d97653327efeb"
     },
     {
       "archive_path": "Write-Up/EPL-Template/preview/EPL_Supplementary.pdf",
       "bytes": 402273,
-      "public_path": "paper/EPL_Supplementary.pdf",
+      "public_path": "paper/Supplementary.pdf",
       "role": "reader_document",
       "sha256": "ed95bfb193ce8a6953ce67f42735c4f908bf50ffe7c12482b7681bb95ed88578"
     },

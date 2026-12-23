@@ -4,7 +4,7 @@ Selective source and data package for **Confinement-controlled collective pinnin
 
 The complete scientific archive is retained separately. This package preserves **771 selected original source/build-file paths**, including historical variants, and supplies compact inputs and published values. Large generated trajectories, minimization databases, complete mode libraries, duplicate review collections and archive bundles are regenerated locally.
 
-- [Main article](paper/EPL_Main.pdf) and [standalone supplement](paper/EPL_Supplementary.pdf): latest retained EPL author-review revision, 11 November 2026.
+- [Main manuscript](paper/Main_Article.pdf) and [standalone supplement](paper/Supplementary.pdf): retained revision dated 11 November 2026. The study has been submitted to EPL; final publication details are pending.
 - [Main figures](figures/main), [supplementary figures](figures/supplement), and [unrounded plotting tables](paper/evidence/figure_data).
 - Selected original movies: [S1, five solitons along the chain](movies/movie_S1.mp4) and [S2, weak/strong local registry motion](movies/movie_S2.mp4).
 - [Reproduction protocol](docs/REPRODUCTION.md), [campaign navigation](docs/CAMPAIGNS.md), [data policy](docs/DATA_AVAILABILITY.md), and [validation scope](docs/VALIDATION.md).

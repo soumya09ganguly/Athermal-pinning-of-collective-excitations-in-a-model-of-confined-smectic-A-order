@@ -134,3 +134,7 @@ Ordinary reproduction uses only this distribution. For the archive owner, `pytho
 ## Maintaining the selection
 
 The release seal checks the exact selected file inventory and bytes. After intentional edits to public drivers or release documentation, rerun the relevant checks and regenerate it with `python -B workflow/audit_release.py --seal`. The original source/input manifests retain their historical identities; a changed historical input or source causes sealing to fail. New scientific versions need explicit new provenance rather than replacement of an old identity. GitHub CI verifies the seal and runs bounded software, motion, spectral, immutable-reference and plotting checks; the expensive full production campaigns are recorded in the validation scope.
+
+## Updating manuscript versions
+
+The reader PDFs use journal-neutral filenames: `paper/Main_Article.pdf` and `paper/Supplementary.pdf`. A later accepted main manuscript can replace the main PDF in a new commit and release; the supplementary PDF can retain its exact contents. Update the corresponding editable source, README, citation/journal/DOI details, provenance and release seal together. Check the accepted journal's sharing terms for the PDF version being distributed. Preserve earlier published releases so their manuscript and numerical package remain identifiable.
